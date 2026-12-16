@@ -8,6 +8,8 @@ Outputs: circuit_schematic.html (standalone) + circuit_schematic_frag.html.
 import csv, os, io, sys, json
 
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'tools'))
+from i18n import inject_i18n
 OUT = os.path.dirname(os.path.abspath(__file__))
 NETLIST = os.path.join(OUT, '..', 'netlist', 'netlist.csv')
 NETS_CSV = os.path.join(OUT, '..', 'netlist', 'nets.csv')
@@ -590,10 +592,10 @@ REG_JSON = json.dumps(REGIONS, ensure_ascii=False)
 TEMPLATE = r'''<style>
 .clksch{--bg:#0d1117;--panel:#161b22;--border:#30363d;--txt:#c9d1d9;--dim:#8b949e;--acc:#58a6ff;
   background:var(--bg);color:var(--txt);font-family:"Segoe UI",Tahoma,sans-serif;border:1px solid var(--border);
-  border-radius:10px;display:flex;flex-direction:column;height:720px;overflow:hidden;direction:rtl}
+  border-radius:10px;display:flex;flex-direction:column;height:720px;overflow:hidden;direction:inherit}
 .clksch *{box-sizing:border-box}
 .clksch .toolbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:8px 10px;border-bottom:1px solid var(--border);background:var(--panel)}
-.clksch .toolbar .ttl{font-weight:700;color:#e6edf3;font-size:14px;margin-left:8px}
+.clksch .toolbar .ttl{font-weight:700;color:#e6edf3;font-size:14px;margin-inline-start:8px}
 .clksch button,.clksch select,.clksch input{background:#21262d;color:var(--txt);border:1px solid var(--border);border-radius:6px;
   padding:5px 10px;font-size:12px;font-family:inherit;cursor:pointer}
 .clksch button:hover{border-color:var(--acc);color:var(--acc)}
@@ -602,7 +604,7 @@ TEMPLATE = r'''<style>
 .clksch .svgwrap{flex:1;min-width:0;position:relative;background:var(--bg)}
 .clksch svg{width:100%;height:100%;display:block;touch-action:none;cursor:grab}
 .clksch svg:active{cursor:grabbing}
-.clksch .panel{width:280px;border-right:1px solid var(--border);background:var(--panel);overflow-y:auto;padding:10px;font-size:12px}
+.clksch .panel{width:280px;border-inline-start:1px solid var(--border);background:var(--panel);overflow-y:auto;padding:10px;font-size:12px}
 .clksch .panel h3{margin:0 0 6px;font-size:13px;color:#e6edf3}
 .clksch .panel .desc{color:var(--dim);font-size:11.5px;line-height:1.6;margin-bottom:8px}
 .clksch .nethead{display:flex;align-items:center;gap:6px;direction:ltr;justify-content:flex-end}
@@ -813,6 +815,7 @@ if '--lab' in sys.argv:
     for token, value in replacements.items():
         lab = lab.replace(token, value)
     lab_path = os.path.join(OUT, 'circuit_lab.html')
+    lab = inject_i18n(lab)
     with open(lab_path, 'w', encoding='utf-8') as f:
         f.write(lab)
     print('lab coverage:', len(S.pins), 'pins;', len(comps), 'components')

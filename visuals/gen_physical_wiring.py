@@ -8,6 +8,8 @@ from collections import defaultdict
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
+sys.path.insert(0, os.path.join(HERE, '..', 'tools'))
+from i18n import inject_i18n
 from board_layout import RAILS, PHASES, W, H, G
 from board_model import build_model, assign
 
@@ -106,6 +108,7 @@ def main():
     js = lambda n: open(os.path.join(HERE, n), encoding='utf-8').read()
     html = (tpl.replace('__MODEL__', json.dumps(model, ensure_ascii=False, separators=(',', ':')))
             .replace('__DRAW__', js('pw_draw.js')).replace('__APP__', js('pw_app.js')))
+    html = inject_i18n(html)
     out = os.path.join(HERE, 'physical_wiring.html')
     open(out, 'w', encoding='utf-8').write(html)
     with open(os.path.join(HERE, 'physical_wiring_model.json'), 'w', encoding='utf-8') as f:

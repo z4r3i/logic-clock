@@ -5,6 +5,8 @@ Emits build_guide_fa.html (standalone, printable)."""
 import csv, os, io, sys, json
 
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'tools'))
+from i18n import inject_i18n
 OUT = os.path.dirname(os.path.abspath(__file__))
 BASE = os.path.dirname(OUT)
 
@@ -170,7 +172,7 @@ h1{font-size:20px;margin:0 0 4px}h2{font-size:16px;color:var(--acc);margin:26px 
 h3{font-size:13px;color:var(--acc);margin:16px 0 6px}.muted{color:var(--mut)}.mono{font-family:Consolas,monospace;direction:ltr;unicode-bidi:embed;display:inline-block}
 .sub{color:var(--mut);font-size:12px}
 table{border-collapse:collapse;width:100%;font-size:11.5px;margin:6px 0}
-th,td{border:1px solid var(--line);padding:5px 7px;text-align:right;vertical-align:top}
+th,td{border:1px solid var(--line);padding:5px 7px;text-align:start;vertical-align:top}
 th{background:var(--panel);color:var(--mut);font-weight:normal}
 .wchip{display:inline-block;padding:1px 8px;border-radius:10px;border:1px solid var(--wc);color:var(--wc);font:11px Consolas,monospace;direction:ltr}
 .pins,.desc{direction:ltr;text-align:left;font-family:Consolas,monospace;font-size:10.5px}
@@ -184,7 +186,7 @@ th{background:var(--panel);color:var(--mut);font-weight:normal}
 .chip{border:1px solid #3a4657;background:#1b2530;border-radius:5px;padding:2px 8px;font:10.5px Consolas,monospace;direction:ltr;unicode-bidi:embed;color:#dbe4ee}
 .box{border:1px solid #5a4a1a;background:#241f16;border-radius:8px;padding:10px 14px;margin:12px 0;font-size:12px;color:#e2c797}
 .box b{color:#ffe1a6}
-ol,ul{padding-right:20px}li{margin:4px 0}
+ol,ul{padding-inline-start:20px}li{margin:4px 0}
 .legend{display:flex;gap:10px;flex-wrap:wrap;font-size:11px;color:var(--mut);margin:8px 0}
 .legend span{display:inline-flex;align-items:center;gap:5px}.legend i{width:12px;height:12px;border-radius:3px;display:inline-block}
 @media print{body{background:#fff;color:#111}.wrap{max-width:none;padding:0}h2,h3{color:#0b5394}.muted{color:#555}th{background:#eee;color:#333}td,th{border-color:#bbb}.rcard,.place,.box{background:#fafafa;border-color:#ccc}.place{break-before:page}.zone{background:transparent;border:0;padding:0;margin:10px 0;break-inside:auto}.zone h4{color:#0b5394}.chips{display:block}.chip{display:inline-block;margin:0 4px 4px 0;background:#e8ecf0;border-color:#999;color:#111}.wchip{color:#000!important;border-color:#666!important}.box{color:#5a4a1a}.box b{color:#7a5a00}}
@@ -246,6 +248,7 @@ html = (HTML.replace('__RES__', ''.join(res_html)).replace('__CAPS__', ''.join(c
         .replace('__NCOMP__', str(ncomp)).replace('__NPIN__', str(npin)).replace('__NNET__', str(nnet))
         .replace('__NVCC__', str(rails_vcc)).replace('__NGND__', str(rails_gnd)))
 path = os.path.join(OUT, 'build_guide_fa.html')
+html = inject_i18n(html)
 with open(path, 'w', encoding='utf-8') as f: f.write(html)
 print('wrote', path, len(html), 'bytes;', ncomp, 'components;', npin, 'pins;', nnet, 'nets')
 print('resistor bands:', {v: [nm for _, nm in bands(v)] for v in RES_VALUES})

@@ -12,7 +12,8 @@ const { chromium } = require('playwright');
     page.on('pageerror', e => errors.push(e.message));
     page.on('console', m => { if (m.type() === 'error' && !m.text().includes('favicon')) errors.push(m.text()); });
     const origin = process.env.LAB_URL || 'http://127.0.0.1:8765';
-    await page.goto(origin + '/visuals/circuit_lab.html');
+    const lang = process.env.LAB_LANG || 'fa';
+    await page.goto(origin + '/visuals/circuit_lab.html?lang=' + lang);
     await page.waitForFunction(() => Boolean(window.CircuitLab));
     assert.deepEqual(await page.evaluate(() => CircuitLab.coverage), { parts: 115, pins: 484, nets: 136 });
     assert.equal(await page.locator('#live-pins .pin-group').count(), 484);
@@ -141,7 +142,7 @@ const { chromium } = require('playwright');
     await page.evaluate(() => scrollTo(0, 0));
     if (process.env.LAB_SHOTS) await page.screenshot({ path: path.join(process.env.LAB_SHOTS, 'clock-lab-mobile.png'), fullPage: true });
 
-    await page.goto(pathToFileURL(path.join(__dirname, '../visuals/circuit_lab.html')).href);
+    await page.goto(pathToFileURL(path.join(__dirname, '../visuals/circuit_lab.html')).href + '?lang=' + lang);
     await page.waitForFunction(() => Boolean(window.CircuitLab));
     await page.locator('[data-scenario="23,59,59"]').click();
     await page.locator('#second').click();

@@ -1,78 +1,80 @@
-<div dir="rtl">
+<div dir="ltr">
 
-# ساعت دیجیتال تمام‌ترانزیستوری (All-Discrete Transistor Clock)
+> 🌐 **Language:** [English](README.md) · [Русский](README.ru.md) · [فارسی](README.fa.md)
 
-نسخهٔ **کاملاً گسسته** از ساعت دیجیتال ۲۴ ساعته — **بدون هیچ آی‌سی**، بدون میکروکنترلر،
-بدون آردوینو، بدون FPGA، بدون برنامه‌نویسی. همهٔ منطق (نوسان‌ساز، تقسیم‌کننده، شمارنده‌ها،
-دیکودر ۷ سگمنت، درایورها) با **ترانزیستور 2N3904**، **دیود 1N4148**، مقاومت و خازن ساخته می‌شود.
+# All-Discrete Transistor Clock
 
-> این پروژه جدا از نسخهٔ CMOS (`digital-clock`) ساخته شده تا نشان دهد ساخت یک ساعت
-> **تماماً ترانزیستوری چقدر سخت است و آیا ارزش دارد یا نه**.
+**fully discrete** version of 24-hour digital clock — **no IC**, no microcontroller,
+No Arduino, no FPGA, no programming. All logic (oscillators, dividers, counters,
+7 segment decoder, drivers) is made with **2N3904** transistor, **1N4148** diode, resistor and capacitor.
+
+> This project is made separately from the CMOS version (`digital-clock`) to show the construction of a watch
+> **How hard is all-transistor and is it worth it or not**.
 
 ---
 
-## پاسخ کوتاه: آیا ارزش دارد؟
+## Short answer: Is it worth it?
 
-| هدف | حکم |
+| purpose | verdict |
 |---|---|
-| **ساعت عملی و قابل‌اتکا** | ❌ **ارزش ندارد** — ۱۲ برابر قطعه، ۱۰ برابر زمان ساخت، ۴ برابر هزینه، ۲ برابر مصرف، و **همان دقت** |
-| **پروژهٔ آموزشی / هنری** | ✅ **ارزش دارد** — درک عمیق bistable، steering، DTL، ماتریس دیودی، race و reset |
+| **practical and reliable watch** | ❌ **Not worth it** — 12x the parts, 10x the build time, 4x the cost, 2x the consumption, and **same accuracy** |
+| **educational/artistic project** | ✅ **worth** — deep understanding of bistable, steering, DTL, diode matrix, race and reset |
 
-**مسیر کم‌ریسک:** اول نسخهٔ CMOS را بساز؛ بعد فقط **یک سلول رقم** (~۲۰ ترانزیستور) و یک مرحلهٔ
-تقسیم را روی بردبورد تست کن؛ اگر لذت بردی، گسترش بده.
+**Low-risk path:** First make the CMOS version; Then only ** a ** digit cell (~20 transistors) and a step
+Test the division on the board; If you enjoy it, spread the word.
 
 ---
 
-## مشاهدهٔ سریع
+## quick view
 
-| فایل | محتوا |
+| file | content |
 |---|---|
-| [visuals/assessment.html](visuals/assessment.html) | **داشبورد تعاملی بررسی سختی/ارزش** — مقایسهٔ CMOS/ترانزیستوری، شمارش قطعات هر بلوک، مدار سلول‌ها، وضعیت راستی‌آزمایی |
-| [docs/design_fa.md](docs/design_fa.md) | سند کامل طراحی با محاسبات (بایاس، steering، سرعت، fan-out، توان) + حکم ارزش |
-| [netlist/netlist.csv](netlist/netlist.csv) | نت‌لیست پین‌به‌پین (۳۰۷۹ ردیف) با شمارهٔ دقیق پایه‌های TO-92 |
-| [netlist/bom.csv](netlist/bom.csv) | لیست قطعات با شمارش دقیق |
-| [sim/verify.js](sim/verify.js) | شبیه‌سازی رفتاری منطق (۲۵ ساعت + تست‌های مرزی) |
+| [visuals/assessment.html](visuals/assessment.html) | **Hardness/Value Check Interactive Dashboard** — CMOS/Transistor Comparison, Parts Count per Block, Circuit Cells, Verification Status |
+| [docs/design_en.md](docs/design_en.md) | Complete design document with calculations (bias, steering, speed, fan-out, power) + value judgment |
+| [netlist/netlist.csv](netlist/netlist.csv) | Pin-by-pin netlist (3079 rows) with exact numbers of TO-92 pins |
+| [netlist/bom.csv](netlist/bom.csv) | Parts list with exact count |
+| [sim/verify.js](sim/verify.js) | Behavioral simulation of logic (25 hours + boundary tests) |
 
-برای باز کردن داشبورد: فایل `visuals/assessment.html` را در مرورگر باز کنید (آفلاین، بدون وابستگی).
+To open the dashboard: Open the `visuals/assessment.html` file in a browser (offline, no dependencies).
 
 ---
 
-## اعداد کلیدی (محاسبه‌شده از netlist)
+## Key numbers (calculated from netlist)
 
-| کمیت | مقدار |
+| quantity | amount |
 |---|---|
-| کل قطعات | **۱۴۳۰** |
-| ترانزیستور 2N3904 | **۱۶۹** |
-| دیود 1N4148 | **۴۹۶** |
-| مقاومت / خازن | ۶۴۴ / ۱۰۶ |
-| نقاط لحیم (پین) | **۳۰۷۹** |
-| نت‌های سیم‌کشی | ۵۶۱ |
-| توان | ~۱.۲–۱.۵W (USB 5V) |
-| زمان ساخت (تخمین) | ۱۰۰–۲۰۰ ساعت |
+| Whole parts | **1430** |
+| 2N3904 transistor | **169** |
+| 1N4148 diode | **496** |
+| Resistor / capacitor | 644 / 106 |
+| solder points (pins) | **3079** |
+| Wiring nets | 561 |
+| power | ~1.2–1.5W (USB 5V) |
+| construction time (estimate) | 100-200 hours |
 
-در برابر نسخهٔ CMOS: ۱۱۵ قطعه، ۴۸۴ پین، ۱۳۷ نت، ۱۰–۲۰ ساعت، ~$۲۰.
+Versus the CMOS version: 115 bits, 484 pins, 137 nets, 10-20 hours, ~$20.
 
 ---
 
-## ساختار پوشه‌ها
+## Folder structure
 
 ```
 transistor-clock/
-├── README.md                  ← این فایل
+├── README.md → this file
 ├── .gitignore
 ├── docs/
-│   └── design_fa.md           ← سند طراحی + محاسبات + حکم ارزش (فارسی RTL)
+│ └── design_fa.md ← design document + calculations + value judgment (Persian RTL)
 ├── netlist/
-│   ├── gen_netlist.py         ← مولد نت‌لیست (منبع یکتای حقیقت پین→نت)
-│   ├── netlist.csv            ← ۳۰۷۹ ردیف پین با شمارهٔ دقیق پایه
-│   ├── nets.csv               ← شرح ۵۶۱ نت
-│   └── bom.csv                ← لیست قطعات با شمارش دقیق
+│ ├── gen_netlist.py ← Netlist generator (the only source of pin→net truth)
+│ ├── netlist.csv ← 3079 rows of pins with the exact pin number
+│ ├── nets.csv ← description of 561 nets
+│ └── bom.csv → parts list with exact count
 ├── sim/
-│   └── verify.js              ← شبیه‌سازی رفتاری منطق (۲۵ ساعت)
+│ └── verify.js ← Behavioral simulation of logic (25 hours)
 ├── visuals/
-│   ├── gen_assessment.py      ← مولد داشبورد از netlist
-│   └── assessment.html        ← داشبورد تعاملی سختی/ارزش
-└── research/                  ← دیتاشیت‌های رسمی (در git نادیده گرفته می‌شود)
+│ ├── gen_assessment.py → dashboard generator from netlist
+│ └── assessment.html → Difficulty/Value Interactive Dashboard
+└── research/ ← official datasheets (ignored in git)
     ├── 2n3904.pdf / .txt / .png
     ├── 1n4148.pdf / .txt / .png
     └── 1n47xx_zener.pdf / .txt / .png
@@ -80,44 +82,44 @@ transistor-clock/
 
 ---
 
-## اجرا و بازتولید
+## Performance and reproduction
 
 ```bash
-# شبیه‌سازی منطق (۲۵ ساعت + مرزها + SET/reset)
+# Logic simulation (25 hours + limits + SET/reset)
 node sim/verify.js
 
-# بازتولید نت‌لیست + BOM (با assertionهای پوشش)
+# Reproduction of netlist + BOM (with coverage assertions)
 python netlist/gen_netlist.py
 
-# بازتولید داشبورد HTML از netlist
+# Reproduce HTML dashboard from netlist
 python visuals/gen_assessment.py
 ```
 
-خروجی `verify.js` باید به `ALL LOGIC VERIFICATION PASSED` برسد.
-خروجی `gen_netlist.py` باید به `SANITY OK` برسد (پین یکتا، بدون نت شناور، بدون wire-OR).
+The output of `verify.js` should reach `ALL LOGIC VERIFICATION PASSED`.
+The output of `gen_netlist.py` must reach `SANITY OK` (unique pin, no floating net, no wire-OR).
 
 ---
 
-## وضعیت راستی‌آزمایی (صادقانه)
+## Verification Status (Honest)
 
-| بخش | وضعیت |
+| section | status |
 |---|---|
-| منطق شمارنده‌ها، معادلات سگمنت، پین‌اوت | ✅ تأییدشده (شبیه‌سازی + دیتاشیت) |
-| سلول TFF آنالوگ، نوسان‌ساز پیرس، اشمیت، race ریست | ⚠️ **نیازمند SPICE + بنچ‌تست — تأییدشده اعلام نمی‌شود** |
-| کل مدار روی سخت‌افزار | ❌ هنوز ساخته/تست نشده |
+| Logic counters, segment equations, pinout | ✅ Confirmed (simulation + datasheet) |
+| Analog TFF cell, Pierce, Schmitt, race reset oscillator | ⚠️ **requires SPICE + benchtest — not declared verified** |
+| The entire circuit is on hardware | ❌ Not built/tested yet |
 
-شبیه‌ساز رفتاری سه خطای واقعی در معادلات سگمنت را caught و اصلاح کرد
-(ترم‌های `f` و `g` برای ارقام ۶/۷، و سگمنت `b` دهگان ساعت که باید همیشه روشن باشد).
+The behavioral simulator caught and corrected three real errors in the segment equations
+(Seminars `f` and `g` for digits 6/7, and the segment `b` decimals of the hour which should always be on).
 
 ---
 
-## منابع دیتاشیت (رسمی سازنده)
+## Datasheet sources (manufacturer's official)
 
-- **2N3904**: ON Semi 2N3903/D Rev.9 (Aug 2021) — پین‌اوت TO-92 CASE 29 STYLE 1: `1=E, 2=B, 3=C`
-- **1N4148**: ON Semi 1N914/D — کاتد = نوار مشکی
-- **زنر 1N47xx**: Vishay 85816 Rev.2.7 (Nov 2024)
+- **2N3904**: ON Semi 2N3903/D Rev.9 (Aug 2021) — Pinout TO-92 CASE 29 STYLE 1: `1=E, 2=B, 3=C`
+- **1N4148**: ON Semi 1N914/D — cathode = black bar
+- **zener 1N47xx**: Vishay 85816 Rev.2.7 (Nov 2024)
 
-پوشهٔ `research/` به‌دلیل حجم و کپی‌رایت در git نادیده گرفته می‌شود؛
-فایل‌های `.txt`/`.png` استخراج‌شده فقط برای مرجع محلی‌اند.
+`research/` folder is ignored due to size and copyright in git;
+The extracted `.txt`/`.png` files are for local reference only.
 
 </div>

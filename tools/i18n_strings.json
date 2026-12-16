@@ -1,0 +1,3266 @@
+{
+  "(اختیاری) اسیلوسکوپ برای دیباگ": {
+    "en": "(Optional) Oscilloscope for debugging",
+    "ru": "(Дополнительно) Осциллограф для отладки"
+  },
+  "(اعداد داخل پرانتز = پیشنهادیِ اضافه برای یدک)": {
+    "en": "(numbers in parentheses = additional suggestion for spare parts)",
+    "ru": "(цифры в скобках = дополнительные предложения по запчастям)"
+  },
+  "(بدون لاک) به طول حدود": {
+    "en": "(without varnish) approx",
+    "ru": "(без лака) ок."
+  },
+  "(روی بدنه:": {
+    "en": "(on the body:",
+    "ru": "(на теле:"
+  },
+  "(نه 74HC)": {
+    "en": "(not 74HC)",
+    "ru": "(не 74HC)"
+  },
+  "(پل کوتاه)": {
+    "en": "(short bridge)",
+    "ru": "(короткий мост)"
+  },
+  "(یا معادل": {
+    "en": "(or equivalent",
+    "ru": "(или эквивалент"
+  },
+  "(۱۲× قطعه، ۱۰× زمان ساخت، ۴× هزینه، همان دقت)، اما به‌عنوان": {
+    "en": "(12x parts, 10x build time, 4x cost, same accuracy), but as",
+    "ru": "(12 деталей, время сборки в 10 раз, стоимость в 4 раза, точность такая же), но как"
+  },
+  ") طراحی را عوض می‌کند و نباید خودسرانه عوض شود.": {
+    "en": ") changes the design and should not be changed arbitrarily.",
+    "ru": ") меняет дизайн и не может быть изменен произвольно."
+  },
+  ") — بدون میکروکنترلر، بدون برنامه": {
+    "en": ") — no microcontroller, no program",
+    "ru": ") — ни микроконтроллера, ни программы"
+  },
+  "). جهت ندارد.": {
+    "en": "). It has no direction.",
+    "ru": "). У него нет направления."
+  },
+  "). رفتار آنالوگ (راه‌اندازی کریستال، دیبانس، جریان LED) محاسبه شده ولی": {
+    "en": "). Analog behavior (crystal setup, debouncing, LED current) calculated but",
+    "ru": "). Аналоговое поведение (установка кристалла, антидребезг, ток светодиода) рассчитано, но"
+  },
+  "+5V ردیف پایهٔ زمان": {
+    "en": "+5V time base row",
+    "ru": "Строка временной развертки +5 В"
+  },
+  "+5V ردیف کلیدها": {
+    "en": "+5V row of keys",
+    "ru": "+5В ряд клавиш"
+  },
+  "+5V ردیف گیت‌ها": {
+    "en": "+5V row of gates",
+    "ru": "+5В ряд вентилей"
+  },
+  "+5V زیر آی‌سی‌های ارقام": {
+    "en": "+5V under the ICs of the figures",
+    "ru": "+5В под микросхемами цифр"
+  },
+  ". دو پایه‌اش مستقیم روی ریل +5V و ریل GND لحیم می‌شوند. جهت ندارد.": {
+    "en": ". Its two pins are directly soldered on the +5V rail and the GND rail. It has no direction.",
+    "ru": ". Два его контакта припаяны непосредственно к шине +5 В и шине GND. У него нет направления."
+  },
+  ". فقط منطق دیجیتال در شبیه‌ساز تأیید شده است. شبیه‌ساز سه خطای واقعی در معادلات سگمنت (f، g و b دهگان ساعت) را caught و اصلاح کرد.": {
+    "en": ". Only digital logic is verified in the simulator. The simulator caught and corrected three real errors in segment equations (f, g and b decimal hours).",
+    "ru": ". В симуляторе проверяется только цифровая логика. Симулятор обнаружил и исправил три реальные ошибки в уравнениях сегментов (f, g и b десятичные часы)."
+  },
+  ". نسخهٔ CMOS همین مخزن گزینهٔ پیشنهادی برای ساخت است.": {
+    "en": ". The CMOS version of this tank is the suggested option to build.",
+    "ru": ". Версия CMOS этого резервуара является предлагаемым вариантом для сборки."
+  },
+  ". نوار روی بدنه = کاتد (K) = پایهٔ ۲؛ نوار را مثل نقشه سمت پایهٔ ۲ بگذار.": {
+    "en": ". Strip on the body = Cathode (K) = Pin 2; Put the tape on the side of pin 2 as shown in the schematic.",
+    "ru": ". Полоса на корпусе = Катод (К) = Вывод 2; Поместите ленту на сторону выводы 2, как показано на схеме."
+  },
+  ". پایهٔ بلند (+) = پایهٔ ۱، سمت علامت + روی نقشه. نوار روشن روی بدنه = منفی. برعکس نصب نشود.": {
+    "en": ". Long leg (+) = leg 1, side of the + sign on the schematic. Light strip on the body = negative. Do not install the opposite.",
+    "ru": ". Длинный участок (+) = участок 1, сторона знака + на схеме. Светлая полоска на корпусе = негатив. Не устанавливайте наоборот."
+  },
+  "320ns toggle ≪ 15.26µs نیم‌دورهٔ 32.768kHz": {
+    "en": "320ns toggle ≪ 15.26µs 32.768kHz half-cycle",
+    "ru": "Переключение 320 нс ≪ 15,26 мкс 32,768 кГц полупериод"
+  },
+  "A / آنالوگِ حل‌نشده": {
+    "en": "A / Unsolved analog",
+    "ru": "А / Нерешенный аналог"
+  },
+  "A / حل‌نشده": {
+    "en": "A / Unsolved",
+    "ru": "А / Нерешённый"
+  },
+  "ANDِ دیکد ساعت": {
+    "en": "AND of the clock diccode",
+    "ru": "И часовой дикод"
+  },
+  "ANDِ دیکد ۴ ساعت": {
+    "en": "4-hour diccode AND",
+    "ru": "4-часовой дикод И"
+  },
+  "ANDِ دیکد ۶ ثانیه": {
+    "en": "AND of the 6-second dicode",
+    "ru": "И 6-секундного дикода"
+  },
+  "ANDِ دیکد ۶ دقیقه": {
+    "en": "AND of the 6-minute dicode",
+    "ru": "И 6-минутного дикода"
+  },
+  "BTN_MSTRST → U13A (OR با POR_RST) → RST_GLOBAL": {
+    "en": "BTN_MSTRST → U13A (OR with POR_RST) → RST_GLOBAL",
+    "ru": "BTN_MSTRST → U13A (ИЛИ с POR_RST) → RST_GLOBAL"
+  },
+  "CLK1HZ اکنون ۱ است؛ در حالت توقف دو بار SET بزن و CLK_SEC و رقم ثانیه را مقایسه کن.": {
+    "en": "CLK1HZ is now 1; Press SET twice in stop mode and compare CLK_SEC and seconds.",
+    "ru": "CLK1HZ теперь равен 1; Дважды нажмите SET в режиме остановки и сравните CLK_SEC и секунды."
+  },
+  "CLK1HZ → R_CB → بیس Q1؛ کولن با 1Hz چشمک می‌زند؛ جریان هر LED ≈ 2.8mA": {
+    "en": "CLK1HZ → R_CB → base Q1; colon blinks at 1Hz; Current per LED ≈ 2.8mA",
+    "ru": "CLK1HZ → R_CB → база Q1; Двоеточие мигает с частотой 1 Гц; Ток на светодиод ≈ 2,8 мА"
+  },
+  "CLK1HZ: اولین لبه بالارونده دقیقاً 1.000s پس از رفع ریست، سپس 1Hz دقیق": {
+    "en": "CLK1HZ: first rising edge exactly 1.000s after reset release, then precise 1Hz",
+    "ru": "CLK1HZ: первый нарастающий фронт ровно через 1000 с после снятия сброса, затем точно 1 Гц"
+  },
+  "CMOS=۱۰۰٪": {
+    "en": "CMOS=100%",
+    "ru": "КМОП=100%"
+  },
+  "C_BYP1…C_BYP15 = 100nF — چسبیده به VDD/VSS هر یک از U1…U15": {
+    "en": "C_BYP1…C_BYP15 = 100nF — tied to VDD/VSS of each of U1…U15",
+    "ru": "C_BYP1…C_BYP15 = 100нФ — привязан к VDD/VSS каждого из U1…U15."
+  },
+  "D2: تخلیه C_POR هنگام خاموش‌شدن (آند=POR_N، کاتد=VCC)": {
+    "en": "D2: Drain C_POR when power off (Anode=POR_N, Cathode=VCC)",
+    "ru": "D2: Сток C_POR при отключении питания (анод = POR_N, катод = VCC)"
+  },
+  "DIP-16 — منبع زمان": {
+    "en": "DIP-16 — Time Source",
+    "ru": "DIP-16 — Источник времени"
+  },
+  "DS1…DS6 SC52-11EWA ×6 — کاتد مشترک": {
+    "en": "DS1…DS6 SC52-11EWA ×6 — common cathode",
+    "ru": "ДС1…ДС6 СК52-11ЭВА ×6 — общий катод"
+  },
+  "GND بالای نمایشگرها": {
+    "en": "GND above displays",
+    "ru": "GND над дисплеями"
+  },
+  "GND ردیف پایهٔ زمان": {
+    "en": "GND Time base row",
+    "ru": "GND Строка развертки времени"
+  },
+  "GND ردیف کلیدها و تغذیه": {
+    "en": "GND rows of keys and power supply",
+    "ru": "GND рядов клавиш и источника питания"
+  },
+  "GND ردیف گیت‌ها": {
+    "en": "GND row of gates",
+    "ru": "GND ряд вентилей"
+  },
+  "GND زیر آی‌سی‌های ارقام": {
+    "en": "GND below the ICs of the figures",
+    "ru": "GND под микросхемами на рисунках"
+  },
+  "HOUR+ — افزایش ساعت": {
+    "en": "HOUR+ — increase the hour",
+    "ru": "HOUR+ — увеличить час"
+  },
+  "HTML + PDF · جای‌گذاری + سیم‌کشی": {
+    "en": "HTML + PDF · Placement + Wiring",
+    "ru": "HTML + PDF · Размещение + Проводка"
+  },
+  "LED قرمز 5mm": {
+    "en": "5mm red LED",
+    "ru": "Красный светодиод 5 мм"
+  },
+  "LED قرمز کولن. پایهٔ بلند = آند (+) = پایهٔ ۱؛ لبهٔ صاف بدنه = کاتد = پایهٔ ۲.": {
+    "en": "Red colon LED. Long leg = anode (+) = pin 1; flat edge of the body = cathode = pin 2.",
+    "ru": "Красный светодиод двоеточия. Длинный вывод = анод (+) = вывод 1; плоский край корпуса = катод = вывод 2."
+  },
+  "LED قرمز ۵mm": {
+    "en": "5mm red LED",
+    "ru": "Красный светодиод 5 мм"
+  },
+  "LED کولن": {
+    "en": "colon LED",
+    "ru": "светодиод двоеточия"
+  },
+  "LED کولن؛ آنود از مقاومت ۱kΩ و کاتد از کلکتور Q1 می‌آید. فرمان روشن‌شدن تابع CLK1HZ است؛ جریان و افت LED آنالوگ و حل‌نشده‌اند.": {
+    "en": "colon LED; The anode comes from the 1kΩ resistor and the cathode comes from the collector of Q1. The command to turn on the function is CLK1HZ; LED current and loss are analog and unresolved.",
+    "ru": "Светодиод двоеточия; Анод представляет собой резистор сопротивлением 1 кОм, а катод — коллектор Q1. Команда включения функции — CLK1HZ; Ток и потери светодиода являются аналоговыми и неразрешимыми."
+  },
+  "MASTER RESET — ریست کل": {
+    "en": "MASTER RESET — total reset",
+    "ru": "MASTER RESET — полный сброс"
+  },
+  "MIN+ — افزایش دقیقه": {
+    "en": "MIN+ — increment minute",
+    "ru": "MIN+ — увеличить минуту"
+  },
+  "NC / بدون اتصال": {
+    "en": "NC / No connection",
+    "ru": "НЗ / Нет соединения"
+  },
+  "NC: بدون اتصال خارجی": {
+    "en": "NC: No external connection",
+    "ru": "НЗ: нет внешнего подключения"
+  },
+  "NP0 — بار کریستال": {
+    "en": "NP0 — crystal load",
+    "ru": "NP0 — кристаллическая нагрузка"
+  },
+  "PDF چاپی": {
+    "en": "Printed PDF",
+    "ru": "Печатный PDF-файл"
+  },
+  "POR: R_POR/C_POR/D2 + گیت U15C. هنگام روشن‌شدن RST_GLOBAL باید ~۰٫۸۷s یک باشد سپس صفر.": {
+    "en": "POR: R_POR/C_POR/D2 + gate U15C. RST_GLOBAL should be one for ~0.87s then zero when powering up.",
+    "ru": "ПОР: R_POR/C_POR/D2 + вентиль U15C. RST_GLOBAL должен быть равен единице в течение ~0,87 с, а затем нулю при включении питания."
+  },
+  "Q1 2N3904 — درایور کولن (TO-92)": {
+    "en": "Q1 2N3904 — colon driver (TO-92)",
+    "ru": "Q1 2N3904 — драйвер двоеточия (TO-92)"
+  },
+  "RST_GLOBAL = POR_RST OR BTN_MSTRST توسط U13A (1,2→3)؛ پهنای پالس POR ≈ 0.87s": {
+    "en": "RST_GLOBAL = POR_RST OR BTN_MSTRST by U13A (1,2→3); POR pulse width ≈ 0.87s",
+    "ru": "RST_GLOBAL = POR_RST ИЛИ BTN_MSTRST по U13A (1,2→3); Длительность импульса ПОР ≈ 0,87 с"
+  },
+  "SEC RESET — ثانیه‌صفر": {
+    "en": "SEC RESET — zero seconds",
+    "ru": "СБРОС СЕК — ноль секунд"
+  },
+  "SET کلاک را با یک گیت AND قطع می‌کند؛ خروج از SET هنگامی که CLK1HZ=1 است می‌تواند خودِ CLK_SEC را بالا ببرد و یک شمارش بسازد. «آزمایش SET و کلاک» این اثرِ اتصال واقعی را پنهان نمی‌کند.": {
+    "en": "SET interrupts the clock with an AND gate; Exiting SET when CLK1HZ=1 can raise CLK_SEC itself and make a count. The \"SET and clock test\" does not hide this real connection effect.",
+    "ru": "SET прерывает тактовый сигнал логическим элементом И; Выход из SET, когда CLK1HZ=1, может поднять CLK_SEC и произвести подсчет. «Тест установки и часов» не скрывает этот реальный эффект соединения."
+  },
+  "SET — ورود/خروج حالت تنظیم": {
+    "en": "SET — enter/exit setup mode",
+    "ru": "SET — вход/выход из режима настройки"
+  },
+  "TO-220 — رگولاتور ۵V": {
+    "en": "TO-220 — 5V regulator",
+    "ru": "TO-220 — стабилизатор 5 В"
+  },
+  "U1 CD4060B — پایه زمان (": {
+    "en": "U1 CD4060B — time base (",
+    "ru": "U1 CD4060B — развертка ("
+  },
+  "U12…U13 CD4071B ×2 — چهار OR (DIP-14)": {
+    "en": "U12…U13 CD4071B ×2 — Four OR (DIP-14)",
+    "ru": "U12…U13 CD4071B ×2 — четыре ИЛИ (DIP-14)"
+  },
+  "U14 CD4093B — دیبانس چهار کلید (منطقه دکمه‌ها)": {
+    "en": "U14 CD4093B — debouncing four keys (button area)",
+    "ru": "U14 CD4093B — антидребезг четырёх клавиш (область кнопок)"
+  },
+  "U15 CD4093B — A:ریست کل B:nSET_MODE C:POR D:کلاک": {
+    "en": "U15 CD4093B — A:total reset B:nSET_MODE C:POR D:clock",
+    "ru": "U15 CD4093B — A: полный сброс B:nSET_MODE C:POR D: часы"
+  },
+  "U15B — معکوس‌کردن SET_MODE": {
+    "en": "U15B — Invert SET_MODE",
+    "ru": "U15B — Инвертировать SET_MODE"
+  },
+  "U15D = یک چهارم CD4093B؛ ورودی‌های 12ٌ13 به‌هم، خروجی 11؛ FF1: D=Q̄ (U2.2→U2.5)": {
+    "en": "U15D = one quarter of CD4093B; 12-13 inputs together, output 11; FF1: D=Q̄ (U2.2→U2.5)",
+    "ru": "U15D = одна четверть CD4093B; 12-13 входов вместе, выход 11; FF1: D=Q̄ (U2.2→U2.5)"
+  },
+  "U16 7805 — رگولاتور 5V (TO-220)": {
+    "en": "U16 7805 — 5V regulator (TO-220)",
+    "ru": "У16 7805 — Регулятор 5В (ТО-220)"
+  },
+  "U2 CD4013B — دو فلیپ‌فلاپ D (DIP-14)": {
+    "en": "U2 CD4013B — Two D Flip-Flops (DIP-14)",
+    "ru": "U2 CD4013B — Два D-триггера (DIP-14)"
+  },
+  "U3…U8 CD4026B ×6 — شمارنده/درایور (DIP-16)": {
+    "en": "U3…U8 CD4026B ×6 — Counter/Driver (DIP-16)",
+    "ru": "U3…U8 CD4026B ×6 — счетчик/драйвер (DIP-16)"
+  },
+  "U9…U11 CD4081B ×3 — چهار AND (DIP-14)": {
+    "en": "U9…U11 CD4081B ×3 — four AND (DIP-14)",
+    "ru": "У9…У11 CD4081B ×3 — четыре И (ДИП-14)"
+  },
+  "USB 5V + خازن‌های بای‌پس": {
+    "en": "USB 5V + bypass capacitors",
+    "ru": "USB 5В + развязывающие конденсаторы"
+  },
+  "X7R — دیبانس کلیدها": {
+    "en": "X7R — key debouncing",
+    "ru": "X7R — антидребезг клавиш"
+  },
+  "nSET_MODE → U11B: CLK_SEC = CLK1HZ AND nSET_MODE (در حالت تنظیم ثانیه متوقف)": {
+    "en": "nSET_MODE → U11B: CLK_SEC = CLK1HZ AND nSET_MODE (in stop seconds setting mode)",
+    "ru": "nSET_MODE → U11B: CLK_SEC = CLK1HZ И nSET_MODE (в режиме установки секунд остановки)"
+  },
+  "±۵٪ طلایی": {
+    "en": "±5% gold",
+    "ru": "±5% золота"
+  },
+  "· بخش": {
+    "en": "· Department",
+    "ru": "· Отделение"
+  },
+  "· تغذیه: آداپتور ۹–۱۲V → 7805 → ۵V": {
+    "en": "Power supply: 9-12V → 7805 → 5V adapter",
+    "ru": "Источник питания: адаптер 9-12 В → 7805 → 5 В."
+  },
+  "· جمع قطعات اصلی:": {
+    "en": "Sum of main parts:",
+    "ru": "Сумма основных деталей:"
+  },
+  "· حالت": {
+    "en": "· Mode",
+    "ru": "· Режим"
+  },
+  "· ریست": {
+    "en": "· Reset",
+    "ru": "· Перезагрузить"
+  },
+  "· شبکه پرتعداد — همه پین‌ها هایلایت شد": {
+    "en": "· Massive network — all pins are highlighted",
+    "ru": "· Массивная сеть — все контакты выделены"
+  },
+  "· طول تقریبی برش:": {
+    "en": "Approximate cutting length:",
+    "ru": "Приблизительная длина стрижки:"
+  },
+  "· مسیر ردیابی شد": {
+    "en": "The route was traced",
+    "ru": "Маршрут был прослежен"
+  },
+  "· وضعیت تأیید: منطق در شبیه‌سازی تأیید شده؛ رفتار آنالوگ نیازمند تست روی برد واقعی است. این فهرست صرفاً خرید است، نه تأیید سخت‌افزاری.": {
+    "en": "· Validation status: logic in simulation verified; Analog behavior requires real board testing. This listing is for purchase only, not hardware verification.",
+    "ru": "· Статус валидации: логика моделирования проверена; Аналоговое поведение требует реального тестирования платы. Этот список предназначен только для покупки, а не для проверки оборудования."
+  },
+  "· کلاک": {
+    "en": "Clock",
+    "ru": "Часы"
+  },
+  "» — نام نت یا قطعه معتبر نیست.": {
+    "en": "» — The name of the net or part is not valid.",
+    "ru": "» — Недопустимое название цепи или детали."
+  },
+  "، در مقایسه با نسخهٔ CMOS.": {
+    "en": ", compared to the CMOS version.",
+    "ru": ", по сравнению с версией CMOS."
+  },
+  "، طلایی. جهت ندارد.": {
+    "en": "golden It has no direction.",
+    "ru": "золотой. У него нет направления."
+  },
+  "، پایهٔ": {
+    "en": ", pin",
+    "ru": ", вывод"
+  },
+  "، ۱/۴ وات. نوارهای رنگی:": {
+    "en": "1/4 watt. Colored bands:",
+    "ru": "1/4 Вт. Цветные полосы:"
+  },
+  "؛ آنالوگ تأییدنشده (نیازمند SPICE + بنچ‌تست).": {
+    "en": "; Unverified analog (requires SPICE + benchtest).",
+    "ru": "; Непроверенный аналог (требуется SPICE + бенчтест)."
+  },
+  "؛ اشتباه در این دو، کل مدار را از کار می‌اندازد.": {
+    "en": "; A mistake in these two will disable the entire circuit.",
+    "ru": "; Ошибка в этих двух случаях приведет к отключению всей схемы."
+  },
+  "؛ برای تأمین جریان لحظه‌ای سوئیچینگ و کاهش نویز. رفتار فرکانسی و جریان خازن در مدل نیست.": {
+    "en": "; To provide instantaneous switching current and noise reduction. Frequency behavior and capacitor current are not in the model.",
+    "ru": "; Обеспечить мгновенный ток переключения и снижение шума. Частотное поведение и ток конденсатора не включены в модель."
+  },
+  "؛ جریان بیس ≈ 0.07mA (hFE≥100)": {
+    "en": "; Base current ≈ 0.07mA (hFE≥100)",
+    "ru": "; Базовый ток ≈ 0,07 мА (hFE≥100)"
+  },
+  "؛ روشنایی واقعی محاسبه نشده.": {
+    "en": "; Actual brightness not calculated.",
+    "ru": "; Фактическая яркость не рассчитана."
+  },
+  "؛ غیرفعال": {
+    "en": "; disabled",
+    "ru": "; неполноценный"
+  },
+  "؛ فقط دیود-OR.": {
+    "en": "; Only diode-OR.",
+    "ru": "; Только диод-ИЛИ."
+  },
+  "؛ لبهٔ بالاروندهٔ CLOCK با INHIBIT=0 یک واحد اضافه می‌کند. RESET=1 بر کلاک اولویت دارد و شمارنده را صفر می‌کند. a تا g فرمان سگمنت‌ها هستند؛ CARRY در رقم‌های ۰ تا ۴ یک و در ۵ تا ۹ صفر است.": {
+    "en": "; The rising edge of CLOCK with INHIBIT=0 adds one unit. RESET=1 takes priority over the clock and resets the counter to zero. a to g are command segments; CARRY is one in digits 0 to 4 and zero in 5 to 9.",
+    "ru": "; Нарастающий фронт сигнала CLOCK при INHIBIT=0 добавляет одну единицу. RESET=1 имеет приоритет над часами и сбрасывает счетчик в ноль. от a до g — сегменты команд; CARRY — это единица в цифрах от 0 до 4 и ноль в цифрах от 5 до 9."
+  },
+  "؛ مقادیر آنالوگ نامعلوم.": {
+    "en": "; Unknown analog values.",
+    "ru": "; Неизвестные аналоговые значения."
+  },
+  "؛ همهٔ پایه‌ها و اتصالات واقعی آن در جدول آمده‌اند.": {
+    "en": "; All its actual pins and connections are listed in the table.",
+    "ru": "; Все его актуальные выводы и подключения указаны в таблице."
+  },
+  "؛ ورودی کلید بدون جهش و ایده‌آل است": {
+    "en": "; The key input is perfect without jumps",
+    "ru": "; Ввод клавиш идеальный, без скачков"
+  },
+  "؛ پایه‌های ۳ و ۸ به زمین وصل‌اند. هر آنود از یک مقاومت ۴۷۰Ω تغذیه می‌شود. رنگ سگمنت‌ها از خروجی منطقی آی‌سی گرفته می‌شود؛ ولتاژ آنود و شدت نور محاسبه نشده است.": {
+    "en": "; Pins 3 and 8 are connected to the ground. Each anode is fed by a 470Ω resistor. The color of the segments is taken from the logic output of the IC; Anode voltage and light intensity are not calculated.",
+    "ru": "; Контакты 3 и 8 подключены к земле. Каждый анод питается резистором сопротивлением 470 Ом. Цвет сегментов берется с логического выхода микросхемы; Анодное напряжение и интенсивность света не рассчитываются."
+  },
+  "؛ پین‌اوت:": {
+    "en": "; Pinout:",
+    "ru": "; Распиновка:"
+  },
+  "؛ کلید در مدل بدون جهش است.": {
+    "en": "; The key is in the no-mutation model.",
+    "ru": "; Ключом является модель без мутаций."
+  },
+  "آبی": {
+    "en": "blue",
+    "ru": "синий"
+  },
+  "آخرین حالت مدار": {
+    "en": "The last state of the circuit",
+    "ru": "Последнее состояние схемы"
+  },
+  "آداپتور ۹ تا ۱۲ ولت را وصل کن. با مولتی‌متر بین ریل VCC و GND باید حدود ۵ ولت (۴٫۷۵ تا ۵٫۲۵) ببینی. اگر نبود فوراً قطع کن و جهت D1 و پایه‌های 7805 را چک کن.": {
+    "en": "Connect the 9 to 12 V adapter. With a multimeter, you should see about 5 volts (4.75 to 5.25) between the VCC and GND rails. If not, immediately disconnect and check the direction of D1 and the pins of 7805.",
+    "ru": "Подключите адаптер 9–12 В. С помощью мультиметра вы должны увидеть около 5 В (от 4,75 до 5,25) между шинами VCC и GND. Если нет, немедленно отсоедините и проверьте направление D1 и контактов 7805."
+  },
+  "آداپتور ۹ یا ۱۲V DC": {
+    "en": "9 or 12V DC adapter",
+    "ru": "Адаптер постоянного тока 9 или 12 В"
+  },
+  "آزمایش": {
+    "en": "test",
+    "ru": "тест"
+  },
+  "آزمایش SET و کلاک": {
+    "en": "SET and clock test",
+    "ru": "НАСТРОЙКА и тест часов"
+  },
+  "آزمایش این بخش:": {
+    "en": "Testing this section:",
+    "ru": "Тестируем этот раздел:"
+  },
+  "آزمایش پایان «": {
+    "en": "end-of-test \"",
+    "ru": "конец теста «"
+  },
+  "آزمایشگاه آموزشی: نقشه + شبیه‌ساز": {
+    "en": "Educational laboratory: schematic + simulator",
+    "ru": "Учебная лаборатория: схема + симулятор"
+  },
+  "آزمایشگاه ساعت CMOS | نقشه و شبیه‌ساز یکپارچه": {
+    "en": "CMOS Clock Laboratory | Integrated schematic and simulator",
+    "ru": "Лаборатория КМОП-часов | Интегрированная схема и симулятор"
+  },
+  "آزمون این مرحله در مرحلهٔ بعد (کولن) دیده می‌شود. اگر اسیلوسکوپ داری: پایهٔ ۳ آی‌سی U1 باید ۲ هرتز و پایهٔ ۱ آی‌سی U2 باید ۱ هرتز باشد.": {
+    "en": "The test of this stage can be seen in the next stage (colon). If you have an oscilloscope: pin 3 of IC U1 should be 2 Hz and pin 1 of IC U2 should be 1 Hz.",
+    "ru": "Испытание этого этапа можно увидеть на следующем этапе (Двоеточие). Если у вас есть осциллограф: частота вывода 3 микросхемы U1 должна составлять 2 Гц, а частота вывода 1 микросхемы U2 — 1 Гц."
+  },
+  "آغاز تراکنش؛ دلتا ترتیب آموزشی است، نه تأخیر فیزیکی": {
+    "en": "transaction initiation; Delta is the training order, not the physical delay",
+    "ru": "инициирование транзакции; Дельта — это порядок обучения, а не физическая задержка."
+  },
+  "آمار": {
+    "en": "Statistics",
+    "ru": "Статистика"
+  },
+  "آند LED کولن ۱": {
+    "en": "colon LED anode 1",
+    "ru": "анод светодиода двоеточия 1"
+  },
+  "آند LED کولن ۲": {
+    "en": "colon LED anode 2",
+    "ru": "анод светодиода двоеточия 2"
+  },
+  "آنود": {
+    "en": "anode",
+    "ru": "анод"
+  },
+  "آنود سگمنت": {
+    "en": "Anode segment",
+    "ru": "Анодный сегмент"
+  },
+  "آنود نقطه": {
+    "en": "Point anode",
+    "ru": "Точечный анод"
+  },
+  "آیا ارزش دارد": {
+    "en": "Is it worth it?",
+    "ru": "Стоит ли оно того?"
+  },
+  "آی‌سی": {
+    "en": "IC",
+    "ru": "IC"
+  },
+  "آی‌سیها و بقیه": {
+    "en": "ICs and others",
+    "ru": "микросхемы и другие"
+  },
+  "ابزارهای تعاملی (HTML)": {
+    "en": "Interactive Tools (HTML)",
+    "ru": "Интерактивные инструменты (HTML)"
+  },
+  "اتصالات": {
+    "en": "Connections",
+    "ru": "Соединения"
+  },
+  "اجرای پیوسته": {
+    "en": "Continuous execution",
+    "ru": "Непрерывное выполнение"
+  },
+  "ارزش «ساختن یک ساعت از صفر با دست خودت» — اگر هدف یادگیری است نه ساعت روزمره.": {
+    "en": "The value of \"making a watch from scratch with your own hands\" — if the goal is learning, not everyday watches.",
+    "ru": "Ценность «сделать часы с нуля своими руками» — если цель обучающая, а не повседневные часы."
+  },
+  "از": {
+    "en": "from",
+    "ru": "из"
+  },
+  "از (پایه)": {
+    "en": "from (pin)",
+    "ru": "из (вывода)"
+  },
+  "از:": {
+    "en": "from:",
+    "ru": "от:"
+  },
+  "است (کریستال 32.768kHz مشترک). نسخهٔ ترانزیستوری هیچ مزیت عملکردی ندارد — فقط سخت‌تر، بزرگ‌تر و پرمصرف‌تر است.": {
+    "en": "is (common crystal 32.768kHz). The transistorized version has no performance advantage—it's just harder, bigger, and more power-consuming.",
+    "ru": "есть (обычный кристалл 32,768 кГц). Транзисторная версия не имеет преимущества в производительности — она просто сложнее, больше и потребляет больше энергии."
+  },
+  "است و": {
+    "en": "is and",
+    "ru": "есть и"
+  },
+  "است؛ این پروژه خود را «تأییدشدهٔ نهایی سخت‌افزاری» اعلام نمی‌کند. نسخهٔ ترانزیستوری نیز فقط منطقش تأیید شده؛ آنالوگ آن نیازمند SPICE + بنچ‌تست است.": {
+    "en": "is This project does not claim to be \"finally approved hardware\". The transistor version is also confirmed only by its logic; Its analog requires SPICE + Benchtest.",
+    "ru": "Этот проект не претендует на звание «окончательно одобренного оборудования». Транзисторная версия тоже подтверждается только своей логикой; Его аналог требует SPICE+Benchtest."
+  },
+  "اسیلاتور": {
+    "en": "Oscillator",
+    "ru": "Осциллятор"
+  },
+  "اشمیت NAND (دیبانس/معکوس)": {
+    "en": "Schmitt NAND (debouncing/inverting)",
+    "ru": "Шмитт NAND (антидребезг/инверсия)"
+  },
+  "اشمیت تریگر / race ریست": {
+    "en": "Schmitt trigger / race reset",
+    "ru": "Триггер Шмитта / сброс гонки"
+  },
+  "اشمیت تریگر ۱Hz": {
+    "en": "Schmitt trigger 1Hz",
+    "ru": "Триггер Шмитта 1 Гц"
+  },
+  "الف) شناسایی قطعات": {
+    "en": "A) identification of parts",
+    "ru": "А) идентификация деталей"
+  },
+  "الکترولیت": {
+    "en": "Electrolytic",
+    "ru": "Электролит"
+  },
+  "الکترولیت — POR": {
+    "en": "Electrolytic — POR",
+    "ru": "Электролит — POR"
+  },
+  "الکترولیت — خروجی 7805": {
+    "en": "Electrolytic — 7805 output",
+    "ru": "Электролит — выход 7805"
+  },
+  "الکترولیت — ذخیرهٔ برد": {
+    "en": "Electrolytic — board bulk storage",
+    "ru": "Электролит — накопитель платы"
+  },
+  "الکترولیت — ورودی 7805": {
+    "en": "Electrolytic — 7805 input",
+    "ru": "Электролит — вход 7805"
+  },
+  "الکترولیت‌ها قطبی‌اند: نوار/علامت منفی روی بدنه = پایهٔ منفی (به GND). سرامیک/فیلم غیرقطبی‌اند. کدها: 104=100nF، 105=1µF، 334=0.33µF، 180=18pF.": {
+    "en": "Electrolytes are polar: negative bar/mark on body = negative ground (to GND). Ceramics/films are non-polar. Codes: 104=100nF, 105=1µF, 334=0.33µF, 180=18pF.",
+    "ru": "Электролиты полярны: отрицательная полоска/метка на корпусе = отрицательное заземление (к GND). Керамика/пленки неполярны. Коды: 104=100нФ, 105=1мкФ, 334=0,33мкФ, 180=18пФ."
+  },
+  "امیتر؛ زمین": {
+    "en": "emitter; ground",
+    "ru": "излучатель; земля"
+  },
+  "انتشار خروجی تقسیم‌کننده؛": {
+    "en": "Release the output of the divider;",
+    "ru": "Освободить выход делителя;"
+  },
+  "انتشار خروجی فلیپ‌فلاپ": {
+    "en": "Release flip-flop output",
+    "ru": "Освободите выход триггера"
+  },
+  "انتشار رقم، قطعات و خروجی انتقال": {
+    "en": "Publication of figures, parts and transmission output",
+    "ru": "Публикация рисунков, деталей и мощности трансмиссии"
+  },
+  "انتشار منطقی گیت": {
+    "en": "Logical Gate Release",
+    "ru": "Освобождение логических вентилей"
+  },
+  "انتشار یک مرحلهٔ دلتا": {
+    "en": "Release of a delta phase",
+    "ru": "Выпуск дельта-фазы"
+  },
+  "انجام‌شده:": {
+    "en": "Done:",
+    "ru": "Сделанный:"
+  },
+  "اول موجودی": {
+    "en": "First inventory",
+    "ru": "Первая инвентаризация"
+  },
+  "اول نسخهٔ CMOS را بساز و تست کن": {
+    "en": "First, build and test the CMOS version",
+    "ru": "Сначала соберите и протестируйте версию CMOS."
+  },
+  "اگر سلول درست کار کرد و از عیب‌یابی آن لذت بردی → به‌تدریج گسترش بده.": {
+    "en": "If the cell works fine and you enjoy troubleshooting → expand gradually.",
+    "ru": "Если ячейка работает нормально и вам нравится устранять неполадки → расширяйте ее постепенно."
+  },
+  "این راهنما ترتیب و اتصالات را می‌دهد؛ ولتاژ/جریان آنالوگ و پایداری نهایی نیازمند تست روی برد است. ابتدا تغذیه را بساز و تست کن، بعد بلوک‌به‌بلوک جلو برو. همه پایه‌های VCC را به ریل +5V و همه GND را به ریل زمین وصل کن (در جدول‌های نت تکرار نشده‌اند).": {
+    "en": "This guide provides the arrangements and connections; Analog voltage/current and final stability require on-board testing. Build and test the feed first, then move forward block by block. Connect all VCC pins to the +5V rail and all GND pins to the ground rail (not repeated in the net tables).",
+    "ru": "В этом руководстве описаны механизмы и соединения; Аналоговое напряжение/ток и конечная стабильность требуют встроенного тестирования. Сначала создайте и протестируйте канал, а затем продвигайтесь вперед блок за блоком. Подключите все контакты VCC к шине +5 В, а все контакты GND — к шине заземления (не повторяется в таблицах цепей)."
+  },
+  "این شبکه مبدأ دیجیتال مستقل ندارد یا بخشی از شبکهٔ تغذیه/آنالوگ است.": {
+    "en": "This network does not have an independent digital origin or is part of the feed/analog network.",
+    "ru": "Эта сеть не имеет независимого цифрового источника и не является частью прямой/аналоговой сети."
+  },
+  "این محاسبات دستی‌اند؛ رفتار آنالوگ واقعی نیازمند SPICE + بنچ‌تست است.": {
+    "en": "These calculations are manual; True analog behavior requires SPICE + Benchtest.",
+    "ru": "Эти расчеты выполняются вручную; Истинное аналоговое поведение требует SPICE + Benchtest."
+  },
+  "این پایه با دیگر پایه‌های NC اتصال ندارد. اگر خروجی داخلی مدل شده باشد مقدارش در جدول دیده می‌شود؛ NC را زمین یا صفر در نظر نگیر.": {
+    "en": "This pin is not connected with other NC pins. If the internal output is modeled, its value can be seen in the table; Do not treat NC as ground or zero.",
+    "ru": "Эта вывод не связана с другими выводами ЧПУ. Если моделируется внутренний выход, его значение можно увидеть в таблице; Не рассматривайте NC как землю или ноль."
+  },
+  "این گیت‌ها آزمون جداگانه ندارند؛ در مراحل ارقام آزمایش می‌شوند.": {
+    "en": "These gates do not have a separate test; They are tested in stages.",
+    "ru": "Эти вентиль не проходят отдельного теста; Они проходят поэтапное тестирование."
+  },
+  "ب) نقشه جای‌گذاری (بلوک‌به‌بلوک، به ترتیب مونتاژ)": {
+    "en": "b) Placement schematic (block by block, in assembly order)",
+    "ru": "б) Схема размещения (поблочно, в порядке сборки)"
+  },
+  "با سوکت": {
+    "en": "with socket",
+    "ru": "с розеткой"
+  },
+  "با فشردن هر کلید، پایهٔ خروجی متناظر U14 (۳ برای SET، ۴ برای HOUR+، ۱۰ برای MIN+، ۱۱ برای SEC RESET) از حدود ۰ به حدود ۵ ولت می‌رود و با رهاکردن برمی‌گردد.": {
+    "en": "As each key is pressed, the corresponding output pin of U14 (3 for SET, 4 for HOUR+, 10 for MIN+, 11 for SEC RESET) goes from about 0 to about 5V and back when released.",
+    "ru": "При нажатии каждой клавиши соответствующий выходной контакт U14 (3 для SET, 4 для HOUR+, 10 для MIN+, 11 для SEC RESET) переходит от примерно 0 до примерно 5 В и обратно при отпускании."
+  },
+  "با مقدار": {
+    "en": "with amount",
+    "ru": "с суммой"
+  },
+  "با چرخ ماوس زوم و با درگ جابه‌جا شوید.": {
+    "en": "Zoom with the mouse wheel and move with drag.",
+    "ru": "Масштабируйте колесо мыши и перемещайте перетаскиванием."
+  },
+  "بارگذاری حالت اولیه فقط ابزار آزمایش است؛ دکمهٔ فیزیکی مدار نیست.": {
+    "en": "Initial mode loading is only a testing tool; The physical button does not work.",
+    "ru": "Загрузка начального режима — это всего лишь инструмент тестирования; Физическая кнопка не работает."
+  },
+  "بازخورد اسیلاتور": {
+    "en": "Oscillator feedback",
+    "ru": "Обратная связь генератора"
+  },
+  "بازرسی تمام قطعات": {
+    "en": "Inspect all components",
+    "ru": "Осмотр всех компонентов"
+  },
+  "بازنشانی تقسیم‌کننده؛": {
+    "en": "reset divider;",
+    "ru": "сброс делителя;"
+  },
+  "بازنشانی ناهمگام با اولویت": {
+    "en": "Asynchronous reset with priority",
+    "ru": "Асинхронный сброс с приоритетом"
+  },
+  "بازنشانی کلی": {
+    "en": "Master reset",
+    "ru": "Общий сброс"
+  },
+  "بازگشت در مراحل فقط نمایش تاریخچه است؛ اقدام جدید از آخرین حالت مدار اجرا می‌شود.": {
+    "en": "Going back in steps is just a display of history; The new action is executed from the last state of the circuit.",
+    "ru": "Возвращаться шагами назад — это всего лишь отображение истории; Новое действие выполняется из последнего состояния схемы."
+  },
+  "باشد (نه آند-مشترک) و کریستال": {
+    "en": "be (not anode-common) and crystal",
+    "ru": "быть (не анодно-общий) и кристаллический"
+  },
+  "بالاکش کلیدها + POR": {
+    "en": "Pull up keys + POR",
+    "ru": "Подтянуть клавиши + POR"
+  },
+  "بایاس اسیلاتور": {
+    "en": "Oscillator bias",
+    "ru": "Смещение генератора"
+  },
+  "بایاس:": {
+    "en": "Bias:",
+    "ru": "Предвзятость:"
+  },
+  "بخش": {
+    "en": "section",
+    "ru": "раздел"
+  },
+  "بخش نقشه": {
+    "en": "Schematic section",
+    "ru": "Раздел схемы"
+  },
+  "بدون تغییر نت در این گام؛ حالت پایدار.": {
+    "en": "without changing the net in this step; steady state",
+    "ru": "без изменения ноты на этом этапе; устойчивое состояние"
+  },
+  "بدون لبهٔ تازه برای": {
+    "en": "No fresh edge for",
+    "ru": "Нет свежего края для"
+  },
+  "بدون هم‌پوشانی · مرحله‌به‌مرحله · PDF": {
+    "en": "No Overlap · Step by Step · PDF",
+    "ru": "Без перекрытия · Шаг за шагом · PDF"
+  },
+  "برای ICهای چهارده‌پایه": {
+    "en": "For fourteen-pin ICs",
+    "ru": "Для четырнадцатиконтактных микросхем"
+  },
+  "برای U1 و U3..U8": {
+    "en": "For U1 and U3..U8",
+    "ru": "Для U1 и U3..U8"
+  },
+  "برای دیدن مبدأ و تمام مقصدها روی نام اتصال یک پایه بزن.": {
+    "en": "Tap on the connection name to see the origin and all destinations.",
+    "ru": "Нажмите на имя соединения, чтобы увидеть источник и все пункты назначения."
+  },
+  "برای شروع، سناریوی «انتقال دقیقه» را انتخاب کن و دو بار «۱ ثانیه جلو» بزن؛ سپس با نوار مراحل به عقب برگرد. روشن‌شدن D6_ST و ریست دهگان ثانیه را جدا می‌بینی.": {
+    "en": "To start, select the \"Move Minutes\" scenario and press \"1 second forward\" twice; Then go back with the steps bar. You can see D6_ST turning on and resetting the tenths of a second separately.",
+    "ru": "Для начала выберите сценарий «Переместить минуты» и дважды нажмите «на 1 секунду вперед»; Затем вернитесь к панели шагов. Вы можете видеть, как D6_ST включается и сбрасывает десятые доли секунды отдельно."
+  },
+  "برد پرفراژ یا PCB": {
+    "en": "Perforated board or PCB",
+    "ru": "Перфорированная плата или печатная плата"
+  },
+  "بررسی جدول‌به‌جدول در شبیه‌ساز": {
+    "en": "Check table by table in simulator",
+    "ru": "Проверьте таблицу за таблицей в симуляторе"
+  },
+  "بررسی سختی و ارزش (تمام‌ترانزیستوری)": {
+    "en": "Checking the hardness and value (all-transistor)",
+    "ru": "Проверка твердости и номинала (полностью транзисторный)"
+  },
+  "برو به بخش…": {
+    "en": "Go to section…",
+    "ru": "Перейти в раздел…"
+  },
+  "برچسب‌های هم‌نام = اتصال الکتریکی (کلیک کنید تا مسیر نت روی کل نقشه ردیابی شود)؛ تقاطع بدون نقطه = بدون اتصال؛ نقطه = گره هم‌نت.": {
+    "en": "Labels of the same name = electrical connection (click to trace the path of the net over the entire schematic); intersection without point = no connection; Point = node of the same net.",
+    "ru": "Одноименные метки = электрическое соединение (нажмите, чтобы проследить путь сети по всей схеме); пересечение без точки = нет соединения; Точка = узел той же сети."
+  },
+  "برچسب‌های هم‌نام = اتصال الکتریکی.": {
+    "en": "Labels of the same name = electrical connection.",
+    "ru": "Одноимённые метки = электрическое подключение."
+  },
+  "بزرگ‌نمایی": {
+    "en": "zoom in",
+    "ru": "увеличить масштаб"
+  },
+  "بعد از 59:59 یکان ساعت زیاد می‌شود. تنظیم: SET، سپس HOUR+، دوباره SET.": {
+    "en": "After 59:59, one hour increases. Setting: SET, then HOUR+, SET again.",
+    "ru": "После 59:59 один час увеличивается. Настройка: SET, затем HOUR+, снова SET."
+  },
+  "بعد از دیود محافظ": {
+    "en": "After the protective diode",
+    "ru": "После защитного диода"
+  },
+  "بعد از روشن‌کردن، پایهٔ ۳ آی‌سی U13 حدود یک ثانیه نزدیک ۵ ولت و بعد نزدیک ۰ ولت می‌شود؛ با فشار کلید MASTER RESET دوباره ۵ ولت می‌شود. در این مرحله فقط همین پایه را بسنج (ورودی‌های هنوز وصل‌نشده ممکن است بقیهٔ گیت‌ها را بی‌قرار کنند).": {
+    "en": "After turning on, pin 3 of IC U13 becomes close to 5V for about one second and then close to 0V; By pressing the MASTER RESET key, it becomes 5 volts again. Measure only this pin at this point (not-yet-connected inputs may unsettle the rest of the gates).",
+    "ru": "После включения напряжение на выводе 3 микросхемы U13 примерно на одну секунду становится близким к 5 В, а затем к 0 В; При нажатии клавиши MASTER RESET оно снова становится 5 Вольт. В этой точке измерьте только этот контакт (еще не подключенные входы могут вывести из строя остальные элементы)."
+  },
+  "بعد از هر 59 ثانیه، یکان دقیقه یکی زیاد می‌شود. تنظیم: SET را بزن، با MIN+ دقیقه را زیاد کن، دوباره SET.": {
+    "en": "After every 59 seconds, one minute is added. Setting: Press SET, increase minute with MIN+, SET again.",
+    "ru": "Через каждые 59 секунд добавляется одна минута. Настройка: нажмите SET, увеличьте минуты с помощью MIN+, снова установите SET."
+  },
+  "بعدی ‹": {
+    "en": "next ‹",
+    "ru": "следующий <"
+  },
+  "بلااستفاده — ورودی‌ها GND": {
+    "en": "Unused — Inputs GND",
+    "ru": "Не используется — входы GND"
+  },
+  "بنفش": {
+    "en": "purple",
+    "ru": "фиолетовый"
+  },
+  "به (پایه/ریل)": {
+    "en": "to (pin/rail)",
+    "ru": "к (выводу/шине)"
+  },
+  "به:": {
+    "en": "to:",
+    "ru": "к:"
+  },
+  "بیس 2N3904": {
+    "en": "Base 2N3904",
+    "ru": "База 2Н3904"
+  },
+  "بیس ترانزیستور کولن": {
+    "en": "colon transistor base",
+    "ru": "база транзистора двоеточия"
+  },
+  "بیس؛ کنترل": {
+    "en": "base; Control",
+    "ru": "база; Контроль"
+  },
+  "ت) سیم‌کشی کامل نت‌به‌نت": {
+    "en": "t) complete net-to-net wiring",
+    "ru": "t) полная проводка между сетями"
+  },
+  "تأیید نهایی سخت‌افزار نیازمند نمونه‌سازی و تست روی برد است؛ این نقشه از نت‌لیست تأییدشده رفتاری تولید شده.": {
+    "en": "Final hardware verification requires prototyping and on-board testing; This schematic is generated from the verified behavioral netlist.",
+    "ru": "Окончательная проверка оборудования требует создания прототипа и встроенного тестирования; Эта схема создается на основе проверенного поведенческого списка соединений."
+  },
+  "تاگل حالت SET": {
+    "en": "SET mode toggle",
+    "ru": "Переключение режима SET"
+  },
+  "تحلیل صادقانهٔ سه معماری": {
+    "en": "An honest analysis of three architectures",
+    "ru": "Честный анализ трёх архитектур"
+  },
+  "ترانزیستور": {
+    "en": "Transistor",
+    "ru": "Транзистор"
+  },
+  "ترانزیستور 2N3904": {
+    "en": "2N3904 transistor",
+    "ru": "Транзистор 2N3904"
+  },
+  "ترانزیستور 2N3904. سطح صاف رو به پایین نقشه؛ در نمای رو از چپ: E (۱)، B (۲)، C (۳).": {
+    "en": "2N3904 transistor. smooth surface downwards schematic; In front view from left: E (1), B (2), C (3).",
+    "ru": "Транзистор 2N3904. схема гладкой поверхности вниз; Вид спереди слева: E (1), B (2), C (3)."
+  },
+  "ترانزیستور NPN درایور دو LED کولن. CLK1HZ از R_CB به بیس می‌رسد؛ فرمان ۱ مسیر کلکتور به امیتر را روشن می‌کند. فرمان روشن/خاموش را نشان می‌دهیم، نه جریان واقعی یا ولتاژ بیس.": {
+    "en": "NPN transistor driver of two colon LEDs. CLK1HZ from R_CB goes to base; Command 1 turns on the collector-to-emitter path. We show the on/off command, not the actual current or base voltage.",
+    "ru": "Драйвер NPN-транзистора двух светодиодов двоеточия. CLK1HZ от R_CB уходит в базу; Команда 1 включает путь коллектор-эмиттер. Мы показываем команду включения/выключения, а не фактический ток или базовое напряжение."
+  },
+  "ترانزیستوری": {
+    "en": "Transistor",
+    "ru": "Транзистор"
+  },
+  "تست کامل: SET را بزن، با HOUR+ ساعت را 23 و با MIN+ دقیقه را 59 کن، دوباره SET. حداکثر یک دقیقه بعد باید 00:00:00 نمایش داده شود. MASTER RESET همه را 00:00:00 می‌کند.": {
+    "en": "Complete test: press SET, set hour to 23 with HOUR+ and minute to 59 with MIN+, SET again. 00:00:00 should be displayed at most one minute later. MASTER RESET resets all to 00:00:00.",
+    "ru": "Завершите тест: нажмите SET, установите час на 23 с помощью HOUR+ и минуты на 59 с помощью MIN+, снова установите SET. 00:00:00 должно отображаться максимум через одну минуту. MASTER RESET сбрасывает все на 00:00:00."
+  },
+  "تست کامل: ۵۹→۶۰، ۵۹:۵۹→۱:۰۰، ۲۳:۵۹:۵۹→۰۰:۰۰:۰۰ و SET/ریست.": {
+    "en": "Full test: 59→60, 59:59→1:00, 23:59:59→00:00:00 and SET/RESET.",
+    "ru": "Полный тест: 59→60, 59:59→1:00, 23:59:59→00:00:00 и УСТАНОВКА/СБРОС."
+  },
+  "تعداد": {
+    "en": "quantity",
+    "ru": "количество"
+  },
+  "تعداد قطعات": {
+    "en": "number of components",
+    "ru": "количество компонентов"
+  },
+  "تغذیه": {
+    "en": "power supply",
+    "ru": "питание"
+  },
+  "تغذیه + decoupling": {
+    "en": "Power supply + decoupling",
+    "ru": "Питание + развязка"
+  },
+  "تغذیه قطع": {
+    "en": "power off",
+    "ru": "питание отключено"
+  },
+  "تغذیه قطع؛ سطوح دیجیتال معتبر نیستند.": {
+    "en": "interrupted power supply; Digital levels are not valid.",
+    "ru": "прерывание питания; Цифровые уровни недействительны."
+  },
+  "تغذیه و ریل‌ها": {
+    "en": "Power supply and rails",
+    "ru": "Питание и шины"
+  },
+  "تغذیه ۵ V از 7805": {
+    "en": "5 V supply from 7805",
+    "ru": "Питание 5 В от 7805"
+  },
+  "تغذیه: J1→D1→U16 + خازن‌های ورودی/خروجی + C_BULK. بدون بقیه مدار، خروجی U16 را اندازه بگیر: باید ≈۵V باشد.": {
+    "en": "Power supply: J1→D1→U16 + input/output capacitors + C_BULK. Without the rest of the circuit, measure the output of U16: it should be ≈5V.",
+    "ru": "Источник питания: J1→D1→U16 + входные/выходные конденсаторы + C_BULK. Без остальной схемы измерьте выход U16: он должен быть ≈5В."
+  },
+  "تغییر حالت تنظیم؛ یک کلیک معادل فشار و رهاکردن": {
+    "en": "Changing the setting mode; One click is equivalent to pressing and releasing",
+    "ru": "Изменение режима настройки; Один щелчок эквивалентен нажатию и отпусканию"
+  },
+  "تقاطع بدون نقطه = بدون اتصال؛ نقطه = گره هم‌نت.": {
+    "en": "intersection without point = no connection; Point = node of the same net.",
+    "ru": "пересечение без точки = нет соединения; Точка = узел той же сети."
+  },
+  "تقسیم‌کننده خاموش یا در بازنشانی نگه داشته شده است؛ لبه‌ای در انتظار نیست": {
+    "en": "Splitter is off or held in reset; There is no pending edge",
+    "ru": "Сплиттер выключен или находится в состоянии сброса; Нет готового края"
+  },
+  "تقسیم‌کننده+اسیلاتور؛ فقط ۶ پایه وصل می‌شود": {
+    "en": "divider+oscillator; Only 6 pins are connected",
+    "ru": "делитель+осциллятор; Подключено всего 6 контактов."
+  },
+  "تقسیم‌کنندهٔ ۱۴ مرحله‌ای با اسیلاتور. در مدل هر سیکل ایده‌آل کریستال یک شمارش می‌سازد؛ Q14 پس از هر ۸۱۹۲ سیکل تغییر می‌کند و فرکانس کامل آن ۲Hz است. پایه‌های اسیلاتور آنالوگ‌اند؛ خروجی‌های Q بدون اتصال هم قابل بازرسی‌اند.": {
+    "en": "14 stage divider with oscillator. In the model, each ideal crystal cycle makes a count; Q14 changes after every 8192 cycles and its full frequency is 2Hz. Oscillator pins are analog; Q outputs can also be inspected without connection.",
+    "ru": "14-ступенчатый делитель с генератором. В модели важен каждый идеальный кристаллический цикл; Q14 меняется после каждых 8192 циклов, и его полная частота составляет 2 Гц. Выводы осцилляторов являются аналоговыми; Выходы Q также можно проверять без подключения."
+  },
+  "تقسیم‌کنندهٔ ۱۵ مرحله": {
+    "en": "Divider of 15 steps",
+    "ru": "Делитель на 15 ступеней"
+  },
+  "تمام قطعات و پایه‌ها روی نقشهٔ زنده؛ بازرسی ورودی/خروجی، ردیابی اتصالات، ریزگام انتشار، شکل‌موج و سناریوهای انتقال دقیقه و نیمه‌شب. مدل منطقی با حدود آنالوگ مشخص.": {
+    "en": "All parts and pins on the live schematic; I/O inspection, connection tracing, propagation microsteps, waveforms, and minute and midnight transfer scenarios. Logical model with defined analog limits.",
+    "ru": "Все детали и выводы на живой схеме; Проверка ввода-вывода, отслеживание соединений, микрошаги распространения, формы сигналов, а также минутные и полуночные сценарии передачи. Логическая модель с определенными аналоговыми пределами."
+  },
+  "تمام پایه‌ها؛ ورودی / خروجی / دو سر": {
+    "en": "all pins; Input / output / two heads",
+    "ru": "все выводы; Вход/выход/две головки"
+  },
+  "تمام‌ترانزیستوری": {
+    "en": "All-transistor",
+    "ru": "Полностью транзисторный"
+  },
+  "تمیزکردن لبهٔ 1Hz": {
+    "en": "1Hz edge cleaning",
+    "ru": "Очистка кромок 1 Гц"
+  },
+  "تنظیم": {
+    "en": "setting",
+    "ru": "параметр"
+  },
+  "تنظیم / SET": {
+    "en": "Setting / SET",
+    "ru": "Настройка/УСТАНОВКА"
+  },
+  "توان": {
+    "en": "power",
+    "ru": "мощность"
+  },
+  "توان (W)": {
+    "en": "Power (W)",
+    "ru": "Мощность (Вт)"
+  },
+  "توزیع قطعات در کل ساعت": {
+    "en": "Component distribution across the clock",
+    "ru": "Распределение компонентов по часам"
+  },
+  "توضیح": {
+    "en": "explanation",
+    "ru": "объяснение"
+  },
+  "توقف": {
+    "en": "stop",
+    "ru": "останавливаться"
+  },
+  "تولید خودکار از netlist.csv —": {
+    "en": "Automatic generation of netlist.csv —",
+    "ru": "Автоматическое создание netlist.csv —"
+  },
+  "تولیدشده از": {
+    "en": "Produced from",
+    "ru": "Произведено из"
+  },
+  "ث) ترتیب مونتاژ و تست مرحله‌ای": {
+    "en": "(e) The order of assembly and step-by-step testing",
+    "ru": "(д) Порядок сборки и поэтапное тестирование"
+  },
+  "ثانیه / دقیقه": {
+    "en": "seconds / minutes",
+    "ru": "секунды/минуты"
+  },
+  "ثانیه‌ها باید از 00 تا 59 بشمارند و بعد از 59 به 00 برگردند. کلید SEC RESET ثانیه‌ها را صفر می‌کند.": {
+    "en": "Seconds should count from 00 to 59 and return to 00 after 59. The SEC RESET key resets the seconds to zero.",
+    "ru": "Секунды должны отсчитываться от 00 до 59 и возвращаться к 00 после 59. Клавиша SEC RESET сбрасывает секунды на ноль."
+  },
+  "ثبت ورودی داده در لبهٔ بالارونده": {
+    "en": "Data input register on rising edge",
+    "ru": "Регистр ввода данных по нарастающему фронту"
+  },
+  "جای‌گذاری بلوکی همهٔ": {
+    "en": "Block placement of all",
+    "ru": "Блочное размещение всех"
+  },
+  "جای‌گذاری بلوکی همهٔ قطعات با نام و مقدار، سیم‌کشی کامل نت‌به‌نت، کد رنگ مقاومت‌ها و کد/قطبیت خازن‌ها، ترتیب مونتاژ و تست. نسخهٔ PDF قابل‌پرینت هم دارد.": {
+    "en": "Block placement of all parts with name and quantity, complete net-to-net wiring, color code of resistors and code/polarity of capacitors, order of assembly and testing. It also has a printable PDF version.",
+    "ru": "Блок размещения всех деталей с указанием названия и количества, полной межсетевой проводки, цветового кода резисторов и кода/полярности конденсаторов, порядка сборки и тестирования. У него также есть версия для печати в формате PDF."
+  },
+  "جدول قطعات و پایه‌ها لازم است.": {
+    "en": "A table of parts and pins is required.",
+    "ru": "Необходима таблица деталей и выводов."
+  },
+  "جریان سگمنت:": {
+    "en": "Segment current:",
+    "ru": "Ток сегментов:"
+  },
+  "جریان کریستال": {
+    "en": "crystal current",
+    "ru": "кристаллический ток"
+  },
+  "جستجو": {
+    "en": "search",
+    "ru": "поиск"
+  },
+  "جستجوی قطعه یا نت یا پایه": {
+    "en": "Search for component, net, or pin",
+    "ru": "Поиск компонента, цепи или вывода"
+  },
+  "جستجوی نت یا قطعه… مثلاً CLK1HZ یا U3": {
+    "en": "Searching for a net or component… eg CLK1HZ or U3",
+    "ru": "Поиск ноты или произведения… например, CLK1HZ или U3."
+  },
+  "جمع قطعات اصلی: ۱۶ IC + ۶ نمایشگر + ۱ کریستال + ۵۳ مقاومت + ۲۸ خازن + ۲ دیود + ۱ ترانزیستور + ۵ کلید + ۲ LED + ۱ کانکتور =": {
+    "en": "Total of main parts: 16 IC + 6 display + 1 crystal + 53 resistors + 28 capacitors + 2 diodes + 1 transistor + 5 keys + 2 LEDs + 1 connector =",
+    "ru": "Общее количество основных деталей: 16 микросхем + 6 дисплеев + 1 кристалл + 53 резистора + 28 конденсаторов + 2 диода + 1 транзистор + 5 ключей + 2 светодиода + 1 разъем ="
+  },
+  "جک DC": {
+    "en": "DC jack",
+    "ru": "разъем постоянного тока"
+  },
+  "جک DC آداپتوری / ترمینال پیچی": {
+    "en": "DC jack adapter / screw terminal",
+    "ru": "Адаптер постоянного тока / винтовая клемма"
+  },
+  "حالت": {
+    "en": "mode",
+    "ru": "режим"
+  },
+  "حالت تنظیم": {
+    "en": "Setting mode",
+    "ru": "Режим настройки"
+  },
+  "حالت فعلی مدار؛ یکی از کلیدهای گام یا یک سناریو را انتخاب کن.": {
+    "en": "the current state of the circuit; Choose one of the step keys or a scenario.",
+    "ru": "текущее состояние схемы; Выберите один из шагов или сценария."
+  },
+  "حالت پایدار": {
+    "en": "steady state",
+    "ru": "устойчивое состояние"
+  },
+  "حتماً نوع NP0/C0G.": {
+    "en": "Definitely NP0/C0G type.",
+    "ru": "Определенно тип NP0/C0G."
+  },
+  "حداقل ۵۰۰mA": {
+    "en": "At least 500mA",
+    "ru": "Не менее 500 мА"
+  },
+  "حفاظت ورودی / تخلیه POR": {
+    "en": "POR input/output protection",
+    "ru": "Защита входа/выхода POR"
+  },
+  "حفاظت پلاریتهٔ ورودی": {
+    "en": "Input polarity protection",
+    "ru": "Защита входной полярности"
+  },
+  "حکم:": {
+    "en": "Verdict:",
+    "ru": "Вердикт:"
+  },
+  "خازن": {
+    "en": "capacitor",
+    "ru": "конденсатор"
+  },
+  "خازن الکترولیتی": {
+    "en": "Electrolytic capacitor",
+    "ru": "Электролитический конденсатор"
+  },
+  "خازن بای‌پس 100nF (کد 104) کنار آی‌سی U": {
+    "en": "100nF bypass capacitor (code 104) next to IC U",
+    "ru": "Конденсатор 100 нФ (код 104) рядом с IC U"
+  },
+  "خازن بای‌پس ۱۰۰nF بین VCC و GND، نزدیک آی‌سی": {
+    "en": "100nF bypass capacitor between VCC and GND, near IC",
+    "ru": "Развязывающий конденсатор 100 нФ между VCC и GND, рядом с IC"
+  },
+  "خازن فیلتر یا ذخیرهٔ تغذیه؛ اتصال دو سر و قطبیت طبق نت‌لیست نشان داده می‌شود. بار، جریان و موجک تغذیه در شبیه‌سازی منطقی حل نشده‌اند.": {
+    "en": "filter capacitor or power supply; The two ends connection and polarity are shown according to the netlist. Load, current and supply ripple are not resolved in logical simulation.",
+    "ru": "конденсатор фильтра или блок питания; Соединение двух концов и полярность показаны в соответствии со списком соединений. Нагрузка, ток и пульсации питания не учитываются при логическом моделировании."
+  },
+  "خازن ۱µF همراه مقاومت بالاکش ۱۰۰kΩ برای دیبانس: τ=R×C=0.1s. مقدار صفر/یکِ گره خام فقط قرارداد کلید تمیز است، نه منحنی واقعی شارژ این خازن.": {
+    "en": "1µF capacitor with 100kΩ pull-up resistor for debouncing: τ=R×C=0.1s. The zero/one value of the raw node is just the clean key convention, not the actual charge curve of this capacitor.",
+    "ru": "Конденсатор 1 мкФ с подтягивающим резистором 100 кОм для разрыва соединения: τ=R×C=0,1 с. Значение ноль/единица необработанного узла — это просто соглашение о чистом ключе, а не фактическая кривая заряда этого конденсатора."
+  },
+  "خازن‌ها — کد روی بدنه و قطبیت": {
+    "en": "Capacitors — code on body and polarity",
+    "ru": "Конденсаторы — код на корпусе и полярность"
+  },
+  "خازن‌ها: 2×18pF کریستال · 5×1uF دیبانس · 10uF POR · 15×100nF بای‌پس": {
+    "en": "Capacitors: 2 x 18pF crystal · 5 x 1uF debounce · 10uF POR · 15 x 100nF bypass",
+    "ru": "Конденсаторы: 2 кристаллических по 18 пФ · 5 развязывающих по 1 мкФ · POR 10 мкФ · 15 байпасных по 100 нФ"
+  },
+  "خاموش": {
+    "en": "off",
+    "ru": "выкл"
+  },
+  "خاموش‌شدن؛ جز زمین همهٔ پایه‌ها نامعلوم‌اند و زمان مدل متوقف است": {
+    "en": "turn off Except for the ground, all pins are unknown and the time of the model is stopped",
+    "ru": "выключить Кроме земли, все выводы неизвестны и время модели остановлено"
+  },
+  "خاموش‌کردن": {
+    "en": "turn off",
+    "ru": "выключать"
+  },
+  "خاکستری": {
+    "en": "gray",
+    "ru": "серый"
+  },
+  "خروجی": {
+    "en": "output",
+    "ru": "выход"
+  },
+  "خروجی اسیلاتور": {
+    "en": "Oscillator output",
+    "ru": "Выход генератора"
+  },
+  "خروجی تغذیه": {
+    "en": "Power output",
+    "ru": "Выход питания"
+  },
+  "خروجی ۲ هرتز CD4060": {
+    "en": "2 Hz CD4060 output",
+    "ru": "Выход CD4060 2 Гц"
+  },
+  "خط تاگل فلیپ‌فلاپ ۱": {
+    "en": "Flip-flop toggle line 1",
+    "ru": "Линия переключения триггера 1"
+  },
+  "خط تاگل فلیپ‌فلاپ ۲": {
+    "en": "Flip-flop toggle line 2",
+    "ru": "Линия переключения триггера 2"
+  },
+  "خطای مدل:": {
+    "en": "Model error:",
+    "ru": "Ошибка модели:"
+  },
+  "خط‌چین آبی: راهنمای ارتباط، نه سیم اضافه": {
+    "en": "The blue line: the communication guide, not the extension cord",
+    "ru": "Синяя линия: направляющая для связи, а не удлинитель"
+  },
+  "داخل ساعت چه اتفاقی می‌افتد؟": {
+    "en": "What happens inside the clock?",
+    "ru": "Что происходит внутри часов?"
+  },
+  "داخل قطعه به هم وصل‌اند؛ سیم نمی‌خواهند.": {
+    "en": "They are connected inside the component; They don't want wires.",
+    "ru": "Они соединены внутри детали; Им не нужны провода."
+  },
+  "داشبورد تعاملی مقایسهٔ CMOS با نسخهٔ کاملاً گسسته (بدون هیچ IC): شمارش قطعات هر بلوک، مدار سلول‌های TFF/DTL/دیکودر، و حکم «آیا ارزش دارد».": {
+    "en": "An interactive dashboard comparing CMOS with a fully discrete version (no ICs): per-block part count, TFF/DTL/decoder cell circuitry, and \"is it worth it\" verdict.",
+    "ru": "Интерактивная панель мониторинга, сравнивающая CMOS с полностью дискретной версией (без микросхем): количество деталей на блок, схема ячейки TFF/DTL/декодера и вердикт «стоит ли оно того»."
+  },
+  "در این گام:": {
+    "en": "In this step:",
+    "ru": "На этом шаге:"
+  },
+  "در غیر این صورت، همان CMOS را نگه دار و نسخهٔ ترانزیستوری را به‌عنوان «مطالعهٔ طراحی» مستند کن.": {
+    "en": "Otherwise, keep the same CMOS and document the transistor version as a \"design study\".",
+    "ru": "В противном случае сохраните ту же CMOS и задокументируйте версию транзистора как «проектное исследование»."
+  },
+  "درایور سگمنت (امیتر-فالوور)": {
+    "en": "Segment driver (emitter-follower)",
+    "ru": "Сегментный драйвер (эмиттер-повторитель)"
+  },
+  "درایور کولن": {
+    "en": "colon driver",
+    "ru": "драйвер двоеточия"
+  },
+  "درک عمیق bistable، steering، DTL، ماتریس دیودی، race و reset.": {
+    "en": "Deep understanding of bistable, steering, DTL, diode matrix, race and reset.",
+    "ru": "Глубокое понимание бистабильного режима, рулевого управления, DTL, диодной матрицы, гонки и сброса."
+  },
+  "دقت": {
+    "en": "precision",
+    "ru": "точность"
+  },
+  "دقت زمان‌keeping در هر دو": {
+    "en": "Time keeping accuracy in both",
+    "ru": "Точность измерения времени в обоих случаях"
+  },
+  "دقیقه": {
+    "en": "minute",
+    "ru": "минута"
+  },
+  "دقیقه‌ها باید از 00 تا 59 بشمارند و بعد از 59 به 00 برگردند.": {
+    "en": "Minutes should count from 00 to 59 and return to 00 after 59.",
+    "ru": "Минуты должны отсчитываться от 00 до 59 и возвращаться к 00 после 59."
+  },
+  "دهگان ثانیه": {
+    "en": "seconds tens",
+    "ru": "десятки секунд"
+  },
+  "دهگان ثانیه (MOD-6)": {
+    "en": "seconds tens (MOD-6)",
+    "ru": "десятки секунд (MOD-6)"
+  },
+  "دهگان ثانیه ۶ شد؛ صفرشدن و کری به دقیقه": {
+    "en": "seconds tens digit became 6; zeroed and carried to minutes",
+    "ru": "разряд десятков секунд стал 6; обнулился и перенёс единицу в минуты"
+  },
+  "دهگان دقیقه": {
+    "en": "minutes tens",
+    "ru": "десятки минут"
+  },
+  "دهگان دقیقه (MOD-6)": {
+    "en": "minutes tens (MOD-6)",
+    "ru": "десятки минут (MOD-6)"
+  },
+  "دهگان دقیقه ۶ شد؛ صفرشدن و کری به ساعت": {
+    "en": "minutes tens digit became 6; zeroed and carried to hours",
+    "ru": "разряд десятков минут стал 6; обнулился и перенёс единицу в часы"
+  },
+  "دهگان ساعت": {
+    "en": "hours tens",
+    "ru": "десятки часов"
+  },
+  "دهگان ساعت (MOD-3)": {
+    "en": "hours tens (MOD-3)",
+    "ru": "десятки часов (MOD-3)"
+  },
+  "دهگان ساعت ۲ شد": {
+    "en": "hours tens became 2",
+    "ru": "Десятки часов стали 2"
+  },
+  "دو LED با 1Hz چشمک می‌زنند": {
+    "en": "Two LEDs blink at 1Hz",
+    "ru": "Два светодиода мигают с частотой 1 Гц."
+  },
+  "دو سر سیم لاکی را با هویه/سنباده لاک‌برداری کن، فقط سرها را لحیم کن؛ بدنهٔ سیم عایق است و می‌تواند از روی سیم‌های دیگر رد شود.": {
+    "en": "Remove the lacquer from the two ends of the lacquered wire with a pick/sandpaper, just solder the ends; The body of the wire is insulated and can pass over other wires.",
+    "ru": "Удалите лак с двух концов лакированной проволоки с помощью кирки/наждачной бумаги, просто припаяйте концы; Тело провода изолировано и может проходить над другими проводами."
+  },
+  "دو فلیپ‌فلاپ D (÷۲ و SET)": {
+    "en": "Two D flip-flops (÷2 and SET)",
+    "ru": "Два D-триггера (÷2 и SET)"
+  },
+  "دو فلیپ‌فلاپ D. در FF1، اتصال Q̅ به D تقسیم بر دو می‌سازد و SET1 هنگام ریست Q1 را یک می‌کند. FF2 با لبهٔ کلید SET حالت تنظیم را عوض می‌کند. جدول پایه‌ها ورودی داده و کلاک هر دو را مشخص می‌کند.": {
+    "en": "Two flip-flops D. In FF1, connecting Q̅ to D creates a divide-by-two and SET1 sets Q1 to one when reset. FF2 changes the setting mode with the edge of the SET key. The table of pins defines both data and clock inputs.",
+    "ru": "Два триггера D. В FF1 подключение Q̅ к D создает деление на два, а SET1 устанавливает Q1 в единицу при сбросе. FF2 меняет режим настройки краем клавиши SET. Таблица выводов определяет входы данных и часов."
+  },
+  "دو نکتهٔ حیاتی قبل از خرید:": {
+    "en": "Two important points before buying:",
+    "ru": "Два важных момента перед покупкой:"
+  },
+  "دو ورودی": {
+    "en": "Two entrances",
+    "ru": "Два входа"
+  },
+  "دوربین رخداد (پرش به قطعهٔ فعال)": {
+    "en": "Event camera (jump to active part)",
+    "ru": "Камера событий (перейти к активной детали)"
+  },
+  "دکمه/حالت": {
+    "en": "button/mode",
+    "ru": "кнопка/режим"
+  },
+  "دکمه‌ها + دیبانس": {
+    "en": "Buttons + debouncing",
+    "ru": "Пуговицы + антидребезг"
+  },
+  "دکمه‌ها و دیبانس": {
+    "en": "Buttons and debouncing",
+    "ru": "Кнопки и антидребезг"
+  },
+  "دیتاشیت رسمی سازنده": {
+    "en": "Manufacturer's official datasheet",
+    "ru": "Официальный паспорт производителя"
+  },
+  "دیود": {
+    "en": "Diode",
+    "ru": "Диод"
+  },
+  "دیود 1N4007 به‌صورت سری در ورودی برای حفاظت پلاریته است. جریان متعارف در حالت مستقیم از آنود به کاتد می‌رود؛ افت ولتاژ این مسیر در مدل محاسبه نشده.": {
+    "en": "A 1N4007 diode is in series at the input for polarity protection. Conventional current goes directly from the anode to the cathode; The voltage drop of this route is not calculated in the model.",
+    "ru": "Диод 1N4007 включен последовательно на входе для защиты от полярности. Обычный ток идет напрямую от анода к катоду; Падение напряжения на этом маршруте в модели не рассчитывается."
+  },
+  "دیود 1N4148": {
+    "en": "1N4148 diode",
+    "ru": "Диод 1N4148"
+  },
+  "دیود 1N4148 بین POR_N و VCC به تخلیهٔ خازن POR پس از افت تغذیه کمک می‌کند. وضعیت هدایت گذرا محاسبه نشده؛ آند و کاتد طبق نت‌لیست مشخص‌اند.": {
+    "en": "A 1N4148 diode between POR_N and VCC helps discharge the POR capacitor after a power-down. Uncalculated transient conduction status; Anode and cathode are specified according to the netlist.",
+    "ru": "Диод 1N4148 между POR_N и VCC помогает разрядить конденсатор POR после отключения питания. Нерасчетный переходный статус проводимости; Анод и катод указаны в соответствии со списком соединений."
+  },
+  "دیود تخلیهٔ POR": {
+    "en": "POR discharge diode",
+    "ru": "POR разрядный диод"
+  },
+  "دیود-OR (مجاز):": {
+    "en": "Diode-OR (allowed):",
+    "ru": "Диод-ИЛИ (разрешено):"
+  },
+  "دیکود 6/6/24، گیت‌های کلاک، بافرهای ریست": {
+    "en": "Decode 6/6/24, clock gates, reset buffers",
+    "ru": "Декодирование 6/6/24, тактовые вентили, сброс буферов"
+  },
+  "دیکودر ۷ سگمنت (ماتریس دیودی)": {
+    "en": "7 segment decoder (diode matrix)",
+    "ru": "7-сегментный декодер (диодная матрица)"
+  },
+  "ذخیرهٔ رخداد محدود است؛ اجرای سریع برای مشاهدهٔ روند و توقف/ریزگام برای دیدن جزئیات است. تمام داده‌های صفحه از نت‌لیست همین نسخه می‌آیند و به اینترنت نیاز ندارد.": {
+    "en": "Event storage is limited; Fast run to see the trend and stop/microstep to see the details. All the page data comes from the netlist of this version and does not require the internet.",
+    "ru": "Хранилище событий ограничено; Быстрый бег, чтобы увидеть тренд, и остановка/микрошаг, чтобы увидеть детали. Все данные страницы поступают из списка соединений этой версии и не требуют подключения к Интернету."
+  },
+  "را مستقیم روی": {
+    "en": "Go straight on",
+    "ru": "Иди прямо"
+  },
+  "را چک کن؛ اگر نبود، قبل از خرید بقیه خبر بده — جایگزین (": {
+    "en": "check the If not, let me know before buying the rest - replacement.",
+    "ru": "проверьте. Если нет, дайте знать перед покупкой, остальное - замена."
+  },
+  "راهنما": {
+    "en": "guide",
+    "ru": "руководство"
+  },
+  "راهنما و حدود دقت شبیه‌سازی": {
+    "en": "Guidance and simulation accuracy limits",
+    "ru": "Пределы точности наведения и моделирования"
+  },
+  "راهنمای ساخت مبتدی": {
+    "en": "Beginner's build guide",
+    "ru": "Руководство по сборке для начинающих"
+  },
+  "راهنمای ساخت و سیم‌کشی (مبتدی)": {
+    "en": "Construction and wiring guide (beginner)",
+    "ru": "Руководство по сборке и электромонтажу (для начинающих)"
+  },
+  "راهنمای ساخت و سیم‌کشی مبتدی — ساعت CMOS": {
+    "en": "A Beginner's Guide to Building and Wiring - CMOS Clock",
+    "ru": "Руководство для начинающих по сборке и подключению — часы CMOS"
+  },
+  "راهنمای ساخت و سیم‌کشی — ساعت دیجیتال CMOS (برای مبتدی)": {
+    "en": "Building and Wiring Guide - CMOS Digital Clock (For Beginners)",
+    "ru": "Руководство по сборке и подключению — цифровые часы CMOS (для начинающих)"
+  },
+  "رفتن به این مرحله در حالت ساخت": {
+    "en": "Go to this step in build mode",
+    "ru": "Перейдите к этому шагу в режиме сборки"
+  },
+  "رقم": {
+    "en": "Digit",
+    "ru": "цифра"
+  },
+  "رقم فرمان‌داده‌شده:": {
+    "en": "Commanded digit:",
+    "ru": "Заданная цифра:"
+  },
+  "رقم یکان ثانیه باید هر ثانیه یکی زیاد شود: ۰ تا ۹ و دوباره ۰.": {
+    "en": "The number of one second should increase by one every second: 0 to 9 and 0 again.",
+    "ru": "Число одной секунды должно увеличиваться на единицу каждую секунду: от 0 до 9 и снова 0."
+  },
+  "رقم‌ها U3..U8 + مقاومت‌های سگمنت + نمایشگرها؛ هر رقم ۰..۹ را دستی کلاک بده و الگوی سگمنت را چک کن.": {
+    "en": "Digits U3..U8 + segment resistors + displays; Clock each digit 0..9 manually and check the segment pattern.",
+    "ru": "Цифры U3..U8 + сегментные резисторы + индикаторы; Тактируйте каждую цифру 0..9 вручную и проверьте структуру сегмента."
+  },
+  "رنگ نمایشگر از فرمان دیجیتال سگمنت‌هاست. افت ولتاژ مقاومت، محدودیت درایو CD4026، روشنایی واقعی و جریان نمایشگر حل نشده‌اند. اتصال تغذیهٔ ۵V، اسیلاتور ایده‌آل ۳۲۷۶۸Hz و رفع POR در ۰٫۸۷ ثانیه فرض‌های مدل‌اند.": {
+    "en": "The color of the display is from the digital command of the segments. Resistor voltage drop, CD4026 drive limitation, actual brightness and display current are not resolved. 5V power supply connection, 32768Hz ideal oscillator and POR resolution in 0.87 seconds are model assumptions.",
+    "ru": "Цвет дисплея определяется цифровой командой сегментов. Падение напряжения на резисторе, ограничение привода CD4026, фактическая яркость и ток дисплея не устранены. Подключение к источнику питания 5 В, идеальный генератор 32768 Гц и разрешение POR за 0,87 секунды являются предположениями модели."
+  },
+  "رنگ ۰/۱ یعنی سطح منطقی، نه ولتاژ اندازه‌گیری‌شده. گام‌های انتشار ترتیب مدل هستند، نه نانوثانیهٔ واقعی؛ شکل موج کریستال، جریان LED، جهش کلید و شارژ خازن‌ها حل آنالوگ نشده‌اند.": {
+    "en": "The color 0.1 means the logic level, not the measured voltage. Propagation steps are of the order of the model, not actual nanoseconds; Crystal waveform, LED current, switch bounce and charging capacitors are not solved analog.",
+    "ru": "Цвет 0,1 означает логический уровень, а не измеренное напряжение. Шаги распространения имеют порядок модели, а не реальных наносекунд; Форма кварцевого сигнала, ток светодиода, дребезг переключателя и зарядка конденсаторов не решаются аналогово."
+  },
+  "رهاکردن": {
+    "en": "let go",
+    "ru": "отпустить"
+  },
+  "روش": {
+    "en": "method",
+    "ru": "метод"
+  },
+  "روش استفاده": {
+    "en": "Method of use",
+    "ru": "Способ применения"
+  },
+  "روشن": {
+    "en": "on",
+    "ru": "вкл"
+  },
+  "روشن‌شدن": {
+    "en": "light up",
+    "ru": "зажечься"
+  },
+  "روشن‌شدن از ابتدا": {
+    "en": "Lighting up from scratch",
+    "ru": "Освещение с нуля"
+  },
+  "روشن‌شدن؛ ریل منطقی و بازنشانی آغازین ایده‌آل فعال شدند": {
+    "en": "lighting up Logic rail and ideal start reset enabled",
+    "ru": "подсветка Логическая шина и сброс идеального старта включены"
+  },
+  "روشن‌کردن": {
+    "en": "turn on",
+    "ru": "включать"
+  },
+  "روی بدنه قطعه کلیک کنید تا جدول پین‌هایش نمایش داده شود.": {
+    "en": "Click on the part body to display its pin table.",
+    "ru": "Нажмите на тело детали, чтобы отобразить таблицу контактов."
+  },
+  "روی بدنهٔ هر قطعه، نقطهٔ پایه یا برچسب نت کلیک کن. جدول کنار نقشه شمارهٔ پایه، نام، نقش ورودی/خروجی، اتصال و مقدار همان لحظه را نشان می‌دهد. جستجوی U3.15 مستقیماً پایهٔ ریست U3 را انتخاب می‌کند.": {
+    "en": "Click on the body of any part, pin point or net label. The table next to the schematic shows the pin number, name, I/O role, connection and current value. The U3.15 search directly selects the U3 reset pin.",
+    "ru": "Нажмите на тело любой детали, базовую точку или метку ноты. В таблице рядом с схемой показаны выводной номер, имя, роль ввода-вывода, соединение и текущее значение. Поиск U3.15 напрямую выбирает вывод сброса U3."
+  },
+  "روی نقشه": {
+    "en": "on the schematic",
+    "ru": "на схеме"
+  },
+  "روی نقشه بکش و محکم کن.": {
+    "en": "Draw on the schematic and fix it.",
+    "ru": "Нарисуйте схему и исправьте ее."
+  },
+  "روی هر برچسب نت یا پین کلیک کنید تا همان نت در کل نقشه هایلایت و مسیرش ردیابی شود.": {
+    "en": "Click on any net label or pin to trace the same net in the entire highlight schematic and its path.",
+    "ru": "Нажмите на любую метку или булавку заметки, чтобы отследить ту же заметку на всей схеме выделения и ее путь."
+  },
+  "روی هر بلوک کلیک کنید تا تعداد دقیق قطعاتش را ببینید.": {
+    "en": "Click on each block to see the exact number of its components.",
+    "ru": "Нажмите на каждый блок, чтобы увидеть точное количество его деталей."
+  },
+  "رویداد پایهٔ زمان": {
+    "en": "Time base event",
+    "ru": "Событие временной базы"
+  },
+  "رگولاتور 7805. نوشته‌ها رو به پایین نقشه؛ در نمای رو از چپ: ۱ ورودی، ۲ زمین، ۳ خروجی ۵ ولت. بدون هیت‌سینک مشکلی ندارد.": {
+    "en": "7805 regulator. Writes face the bottom of the schematic; in the front view from the left: 1 input, 2 ground, 3 5V output",
+    "ru": "Стабилизатор 7805. Надписи обращены вниз схемы; на виде спереди слева: 1 вход, 2 земля, 3 выход 5 В"
+  },
+  "رگولاتور 7805: پایهٔ ۱ ورودی بعد از دیود حفاظت، پایهٔ ۲ زمین و پایهٔ ۳ خروجی اسمی ۵V است. مدل ریل ایده‌آل دارد؛ افت ورودی، حرارت و رفتار گذرا شبیه‌سازی نشده‌اند.": {
+    "en": "7805 regulator: pin 1 of the input after the protection diode, pin 2 of the ground and pin 3 of the nominal output is 5V. It has an ideal rail model; Input drop, heat and transient behavior are not simulated.",
+    "ru": "Регулятор 7805: контакт 1 входа после защитного диода, контакт 2 заземления и контакт 3 номинального выхода составляет 5 В. У него идеальная железнодорожная модель; Падение входного сигнала, нагрев и переходные процессы не моделируются."
+  },
+  "رگولاتور ۵V": {
+    "en": "5V regulator",
+    "ru": "Стабилизатор 5 В"
+  },
+  "رگولاتور: 0.33uF + 100uF ورودی · 100nF + 100uF خروجی · 470uF ذخیره": {
+    "en": "Regulator: 0.33uF + 100uF input · 100nF + 100uF output · 470uF reserve",
+    "ru": "Регулятор: вход 0,33 мкФ + 100 мкФ · выход 100 нФ + 100 мкФ · резерв 470 мкФ"
+  },
+  "ریزگام انتشار": {
+    "en": "Release timing",
+    "ru": "Сроки выпуска"
+  },
+  "ریست دهگان ثانیه": {
+    "en": "Reset seconds tens",
+    "ru": "Сброс десятков секунд"
+  },
+  "ریست دهگان دقیقه": {
+    "en": "Reset minutes tens",
+    "ru": "Сброс десятков минут"
+  },
+  "ریست روشن‌شدن (POR)": {
+    "en": "power-on reset (POR)",
+    "ru": "сброс при включении питания (POR)"
+  },
+  "ریست روشن‌شدن و کلید ریست کل": {
+    "en": "Power on reset and reset key",
+    "ru": "Включение питания и кнопка сброса"
+  },
+  "ریست سراسری": {
+    "en": "global reset",
+    "ru": "глобальный сброс"
+  },
+  "ریست فعال": {
+    "en": "active reset",
+    "ru": "активный сброс"
+  },
+  "ریست کل": {
+    "en": "master reset",
+    "ru": "общий сброс"
+  },
+  "ریست یکان ثانیه": {
+    "en": "Reset seconds units",
+    "ru": "Сброс единиц секунд"
+  },
+  "ریست یکان و دهگان ساعت": {
+    "en": "Reset hours units and tens",
+    "ru": "Сброс единиц и десятков часов"
+  },
+  "ریست/دیکود": {
+    "en": "reset/decode",
+    "ru": "сброс/декодирование"
+  },
+  "ریل": {
+    "en": "rail",
+    "ru": "рельс"
+  },
+  "ریل لخت. هیچ دو سیمی روی هم نیستند؛ فقط به‌صورت عمود از روی هم رد می‌شوند.": {
+    "en": "bare rail No two wires are on top of each other; They only cross each other vertically.",
+    "ru": "голый рельс. Никакие два провода не лежат друг на друге; Они пересекают друг друга только вертикально."
+  },
+  "ریل‌ها: +5V و GND را به همه پایه‌های VCC/VSS ببر (بای‌پس‌ها را کنار هر IC بگذار).": {
+    "en": "Rails: Take +5V and GND to all VCC/VSS pins (leave bypasses next to each IC).",
+    "ru": "Направляющие: подсоедините +5 В и GND ко всем контактам VCC/VSS (оставьте обходные пути рядом с каждой микросхемой)."
+  },
+  "ریل‌های +5V و GND هرگز نباید به هم برسند. سیم‌های لاکی بعداً می‌توانند از رویشان رد شوند.": {
+    "en": "The +5V and GND rails should never touch. Lacquered wires can be slipped over them later.",
+    "ru": "Линии +5 В и GND никогда не должны соприкасаться. Позже на них можно будет надеть лакированные провода."
+  },
+  "زرد": {
+    "en": "yellow",
+    "ru": "желтый"
+  },
+  "زمان از محدودهٔ دقیق مدل خارج است.": {
+    "en": "The time is outside the exact range of the model.",
+    "ru": "Время находится за пределами точного диапазона модели."
+  },
+  "زمان ساخت": {
+    "en": "construction time",
+    "ru": "время строительства"
+  },
+  "زمان ساخت (ساعت)": {
+    "en": "Build time (hours)",
+    "ru": "Время сборки (часы)"
+  },
+  "زمان مدل از روشن‌شدن / ثانیه": {
+    "en": "Model time from power on / sec",
+    "ru": "Время модели с момента включения/сек."
+  },
+  "زمین": {
+    "en": "ground",
+    "ru": "земля"
+  },
+  "زمین (GND)": {
+    "en": "ground (GND)",
+    "ru": "земля (ЗЕМЛЯ)"
+  },
+  "ساخت مرحله‌به‌مرحله": {
+    "en": "Step by step construction",
+    "ru": "Пошаговое строительство"
+  },
+  "ساعت": {
+    "en": "hour",
+    "ru": "час"
+  },
+  "ساعت / نیمه‌شب": {
+    "en": "hour / midnight",
+    "ru": "час / полночь"
+  },
+  "ساعت تمام‌ترانزیستوری — بررسی سختی و ارزش": {
+    "en": "The All-Transistor Clock - A Hardness and Value Review",
+    "ru": "Полностью транзисторные часы – обзор твердости и ценности"
+  },
+  "ساعت دیجیتال تمام‌ترانزیستوری": {
+    "en": "All-transistor digital clock",
+    "ru": "Полностью транзисторные цифровые часы"
+  },
+  "ساعت دیجیتال تمام‌سخت‌افزاری ۲۴ ساعته": {
+    "en": "24-hour full hardware digital clock",
+    "ru": "24-часовые полностью аппаратные цифровые часы"
+  },
+  "ساعت دیجیتال تمام‌سخت‌افزاری — نمایه پروژه": {
+    "en": "Full Hardware Digital Clock - Project Profile",
+    "ru": "Полноценные цифровые часы — профиль проекта"
+  },
+  "ساعت ساخت": {
+    "en": "Clock made",
+    "ru": "Часы сделаны"
+  },
+  "ساعت عملی ارزش ندارد": {
+    "en": "Practical hours are not worth it",
+    "ru": "Практические часы того не стоят"
+  },
+  "سایر": {
+    "en": "other",
+    "ru": "другой"
+  },
+  "سایر (نمایشگر/کلید/…)": {
+    "en": "Other (display/key/...)",
+    "ru": "Другое (дисплей/клавиша/...)"
+  },
+  "سایر: 5× کلید tact · کریستال 32.768kHz · 2×LED · D1/D2 · J1": {
+    "en": "Other: 5x tact keys · Crystal 32.768kHz · 2x LED · D1/D2 · J1",
+    "ru": "Прочее: 5 тактовых клавиш · Кристалл 32,768 кГц · 2 светодиода · D1/D2 · J1"
+  },
+  "سبز": {
+    "en": "green",
+    "ru": "зеленый"
+  },
+  "ستون عمودی +5V (سمت چپ؛ همهٔ ریل‌های +5V را به هم وصل می‌کند)": {
+    "en": "+5V vertical column (left side; connects all +5V rails)",
+    "ru": "Вертикальная колонна +5 В (левая сторона; соединяет все шины +5 В)"
+  },
+  "ستون عمودی GND (سمت راست؛ همهٔ ریل‌های GND را به هم وصل می‌کند)": {
+    "en": "GND vertical column (right side; connects all GND rails)",
+    "ru": "Вертикальная колонна GND (правая сторона; соединяет все шины GND)"
+  },
+  "سر": {
+    "en": "end",
+    "ru": "конец"
+  },
+  "سر مثبت": {
+    "en": "positive end",
+    "ru": "плюсовой конец"
+  },
+  "سر کلید؛ زمین": {
+    "en": "switch terminal; ground",
+    "ru": "вывод переключателя; земля"
+  },
+  "سر کلید؛ گره خام": {
+    "en": "switch terminal; raw node",
+    "ru": "вывод переключателя; сырой узел"
+  },
+  "سرامیک NP0/C0G": {
+    "en": "Ceramic NP0/C0G",
+    "ru": "Керамика NP0/C0G"
+  },
+  "سرامیک X7R": {
+    "en": "Ceramic X7R",
+    "ru": "Керамический X7R"
+  },
+  "سرامیک X7R (فیلم هم مجاز)": {
+    "en": "Ceramic X7R (film is also allowed)",
+    "ru": "Керамика X7R (допускается использование пленки)"
+  },
+  "سرامیک — ۱۵ بای‌پس + ۱ خروجی 7805": {
+    "en": "Ceramic — 15 bypass + 1 output 7805",
+    "ru": "Керамический — 15 байпас + 1 выход 7805"
+  },
+  "سرعت": {
+    "en": "speed",
+    "ru": "скорость"
+  },
+  "سرعت:": {
+    "en": "Speed:",
+    "ru": "Скорость:"
+  },
+  "سفید": {
+    "en": "white",
+    "ru": "белый"
+  },
+  "سلول TFF (Toggle Flip-Flop)": {
+    "en": "TFF (Toggle Flip-Flop) cell",
+    "ru": "Ячейка TFF (переключатель-триггер)"
+  },
+  "سلول TFF آنالوگ (بایاس/steering/سرعت)": {
+    "en": "Analog TFF cell (bias/steering/speed)",
+    "ru": "Аналоговая ячейка TFF (смещение/рулевое управление/скорость)"
+  },
+  "سمت نمایشگرِ سگمنت": {
+    "en": "Segment display side",
+    "ru": "Сегментированная сторона дисплея"
+  },
+  "سناریوی آماده": {
+    "en": "Ready scenario",
+    "ru": "Готовый сценарий"
+  },
+  "سند طراحی با محاسبات کامل، نت‌لیست ۳۰۷۹ پین، BOM و شبیه‌سازی منطق ۲۵ ساعت؛ به‌همراه مسیر کم‌ریسک پیشنهادی.": {
+    "en": "Design document with full calculations, 3079 pin netlist, BOM and 25 hours logic simulation; Along with the recommended low-risk route.",
+    "ru": "Проектный документ с полными расчетами, списком соединений на 3079 контактов, спецификацией и 25-часовым логическим моделированием; Наряду с рекомендуемым маршрутом с низким уровнем риска."
+  },
+  "سند طراحی نسخهٔ ترانزیستوری (گزینه)": {
+    "en": "Transistor version design document (option)",
+    "ru": "Проектная документация версии транзистора (опция)"
+  },
+  "سند طراحی کامل (فارسی)": {
+    "en": "Complete design document (Persian)",
+    "ru": "Полный проектный документ (персидский)"
+  },
+  "سوکت DIP-14": {
+    "en": "DIP-14 socket",
+    "ru": "Розетка ДИП-14"
+  },
+  "سوکت DIP-16": {
+    "en": "DIP-16 socket",
+    "ru": "Розетка ДИП-16"
+  },
+  "سگمنت": {
+    "en": "Segment",
+    "ru": "Сегмент"
+  },
+  "سیاه": {
+    "en": "black",
+    "ru": "черный"
+  },
+  "سیم": {
+    "en": "wire",
+    "ru": "проволока"
+  },
+  "سیم #": {
+    "en": "wire #",
+    "ru": "проволока #"
+  },
+  "سیم · کمرنگ: سایر بلوک‌ها": {
+    "en": "wire · dimmed: other blocks",
+    "ru": "провод · тусклые: другие блоки"
+  },
+  "سیم لاکی،": {
+    "en": "enamel wire,",
+    "ru": "эмалированный провод,"
+  },
+  "سیم مفتولی نازک روکش‌دار": {
+    "en": "thin insulated solid-core wire",
+    "ru": "тонкий одножильный провод в изоляции"
+  },
+  "سیم‌چین / دم‌باریک": {
+    "en": "Wire cutters / needle-nose pliers",
+    "ru": "Кусачки / тонкогубцы"
+  },
+  "شبکهٔ POR: مقاومت ۱۰۰kΩ و خازن ۱۰µF، τ=1s. خازن در روشن‌شدن شارژ می‌شود و اشمیت ریست را رفع می‌کند. این صفحه زمان رفع ۰٫۸۷s را فرض می‌کند؛ ولتاژ خازن حل نشده.": {
+    "en": "POR network: 100kΩ resistor and 10µF capacitor, τ=1s. The capacitor is charged at power-up and eliminates the Schmitt reset. This page assumes a fix time of 0.87s; Unsolved capacitor voltage.",
+    "ru": "Сеть POR: сопротивление 100 кОм и конденсатор 10 мкФ, τ=1 с. Конденсатор заряжается при включении питания и исключает сброс Шмитта. На этой странице предполагается, что время исправления составляет 0,87 с; Нерешенное напряжение конденсатора."
+  },
+  "شبیه‌ساز سه خطا را caught کرد: ترم f و g (رقم ۶ و ۷) و سگمنت b دهگان ساعت (باید همیشه روشن باشد). اصلاح شد.": {
+    "en": "The simulator caught three errors: the f and g term (digits 6 and 7) and the b segment of the clock decimal (should always be on). It was corrected.",
+    "ru": "Симулятор обнаружил три ошибки: член f и g (цифры 6 и 7) и сегмент b десятичных часов (должен быть всегда включен). Это было исправлено."
+  },
+  "شبیه‌سازی رفتاری ۲۵ ساعت": {
+    "en": "25 hours behavioral simulation",
+    "ru": "25 часов поведенческой симуляции"
+  },
+  "شرح نت‌ها": {
+    "en": "Net descriptions",
+    "ru": "Описание цепей"
+  },
+  "شمارش / RUN": {
+    "en": "Count / RUN",
+    "ru": "Считать/БЕГАТЬ"
+  },
+  "شمارش تقسیم‌کننده:": {
+    "en": "Divisor count:",
+    "ru": "Количество делителей:"
+  },
+  "شمارش داخلی:": {
+    "en": "Internal count:",
+    "ru": "Внутренний счет:"
+  },
+  "شمارش ده‌دهی در لبهٔ بالاروندهٔ ساعت": {
+    "en": "Decimal count on the rising edge of the clock",
+    "ru": "Десятичный счет по нарастающему фронту часов"
+  },
+  "شمارنده+درایور ۷سگمنت": {
+    "en": "7-segment counter + driver",
+    "ru": "7-сегментный счетчик + драйвер"
+  },
+  "شمارندهٔ": {
+    "en": "counter",
+    "ru": "счётчик"
+  },
+  "شمارندهٔ داخلی CD4060 / ۱۶۳۸۴": {
+    "en": "Internal counter CD4060 / 16384",
+    "ru": "Внутренний счетчик CD4060/16384"
+  },
+  "شمارنده‌ها و نمایشگرها (HH:MM:SS)": {
+    "en": "Counters and displays (HH:MM:SS)",
+    "ru": "Счетчики и дисплеи (ЧЧ:ММ:СС)"
+  },
+  "شماره و سطح پایه": {
+    "en": "Pin number and level",
+    "ru": "Номер вывода и уровень"
+  },
+  "شکل موج مراحل منطقی": {
+    "en": "Waveforms of logic stages",
+    "ru": "Осциллограммы логических каскадов"
+  },
+  "صفر ثانیه": {
+    "en": "zero seconds",
+    "ru": "ноль секунд"
+  },
+  "صفرشدن ناهمگام شمارنده با اولویت بازنشانی": {
+    "en": "Asynchronous counter zeroing with reset priority",
+    "ru": "Асинхронное обнуление счетчика с приоритетом сброса"
+  },
+  "صفرکردن ثانیه": {
+    "en": "Zero seconds",
+    "ru": "Ноль секунд"
+  },
+  "طول": {
+    "en": "length",
+    "ru": "длина"
+  },
+  "عبور از ۲۳:۵۹:۵۹؛ ریست سراسری": {
+    "en": "pass from 23:59:59; Global reset",
+    "ru": "пройти от 23:59:59; Глобальный сброс"
+  },
+  "عضو شبکهٔ آنالوگ کریستال: مقاومت بایاس/محدودکننده و خازن‌های بار. دو سر و مقدار طبق نت‌لیست‌اند؛ سطح و شکل موج این شبکه در شبیه‌سازی دیجیتال نامعلوم است.": {
+    "en": "Crystal Analog Network Member: Bias/Limiting Resistor and Load Capacitors. Both the head and the amount are according to the netlist; The level and waveform of this network is unknown in digital simulation.",
+    "ru": "Участник сети Crystal Analog: резистор смещения/ограничительный резистор и нагрузочные конденсаторы. И голова, и сумма соответствуют нетлисту; Уровень и форма сигнала этой сети неизвестны при цифровом моделировании."
+  },
+  "عیب‌یابی ۱۶۹ ترانزیستور و ۳۰۷۹ نقطه لحیم عملاً کابوس است.": {
+    "en": "Troubleshooting 169 transistors and 3079 solder points is practically a nightmare.",
+    "ru": "Устранение неисправностей 169 транзисторов и 3079 точек пайки — практически кошмар."
+  },
+  "غیرقطبی": {
+    "en": "non-polarized",
+    "ru": "неполярный"
+  },
+  "فایل‌های Markdown روی GitHub رندر می‌شوند؛ در GitHub Pages به‌صورت متن خام باز می‌شوند.": {
+    "en": "Markdown files are rendered on GitHub; In GitHub Pages, they open in plain text.",
+    "ru": "Файлы Markdown отображаются на GitHub; На страницах GitHub они открываются в виде обычного текста."
+  },
+  "فرمان کلیدزنی کولن:": {
+    "en": "colon switching command:",
+    "ru": "команда коммутации двоеточия:"
+  },
+  "فشردن": {
+    "en": "squeeze",
+    "ru": "сжимать"
+  },
+  "فقط پایه‌های 16(+5V)، 8(GND)، 12(RST_GLOBAL=U13.3)، 3(Q14=U15.12&13)، 11(XTAL_A)، 10(R_S.2) را وصل کن؛ بقیه باز. پایهٔ ۹ عمداً باز. جهت پایهٔ ۱ و شکاف سوکت را چک کن؛ پل‌قلع به پایهٔ مجاور ممنوع.": {
+    "en": "Just connect pins 16(+5V), 8(GND), 12(RST_GLOBAL=U13.3), 3(Q14=U15.12&13), 11(XTAL_A), 10(R_S.2); The rest are open. Pin 9 is intentionally open. Check the direction of pin 1 and the gap of the socket; It is forbidden to bridge the castle to the adjacent pin.",
+    "ru": "Просто подключите контакты 16(+5В), 8(GND), 12(RST_GLOBAL=U13.3), 3(Q14=U15.12&13), 11(XTAL_A), 10(R_S.2); Остальные открыты. Вывод 9 намеренно открыта. Проверьте направление контакта 1 и зазор гнезда; Запрещено мостить замок на соседнюю вывод."
+  },
+  "فقط یک سلول رقم (۴ TFF + دیکودر + درایور ≈ ۲۰ ترانزیستور) و یک مرحلهٔ تقسیم را روی بردبورد بساز و با اسیلوسکوپ/مولتی‌متر تأیید کن.": {
+    "en": "Just build a digit cell (4 TFF + decoder + driver ≈ 20 transistors) and a divider stage on the board and verify with an oscilloscope/multimeter.",
+    "ru": "Просто соберите на плате цифровую ячейку (4 TFF + декодер + драйвер ≈ 20 транзисторов) и каскад делителя и проверьте с помощью осциллографа/мультиметра."
+  },
+  "فهرست قطعات (BOM)": {
+    "en": "parts list (BOM)",
+    "ru": "список деталей (BOM)"
+  },
+  "فهرست قطعات فعال": {
+    "en": "List of active parts",
+    "ru": "Список активных деталей"
+  },
+  "فیلم پلی‌استر / سرامیک": {
+    "en": "Polyester/ceramic film",
+    "ru": "Полиэстер/керамическая пленка"
+  },
+  "قاعدهٔ کلی: هرجا شبیه‌سازی آنالوگ (SPICE) یا تست روی برد لازم است، آن بخش «تأییدشده» اعلام": {
+    "en": "General rule: wherever analog simulation (SPICE) or on-board testing is required, that \"validated\" part of the declaration",
+    "ru": "Общее правило: везде, где требуется аналоговое моделирование (SPICE) или встроенное тестирование, эта «проверенная» часть декларации"
+  },
+  "قبل از تعهد به ۱۴۳۰ قطعه:": {
+    "en": "Before committing to 1430 components:",
+    "ru": "Прежде чем совершить 1430 штук:"
+  },
+  "قبل از شروع:": {
+    "en": "Before you start:",
+    "ru": "Прежде чем начать:"
+  },
+  "قرمز": {
+    "en": "red",
+    "ru": "красный"
+  },
+  "قرمز ۰٫۵۲ اینچ،": {
+    "en": "0.52 inch red,",
+    "ru": "0,52 дюйма красный,"
+  },
+  "قطبی (+/−)": {
+    "en": "polarized (+/−)",
+    "ru": "полярный (+/−)"
+  },
+  "قطبیت": {
+    "en": "polarity",
+    "ru": "полярность"
+  },
+  "قطعات": {
+    "en": "components",
+    "ru": "компоненты"
+  },
+  "قطعه": {
+    "en": "component",
+    "ru": "компонент"
+  },
+  "قطعه + سیم‌کشی کامل نت‌به‌نت + کد رنگ مقاومت‌ها و کد خازن‌ها. منبع: netlist.csv همین پروژه.": {
+    "en": "component + complete net-to-net wiring + color code of resistors and code of capacitors. Source: netlist.csv of the same project.",
+    "ru": "Деталь + полная межсетевая проводка + цветовая маркировка резисторов и код конденсаторов. Источник: netlist.csv того же проекта."
+  },
+  "قطعه / پایه — همه قابل انتخاب": {
+    "en": "Part / pin — all selectable",
+    "ru": "Деталь/вывод — все по выбору"
+  },
+  "قطعه ·": {
+    "en": "component ·",
+    "ru": "компонент ·"
+  },
+  "قطعه،": {
+    "en": "component,",
+    "ru": "компонент,"
+  },
+  "قطعه، پایه یا نتی با این نام پیدا نشد.": {
+    "en": "No component, pin or net found with this name.",
+    "ru": "Никакого произведения, основы или ноты с таким названием не найдено."
+  },
+  "قطعه؛ هر پین دقیقاً یک‌بار رسم شده است.": {
+    "en": "component; Each pin is drawn exactly once.",
+    "ru": "деталь; Каждая булавка рисуется ровно один раз."
+  },
+  "قطعهٔ": {
+    "en": "component",
+    "ru": "компонент"
+  },
+  "قلع + flux و هویه": {
+    "en": "Solder + flux and soldering iron",
+    "ru": "Припой + флюс и паяльник"
+  },
+  "قهوه‌ای": {
+    "en": "brown",
+    "ru": "коричневый"
+  },
+  "لبهٔ بعدی Q14 یا رفع POR، هرکدام زودتر برسد": {
+    "en": "Q14 next edge or POR fix, whichever comes first",
+    "ru": "Следующий край Q14 или исправление POR, в зависимости от того, что наступит раньше"
+  },
+  "لحیم کن (بدون سیم).": {
+    "en": "Solder (without wire).",
+    "ru": "Паяйте (без провода)."
+  },
+  "لخت": {
+    "en": "naked",
+    "ru": "голый"
+  },
+  "مبدأ دیجیتال:": {
+    "en": "Digital Origin:",
+    "ru": "Цифровое происхождение:"
+  },
+  "مبنا:": {
+    "en": "Basis:",
+    "ru": "Основа:"
+  },
+  "متفرقه": {
+    "en": "Misc",
+    "ru": "Разное"
+  },
+  "مثل خط": {
+    "en": "like a line",
+    "ru": "как линия"
+  },
+  "محاسبات گسسته + حکم ارزش": {
+    "en": "Discrete calculations + value judgment",
+    "ru": "Дискретные расчеты + оценочное суждение"
+  },
+  "محاسبات، وضعیت تأیید، رد روش‌های نامطمئن": {
+    "en": "Calculations, verification status, rejection of uncertain methods",
+    "ru": "Расчеты, статус проверки, отказ от неопределенных методов"
+  },
+  "محاسبهٔ دستی": {
+    "en": "Manual calculation",
+    "ru": "Ручной расчет"
+  },
+  "محدودکنندهٔ سگمنت — یک بستهٔ ۵۰تایی بخر": {
+    "en": "Segment limiter - buy a pack of 50",
+    "ru": "Ограничитель сегментов - купить упаковку по 50 шт."
+  },
+  "محور افقی: مرحلهٔ آموزشی، نه زمان فیزیکی": {
+    "en": "Horizontal axis: educational stage, not physical time",
+    "ru": "Горизонтальная ось: образовательный этап, а не физическое время."
+  },
+  "مدار دیجیتال پس از ۱۲۸ دلتا پایدار نشد.": {
+    "en": "The digital circuit became unstable after 128 deltas.",
+    "ru": "Цифровая схема стала нестабильной после 128 дельт."
+  },
+  "مدل آموزشی منطقی، نه SPICE:": {
+    "en": "Logical training model, not SPICE:",
+    "ru": "Логическая модель обучения, а не SPICE:"
+  },
+  "مدل پس از ۱۲۸ دلتا پایدار نشد؛ پایداری سخت‌افزار فرض نمی‌شود": {
+    "en": "The model was not stable after 128 deltas; Hardware stability is not assumed",
+    "ru": "Модель не была стабильной после 128 дельт; Стабильность оборудования не предполагается"
+  },
+  "مرجع فرکانس": {
+    "en": "Frequency reference",
+    "ru": "Задание частоты"
+  },
+  "مرجع یگانهٔ سیم‌کشی": {
+    "en": "The only wiring reference",
+    "ru": "Единственная ссылка на проводку"
+  },
+  "مرحله انتشار": {
+    "en": "Release stage",
+    "ru": "Стадия релиза"
+  },
+  "مرحله بعد": {
+    "en": "Next step",
+    "ru": "Следующий шаг"
+  },
+  "مرحله قبل": {
+    "en": "previous stage",
+    "ru": "предыдущий этап"
+  },
+  "مرحلهٔ": {
+    "en": "stage",
+    "ru": "этап"
+  },
+  "مرور تاریخچه؛ مدار متوقف است": {
+    "en": "browsing history; circuit is stopped",
+    "ru": "просмотр истории; цепь остановлена"
+  },
+  "مستند نسخهٔ ترانزیستوری": {
+    "en": "Transistor version document",
+    "ru": "Документ версии транзистора"
+  },
+  "مستندات و داده‌ها": {
+    "en": "Documents and data",
+    "ru": "Документы и данные"
+  },
+  "مشخصات دقیق": {
+    "en": "Detailed specifications",
+    "ru": "Подробные характеристики"
+  },
+  "مشکی": {
+    "en": "black",
+    "ru": "черный"
+  },
+  "معادلات سگمنت (۰-۹ و HT)": {
+    "en": "Segment equations (0-9 and HT)",
+    "ru": "Уравнения сегментов (0–9 и HT)"
+  },
+  "معادلهٔ زندهٔ هر گیت پایین جدول آمده است.": {
+    "en": "The live equation of each gate is given below the table.",
+    "ru": "Живое уравнение каждого вентиля приведено под таблицей."
+  },
+  "معکوس حالت تنظیم": {
+    "en": "Reverse setting mode",
+    "ru": "Режим обратной настройки"
+  },
+  "معکوس ۲ هرتز": {
+    "en": "Inverse 2 Hz",
+    "ru": "Инверсный 2 Гц"
+  },
+  "معیار": {
+    "en": "Criterion",
+    "ru": "Критерий"
+  },
+  "مقادیر همین مرحله؛ هنگام انتشار ممکن است خروجی هنوز به‌روز نشده باشد.": {
+    "en": "The values ​​of this step; Output may not yet be updated when published.",
+    "ru": "Значения этого шага; Выходные данные могут еще не быть обновлены при публикации."
+  },
+  "مقاومت": {
+    "en": "resistor",
+    "ru": "сопротивление"
+  },
+  "مقاومت بالاکش ۱۰۰kΩ گره خام کلید را در حالت رها به VCC می‌برد؛ با خازن ۱µF ثابت زمانی ۰٫۱s می‌سازد. مقاومت ورودی و خروجی منطقی ندارد و مقدار جریانش در این مدل معلوم نیست.": {
+    "en": "A 100kΩ pull-up resistor pulls the raw node of the key to VCC in idle state; It makes 0.1s time constant with 1µF capacitor. The input and output resistor is not logical and its current value is not known in this model.",
+    "ru": "Подтягивающий резистор сопротивлением 100 кОм подключает необработанный узел ключа к VCC в состоянии ожидания; Постоянная времени составляет 0,1 с с конденсатором 1 мкФ. Входное и выходное сопротивление не является логическим, и его текущее значение в этой модели неизвестно."
+  },
+  "مقاومت و خازن «ورودی و خروجی منطقی» ندارند؛ دو سر، قطبیت و نقش مداری آن‌ها مشخص است. A یعنی مقدار آنالوگ محاسبه نشده، نه صفر. مقدار خروجیِ بازِ آی‌سی ممکن است معلوم باشد ولی NCها به هم وصل نیستند.": {
+    "en": "Resistor and capacitor do not have \"logical input and output\"; The two heads, their polarity and orbital role are known. A means uncalculated analog value, not zero. The open output value of the IC may be known, but the NCs are not connected.",
+    "ru": "Резистор и конденсатор не имеют «логического входа и выхода»; Две головки, их полярность и орбитальная роль известны. A означает невычисленное аналоговое значение, а не ноль. Значение открытого выхода IC может быть известно, но NC не подключены."
+  },
+  "مقاومت ۱kΩ سری با LED کولن، بین VCC و آنود. مقدار جریان تابع افت واقعی LED و Q1 است و در این صفحه اندازه‌گیری یا حل نشده.": {
+    "en": "1kΩ resistor in series with colon LED, between VCC and anode. The amount of current is a function of the actual drop of the LED and Q1 and is not measured or resolved on this page.",
+    "ru": "Резистор 1 кОм последовательно с светодиодом двоеточия, между VCC и анодом. Величина тока является функцией фактического падения напряжения на светодиоде и Q1 и не измеряется и не определяется на этой странице."
+  },
+  "مقاومت ۱۰kΩ جریان بیس Q1 را محدود می‌کند؛ CLK1HZ فرمان دیجیتال معلوم است ولی ولتاژ بیس و جریان مقاومت در این مدل محاسبه نشده.": {
+    "en": "A 10kΩ resistor limits the base current of Q1; CLK1HZ digital command is known, but base voltage and resistor current are not calculated in this model.",
+    "ru": "Резистор сопротивлением 10 кОм ограничивает ток базы Q1; Цифровая команда CLK1HZ известна, но базовое напряжение и ток сопротивления в этой модели не рассчитываются."
+  },
+  "مقاومت ۴۷۰Ω بین خروجی سگمنت CD4026 و آنود نمایشگر برای محدودکردن جریان است. ورودی/خروجی دیجیتال ندارد؛ یک سر فرمان منطقی معلوم دارد و ولتاژ سمت LED حل نشده است.": {
+    "en": "A 470Ω resistor is between the output of the CD4026 segment and the anode of the display to limit the current. No digital input/output; A logic control head is known and the voltage on the LED side is not resolved.",
+    "ru": "Резистор сопротивлением 470 Ом установлен между выходом сегмента CD4026 и анодом дисплея для ограничения тока. Нет цифрового ввода/вывода; Головка логического управления известна, а напряжение на стороне светодиода не определено."
+  },
+  "مقاومت‌ها — کد رنگ ۴ نواری (±۵٪)": {
+    "en": "Resistors — 4-bar color code (±5%)",
+    "ru": "Резисторы — 4-х штриховый цветовой код (±5%)"
+  },
+  "مقاومت‌ها: 42×470R سگمنت · 6×100k بالاکش · 10M · 220k · 10k · 2×1k": {
+    "en": "Resistors: 42×470R segment · 6×100k pull-up · 10M · 220k · 10k · 2×1k",
+    "ru": "Резисторы: сегмент 42×470R · 6×100к подтягивающий · 10М · 220к · 10к · 2х1к"
+  },
+  "مقایسهٔ حلقوی / CMOS / باینری": {
+    "en": "Comparison of ring / CMOS / binary",
+    "ru": "Сравнение кольцевого/CMOS/двоичного"
+  },
+  "مقدار": {
+    "en": "value",
+    "ru": "значение"
+  },
+  "مقیاس:": {
+    "en": "scale:",
+    "ru": "масштаб:"
+  },
+  "مقیاس: نسبی": {
+    "en": "Scale: relative",
+    "ru": "Масштаб: относительный"
+  },
+  "منابع دیتاشیت: ON Semi 2N3903/D Rev.9 (2N3904) · ON Semi 1N914/D (1N4148) · Vishay 85816 (زنر)": {
+    "en": "Datasheet sources: ON Semi 2N3903/D Rev.9 (2N3904) · ON Semi 1N914/D (1N4148) · Vishay 85816 (zener)",
+    "ru": "Источники технических данных: ON Semi 2N3903/D Rev.9 (2N3904) · ON Semi 1N914/D (1N4148) · Vishay 85816 (стабилитрон)"
+  },
+  "منبع:": {
+    "en": "Source:",
+    "ru": "Источник:"
+  },
+  "منطق با دیود-ترانزیستور. خروجی = کلکتور NPN با pull-up.": {
+    "en": "Logic with diode-transistor. Output = NPN collector with pull-up.",
+    "ru": "Логика с диод-транзистором. Выход = коллектор NPN с подтягиванием."
+  },
+  "منطق تأییدشده در": {
+    "en": "Confirmed logic in",
+    "ru": "Подтвержденная логика в"
+  },
+  "منطق شمارش/کری/مرزها و فاز پایه زمان با شبیه‌سازی JS تأیید شده (": {
+    "en": "Count/carry/bounds logic and time base phase verified with JS simulation (",
+    "ru": "Логика подсчета/переноса/границы и фаза временной развертки проверены с помощью моделирования JS ("
+  },
+  "منطق شمارنده‌ها (MOD-60/60/24)": {
+    "en": "Logic counters (MOD-60/60/24)",
+    "ru": "Логические счетчики (МОД-60/60/24)"
+  },
+  "منطق کری/ریست/گیت": {
+    "en": "Carry/reset/gate logic",
+    "ru": "Логика переноса/сброса/вентиль"
+  },
+  "منطق‌نما؛ حتی پالس‌های گذرا": {
+    "en": "logical view; Even transient pulses",
+    "ru": "логический взгляд; Даже кратковременные импульсы"
+  },
+  "مورد": {
+    "en": "item",
+    "ru": "элемент"
+  },
+  "مولتی‌متر (تست مرحله‌به‌مرحله)": {
+    "en": "Multimeter (step by step test)",
+    "ru": "Мультиметр (пошаговая проверка)"
+  },
+  "میان‌برهای صفحه‌کلید: فاصله = اجرا/توقف، ← و → = گام بعد/قبل، ۱ = یک ثانیه جلو، e = لبهٔ Q14، c = سیکل کریستال، m = ریزگام، f = کل نقشه، r = روشن‌شدن دوباره، p = قطع/وصل تغذیه، Esc = پاک‌کردن ردیابی. با «دوربین رخداد» هنگام گام‌زدن خودکار روی قطعهٔ فعال می‌پری؛ با نگه‌داشتن نشانگر روی هر پایه، نام و نت آن دیده می‌شود.": {
+    "en": "Keyboard shortcuts: space = play/stop, ← and → = next/previous step, 1 = forward one second, e = edge of Q14, c = crystal cycle, m = microstep, f = whole schematic, r = power on again, p = power off/on, Esc = clear trace. With the \"Event Camera\" you jump on the active part when you step automatically; Hovering the pointer over each stave will reveal its name and net.",
+    "ru": "Сочетания клавиш: пробел = воспроизведение/остановка, ← и → = следующий/предыдущий шаг, 1 = вперед на одну секунду, e = край Q14, c = кристаллический цикл, m = микрошаг, f = вся схема, r = повторное включение, p = выключение/включение питания, Esc = очистка трассировки. С помощью «Камеры событий» вы автоматически запрыгиваете на активную часть; При наведении указателя на каждый нотоносец отобразятся его название и нота."
+  },
+  "میلی‌متر": {
+    "en": "mm",
+    "ru": "мм"
+  },
+  "نارنجی": {
+    "en": "orange",
+    "ru": "оранжевый"
+  },
+  "نام": {
+    "en": "name",
+    "ru": "название"
+  },
+  "نام/مدل": {
+    "en": "Name/Model",
+    "ru": "Имя/Модель"
+  },
+  "نبض ریست کل": {
+    "en": "Total reset pulse",
+    "ru": "Общий импульс сброса"
+  },
+  "نبض صفرکردن ثانیه": {
+    "en": "Pulse reset seconds",
+    "ru": "Секунды сброса импульса"
+  },
+  "نبض کلید HOUR+": {
+    "en": "HOUR+ key pulse",
+    "ru": "ЧАС+ импульс клавиш"
+  },
+  "نبض کلید MIN+": {
+    "en": "MIN+ key pulse",
+    "ru": "МИН+ ключевой импульс"
+  },
+  "نبض کلید SET": {
+    "en": "SET key pulse",
+    "ru": "УСТАНОВИТЬ ключевой импульс"
+  },
+  "نت": {
+    "en": "net",
+    "ru": "цепь"
+  },
+  "نت / رنگ سیم": {
+    "en": "net/string color",
+    "ru": "Цвет ноты/строки"
+  },
+  "نت ·": {
+    "en": "net ·",
+    "ru": "цепь ·"
+  },
+  "نت سیم‌کشی": {
+    "en": "Wiring net",
+    "ru": "Монтажная сеть"
+  },
+  "نت قابل سیم‌کشی (به‌جز NC). این راهنما نقشهٔ ساخت است؛ تأیید نهایی سخت‌افزاری نیازمند تست روی برد واقعی است.": {
+    "en": "Net can be wired (except NC). This guide is the construction plan; Final hardware verification requires actual on-board testing.",
+    "ru": "Сеть может быть проводной (кроме NC). Это руководство представляет собой план строительства; Окончательная проверка оборудования требует фактического встроенного тестирования."
+  },
+  "نت:": {
+    "en": "net:",
+    "ru": "цепь:"
+  },
+  "نت،": {
+    "en": "net,",
+    "ru": "цепь,"
+  },
+  "نت‌لیست سیم‌کشی": {
+    "en": "Wiring netlist",
+    "ru": "Список соединений проводки"
+  },
+  "نت‌لیست کامل (CSV)": {
+    "en": "Complete netlist (CSV)",
+    "ru": "Полный список соединений (CSV)"
+  },
+  "نسبت": {
+    "en": "ratio",
+    "ru": "соотношение"
+  },
+  "نسبی": {
+    "en": "relative",
+    "ru": "родственник"
+  },
+  "نسخهٔ CMOS": {
+    "en": "CMOS version",
+    "ru": "КМОП-версия"
+  },
+  "نسخهٔ CMOS (پروژهٔ": {
+    "en": "CMOS version (project",
+    "ru": "Версия CMOS (проект"
+  },
+  "نسخهٔ تمام‌ترانزیستوری به‌عنوان": {
+    "en": "All-transistor version as",
+    "ru": "Полностью транзисторная версия, как"
+  },
+  "نسخهٔ کاملاً گسسته — بدون هیچ آی‌سی، بدون میکروکنترلر، بدون برنامه‌نویسی. این صفحه نشان می‌دهد ساختنش": {
+    "en": "Completely discrete version — no ICs, no microcontrollers, no programming. This page shows how to make it",
+    "ru": "Полностью дискретная версия — без микросхем, без микроконтроллеров, без программирования. На этой странице показано, как это сделать"
+  },
+  "نصب": {
+    "en": "Installation",
+    "ru": "Установка"
+  },
+  "نقش": {
+    "en": "role",
+    "ru": "роль"
+  },
+  "نقش و اتصال": {
+    "en": "Role and connection",
+    "ru": "Роль и связь"
+  },
+  "نقشه فیزیکی ساخت (تخته + سیم لاکی)": {
+    "en": "Construction physical schematic (board + varnished wire)",
+    "ru": "Физическая схема строительства (доска + лакированная проволока)"
+  },
+  "نقشه فیزیکی ساخت — تخته + سیم لاکی": {
+    "en": "Physical construction plan — board + varnished wire",
+    "ru": "Физический план конструкции — доска + лакированная проволока."
+  },
+  "نقشه کامل مدار ساعت دیجیتال": {
+    "en": "Complete digital clock circuit diagram",
+    "ru": "Полная принципиальная схема цифровых часов"
+  },
+  "نقشهٔ زنده مدار": {
+    "en": "live schematic",
+    "ru": "живая схема"
+  },
+  "نقشهٔ فیزیکی سیم‌کشی — تخته + سیم لاکی": {
+    "en": "Physical schematic of wiring - board + varnished wire",
+    "ru": "Физическая схема разводки - плата + лакированный провод"
+  },
+  "نقشهٔ فیزیکی سیم‌کشی — ساخت روی تخته با سیم لاکی": {
+    "en": "Physical drawing of wiring - board construction with lacquered wire",
+    "ru": "Физический чертеж электропроводки – конструкция платы с лакированным проводом"
+  },
+  "نقشهٔ فیزیکی و سیم‌کشی — نسخهٔ چاپی": {
+    "en": "Physical drawing and wiring - hard copy",
+    "ru": "Физический чертеж и проводка - бумажная копия"
+  },
+  "نقشهٔ کامل، وضعیت پایه‌ها و روایت مرحله‌به‌مرحله — همگی در یک صفحه": {
+    "en": "Complete schematic, pin status and step-by-step narration — all on one page",
+    "ru": "Полная схема, статус выводы и пошаговое описание — все на одной странице."
+  },
+  "نقطه لحیم": {
+    "en": "solder joint",
+    "ru": "точка пайки"
+  },
+  "نمای رو (سمت قطعه‌ها)": {
+    "en": "Front view (parts side)",
+    "ru": "Вид спереди (сторона деталей)"
+  },
+  "نمای پشت (سمت لحیم) — آینه‌ای": {
+    "en": "Back view (solder side) — mirror",
+    "ru": "Вид сзади (со стороны пайки) — зеркало"
+  },
+  "نمای پشت (سمت لحیم، آینه‌ای)": {
+    "en": "Back view (solder side, mirror)",
+    "ru": "Вид сзади (сторона пайки, зеркало)"
+  },
+  "نمای کامل": {
+    "en": "full view",
+    "ru": "полный просмотр"
+  },
+  "نمایش بخش:": {
+    "en": "Display section:",
+    "ru": "Раздел дисплея:"
+  },
+  "نمایش ساعت": {
+    "en": "Clock display",
+    "ru": "Дисплей часов"
+  },
+  "نمایش همه اتصالات این پایه": {
+    "en": "Show all connections of this pin",
+    "ru": "Показать все соединения этого вывода"
+  },
+  "نمایشگر حتماً": {
+    "en": "Display for sure",
+    "ru": "Показать обязательно"
+  },
+  "نمایشگر کاتد مشترک": {
+    "en": "Common cathode display",
+    "ru": "Дисплей с общим катодом"
+  },
+  "نمایشگر کاتد-مشترک": {
+    "en": "Common cathode display",
+    "ru": "Дисплей с общим катодом"
+  },
+  "نمایشگر ۷ سگمنت کاتد مشترک SC52-11EWA. نقطهٔ اعشار پایین-راست باشد. پایه‌های ۳ و ۸ داخل به هم وصل‌اند؛ فقط پایهٔ ۸ سیم می‌خورد.": {
+    "en": "7 segment common cathode display SC52-11EWA. The decimal point should be lower-right. Pins 3 and 8 are connected inside; Only the pin of 8 wires is eaten.",
+    "ru": "7-сегментный дисплей с общим катодом SC52-11EWA. Десятичная точка должна быть справа внизу. Контакты 3 и 8 соединены внутри; Съедается только вывод из 8 проводов."
+  },
+  "نمایهٔ پروژه": {
+    "en": "Project profile",
+    "ru": "Профиль проекта"
+  },
+  "نمی‌شود": {
+    "en": "can't",
+    "ru": "не мочь"
+  },
+  "نوسان‌ساز پیرس": {
+    "en": "Pierce Oscillator",
+    "ru": "Осциллятор Пирса"
+  },
+  "نوسان‌ساز پیرس گسسته": {
+    "en": "Discrete Pierce oscillator",
+    "ru": "Дискретный генератор Пирса"
+  },
+  "نوع": {
+    "en": "type",
+    "ru": "тип"
+  },
+  "نوع / کاربرد": {
+    "en": "Type / Application",
+    "ru": "Тип / Применение"
+  },
+  "نکته": {
+    "en": "Tip",
+    "ru": "Кончик"
+  },
+  "نگه‌داشتن کلید تا کلیک بعدی": {
+    "en": "Hold the key until the next click",
+    "ru": "Удерживайте клавишу до следующего щелчка"
+  },
+  "نیازمند تأیید روی برد واقعی": {
+    "en": "Requires actual on-board verification",
+    "ru": "Требуется фактическая проверка на борту"
+  },
+  "هر بیت = مولتی‌ویبراتور bistable که با لبهٔ پایین‌رونده toggle می‌شود. پین‌اوت 2N3904:": {
+    "en": "Each bit = bistable multivibrator that is toggled by the falling edge. 2N3904 pinout:",
+    "ru": "Каждый бит = бистабильный мультивибратор, который переключается по заднему фронту. Распиновка 2N3904:"
+  },
+  "هر ترم ضربی = دیود-AND (pull-up 10k)؛ هر جمع = دیود-OR به گرهٔ سگمنت (pull-down 10k).": {
+    "en": "Each term of multiplication = diode-AND (pull-up 10k); Each sum = diode-OR to segment node (pull-down 10k).",
+    "ru": "Каждый член умножения = диод-И (подтягивание 10 кОм); Каждая сумма = диод-ИЛИ для узла сегмента (сглаживание 10 кОм)."
+  },
+  "هر دو LED کولن باید هر ثانیه یک بار چشمک بزنند (نیم ثانیه روشن، نیم ثانیه خاموش). اگر نزدند، اول پایهٔ ۱ آی‌سی U2 و بعد جهت LEDها و پایه‌های Q1 را چک کن.": {
+    "en": "Both colon LEDs should blink once every second (half a second on, half a second off). If they don't, first check pin 1 of IC U2 and then check the direction of LEDs and pins Q1.",
+    "ru": "Оба двоеточиеовских светодиода должны мигать раз в секунду (полсекунды светиться, полсекунды гаснуть). Если это не так, сначала проверьте контакт 1 микросхемы U2, а затем проверьте направление светодиодов и контактов Q1."
+  },
+  "هر رخداد را باز کن": {
+    "en": "Open any event",
+    "ru": "Откройте любое мероприятие"
+  },
+  "هر ردیف = یک نت الکتریکی: همه پایه‌های listed را با سیمِ همان رنگ به هم وصل کن (یک گره). VCC/GND/NC اینجا نیستند؛ VCC و GND را به ریل‌ها ببر (": {
+    "en": "Each row = one electrical net: connect all the listed posts with the same colored wire (a knot). VCC/GND/NC are not here; Take VCC and GND to the rails (",
+    "ru": "Каждый ряд = одна электрическая нота: соедините все перечисленные столбики проводом одного цвета (узлом). VCC/GND/NC здесь нет; Подведите VCC и GND к рельсам ("
+  },
+  "هر ستون یک وضعیت ثبت‌شده است؛ HIGH و LOW گذرا را با نوار مراحل انتخاب کن. فاصلهٔ افقی، پهنای واقعی پالس نیست.": {
+    "en": "Each column is a recorded state; Select HIGH and LOW transients with the step bar. The horizontal distance is not the actual pulse width.",
+    "ru": "Каждый столбец представляет собой записанное состояние; Выберите переходные процессы ВЫСОКОГО и НИЗКОГО уровня с помощью ступенчатой ​​шкалы. Горизонтальное расстояние не является фактической шириной импульса."
+  },
+  "هر سگمنت = OR دیودی از مین‌ترم‌های بیت‌ها. معادلات زیر برای ۰-۹ در شبیه‌ساز تأیید شده‌اند.": {
+    "en": "Each segment = diode OR of the main terms of the bits. The following equations are verified for 0-9 in the simulator.",
+    "ru": "Каждый сегмент = диод ИЛИ основных членов битов. Следующие уравнения проверяются для 0–9 в симуляторе."
+  },
+  "هر قطعه را در بلوک خودش بگذار. بای‌پس C_BYPn را چسبیده به پایه‌های VDD/VSS آی‌سی U n قرار بده. جهت پایهٔ ۱ هر IC را با نقطه/فرورفتگی بدنه و جدول نت تطبی بده.": {
+    "en": "Place each component in its own block. Place the C_BYPn bypass connected to the VDD/VSS pins of the U n IC. Match the pin 1 direction of each IC with body point/recess and net table.",
+    "ru": "Поместите каждую часть в отдельный блок. Подключите байпас C_BYPn к контактам VDD/VSS микросхемы U n. Совместите направление выводы 1 каждой микросхемы с точкой/выемкой корпуса и таблицей цепи."
+  },
+  "هرگز wire-OR دو خروجی مجاز نیست": {
+    "en": "Never wire-OR two outputs is allowed",
+    "ru": "Никогда не допускается соединение двух выходов по принципу «ИЛИ»"
+  },
+  "هزینه": {
+    "en": "cost",
+    "ru": "расходы"
+  },
+  "هزینه ($)": {
+    "en": "Cost ($)",
+    "ru": "Стоимость ($)"
+  },
+  "هزینه قطعات": {
+    "en": "Cost of parts",
+    "ru": "Стоимость запчастей"
+  },
+  "همه": {
+    "en": "All",
+    "ru": "Все"
+  },
+  "همه پایه‌هایی که باید به هم وصل شوند": {
+    "en": "All pins to be connected",
+    "ru": "Все выводы для подключения"
+  },
+  "همهٔ اعداد از netlist واقعی محاسبه شده‌اند": {
+    "en": "All numbers are calculated from the actual netlist",
+    "ru": "Все числа рассчитаны на основе фактического списка соединений."
+  },
+  "همهٔ تیک‌های «انجام شد» پاک شود؟": {
+    "en": "Clear all \"Done\" ticks?",
+    "ru": "Убрать все галочки «Готово»?"
+  },
+  "ورودی": {
+    "en": "input",
+    "ru": "вход"
+  },
+  "ورودی 7805": {
+    "en": "7805 input",
+    "ru": "Вход 7805"
+  },
+  "ورودی آنالوگ": {
+    "en": "Analog input",
+    "ru": "Аналоговый вход"
+  },
+  "ورودی بازنشانی نامعلوم": {
+    "en": "Unknown reset input",
+    "ru": "Неизвестный вход сброса"
+  },
+  "ورودی تغذیه": {
+    "en": "Power input",
+    "ru": "Вход питания"
+  },
+  "ورودی تغذیه ۹ تا ۱۲ ولت DC (جک یا ترمینال پیچی). پایهٔ ۱ = مثبت، پایهٔ ۲ = منفی.": {
+    "en": "Power input 9 to 12 V DC (jack or screw terminal). Pin 1 = positive, pin 2 = negative.",
+    "ru": "Входное напряжение от 9 до 12 В постоянного тока (гнездо или винтовая клемма). Вывод 1 = положительная, вывод 2 = отрицательная."
+  },
+  "ورودی خام آداپتور": {
+    "en": "raw adapter input",
+    "ru": "необработанный вход адаптера"
+  },
+  "ورودی داده": {
+    "en": "data input",
+    "ru": "ввод данных"
+  },
+  "ورودی و خروجی قطعات": {
+    "en": "Input and output parts",
+    "ru": "Входная и выходная детали"
+  },
+  "ورودی کنترلی نامعلوم": {
+    "en": "Unknown control input",
+    "ru": "Неизвестный управляющий вход"
+  },
+  "ورودی ۹–۱۲V": {
+    "en": "9-12V input",
+    "ru": "Вход 9-12 В"
+  },
+  "ورودی؛ ریست فعال ۱": {
+    "en": "entrance; Active reset 1",
+    "ru": "вход; Активный сброс 1"
+  },
+  "ورودی؛ فعال ۱": {
+    "en": "entrance; Active 1",
+    "ru": "вход; Активный 1"
+  },
+  "ورودی؛ لبهٔ بالا": {
+    "en": "entrance; top edge",
+    "ru": "вход; верхний край"
+  },
+  "ورودی‌ها → خروجی هر گیت": {
+    "en": "Inputs → Output of each gate",
+    "ru": "Входы → Выход каждого вентиля"
+  },
+  "وضعیت": {
+    "en": "status",
+    "ru": "статус"
+  },
+  "وضعیت اتصالات نمایش داده می‌شود؛ جریان و انرژی این قطعه حل نشده است.": {
+    "en": "The connection status is displayed; The current and energy of this part are not resolved.",
+    "ru": "Отображается статус соединения; Ток и энергия этой детали не разрешены."
+  },
+  "وضعیت تأیید:": {
+    "en": "Verification Status:",
+    "ru": "Статус проверки:"
+  },
+  "وضعیت مدار": {
+    "en": "Circuit status",
+    "ru": "Статус цепи"
+  },
+  "ولتاژ": {
+    "en": "Voltage",
+    "ru": "Напряжение"
+  },
+  "پ) رنگ سیم پیشنهادی": {
+    "en": "c) Suggested wire color",
+    "ru": "в) Рекомендуемый цвет провода"
+  },
+  "پالس دقیق ۱ هرتز": {
+    "en": "1 Hz precision pulse",
+    "ru": "Прецизионный импульс 1 Гц"
+  },
+  "پالس ریست ~۱ ثانیه هنگام روشن‌شدن": {
+    "en": "Pulse reset ~1 second when turning on",
+    "ru": "Импульсный сброс ~1 секунда при включении"
+  },
+  "پالس ریست روشن‌شدن": {
+    "en": "Power reset pulse",
+    "ru": "Импульс сброса мощности"
+  },
+  "پالس‌های ریست و کری با تأخیرهای گام منطقی نمایش داده می‌شوند؛ پهنای معتبر، گلیچ ناشی از تأخیر نامساوی خروجی‌ها، راه‌اندازی کریستال و پایداری سخت‌افزار نیازمند اندازه‌گیری یا شبیه‌سازی آنالوگ مستقل‌اند.": {
+    "en": "Reset and carry pulses are displayed with logical step delays; Valid bandwidth, glitch caused by uneven output delay, crystal setup, and hardware stability require independent analog measurements or simulations.",
+    "ru": "Импульсы сброса и переноса отображаются с логическими ступенчатыми задержками; Действительная полоса пропускания, сбои, вызванные неравномерной задержкой на выходе, настройка кристалла и стабильность оборудования требуют независимых аналоговых измерений или моделирования."
+  },
+  "پاک‌کردن انتخاب": {
+    "en": "Clear selection",
+    "ru": "Очистить выбор"
+  },
+  "پاک‌کردن تیک‌ها": {
+    "en": "Clear checkmarks",
+    "ru": "Снять отметки"
+  },
+  "پاک‌کردن ردیابی": {
+    "en": "Clear trace",
+    "ru": "Очистить трассировку"
+  },
+  "پایان بازنشانی آغازین در ۰٫۸۷ ثانیه؛ مرز زمانی ایده‌آل، نه مدل آرسی": {
+    "en": "End of initial reset in 0.87 seconds; The ideal timeline, not the Arci model",
+    "ru": "Окончание первоначального сброса через 0,87 секунды; Идеальный график, а не модель Арчи"
+  },
+  "پایان تراکنش؛ با سقف ۵۱۲ فریم، بخشی از مراحل میانی حذف شد": {
+    "en": "end of transaction; With a ceiling of 512 frames, a part of the middle steps was removed",
+    "ru": "завершение транзакции; При потолке в 512 рам убрана часть средних ступеней."
+  },
+  "پایان تراکنش؛ حالت پایدار مدل دیجیتال": {
+    "en": "end of transaction; Steady state digital model",
+    "ru": "завершение транзакции; Устойчивая цифровая модель"
+  },
+  "پایه / نام": {
+    "en": "Pin / name",
+    "ru": "Вывод / название"
+  },
+  "پایه A کریستال": {
+    "en": "Pin A crystal",
+    "ru": "Вывод Кристалл"
+  },
+  "پایه B کریستال": {
+    "en": "Pin B crystal",
+    "ru": "Кристалл выводы B"
+  },
+  "پایه GND). NC = بدون اتصال.": {
+    "en": "pin GND). NC = no connection.",
+    "ru": "контакт GND). НЗ = нет соединения."
+  },
+  "پایه VCC و": {
+    "en": "VCC pin and",
+    "ru": "Вывод VCC и"
+  },
+  "پایه زمان": {
+    "en": "time base",
+    "ru": "временная база"
+  },
+  "پایه زمان: 4060 (۶ سیم) + شبکه کریستال + U2 + U15D. با اسیلوسکوپ/مولتی‌متر فرکانس Q14=2Hz و CLK1HZ=1Hz را چک کن.": {
+    "en": "Time base: 4060 (6 wires) + crystal network + U2 + U15D. Check the frequency of Q14=2Hz and CLK1HZ=1Hz with an oscilloscope/multimeter.",
+    "ru": "Развертка: 4060 (6 проводов) + кристаллическая сеть + U2 + U15D. Проверьте частоту Q14=2Гц и CLK1HZ=1Гц с помощью осциллографа/мультиметра."
+  },
+  "پایه لحیم": {
+    "en": "solder pin",
+    "ru": "вывод для пайки"
+  },
+  "پایه. شکاف (نیم‌دایره) و نقطهٔ پایهٔ ۱ را دقیقاً مثل نقشه بگذار؛ در نمای رو شکاف سمت چپ است. اول سوکت را محکم کن و سیم‌ها را به پایه‌های سوکت لحیم کن؛ آی‌سی را آخر کار جا بزن.": {
+    "en": "pin Place the gap (semicircle) and pin point 1 exactly like the schematic; In the front view, there is a gap on the left. First, secure the socket and solder the wires to the socket pins; Insert the IC at last.",
+    "ru": "base Разместите зазор (полукруг) и базовую точку 1 точно так же, как на схеме; На виде спереди слева виден пробел. Сначала закрепите розетку и припаяйте провода к основаниям розетки; Наконец вставьте микросхему."
+  },
+  "پایه،": {
+    "en": "pin,",
+    "ru": "вывод,"
+  },
+  "پایهٔ": {
+    "en": "the pin",
+    "ru": "вывод"
+  },
+  "پایهٔ خروجی در جدول موجود نیست:": {
+    "en": "The output pin is not available in the table:",
+    "ru": "Выходная вывод недоступна в таблице:"
+  },
+  "پایهٔ زمان (کریستال و تقسیم)": {
+    "en": "time base",
+    "ru": "временная база"
+  },
+  "پایهٔ متصل": {
+    "en": "connected pin",
+    "ru": "подключённый вывод"
+  },
+  "پایه‌های": {
+    "en": "pins",
+    "ru": "выводы"
+  },
+  "پایه‌های لحیم": {
+    "en": "solder pins",
+    "ru": "выводы для пайки"
+  },
+  "پروژهٔ آموزشی ارزش دارد": {
+    "en": "The educational project is valuable",
+    "ru": "Образовательный проект ценен"
+  },
+  "پکیج": {
+    "en": "package",
+    "ru": "упаковка"
+  },
+  "پکیج / نکته": {
+    "en": "Package / tip",
+    "ru": "Корпус / примечание"
+  },
+  "پیدا کن": {
+    "en": "find",
+    "ru": "находить"
+  },
+  "پیشروی زمان مدل": {
+    "en": "Model time advance",
+    "ru": "Модельное время заранее"
+  },
+  "پیشروی چرخه‌های بلور ایده‌آل و انتشار بیت‌های تقسیم‌کننده؛": {
+    "en": "Advancing ideal crystal cycles and propagating divider bits;",
+    "ru": "Развитие идеальных кристаллических циклов и распространение битов делителя;"
+  },
+  "پیش‌تنظیم باید ساعت ۰ تا ۲۳ و دقیقه و ثانیهٔ ۰ تا ۵۹ باشد.": {
+    "en": "The default should be 0 to 23 hours and 0 to 59 minutes and seconds.",
+    "ru": "Значение по умолчанию должно составлять от 0 до 23 часов и от 0 до 59 минут и секунд."
+  },
+  "پیش‌تنظیم مجازی آموزشی؛ سخت‌افزار پایهٔ بارگذاری ندارد و فلیپ‌فلاپ اول صفر است": {
+    "en": "educational virtual preset; The hardware has no load pin and the first flip-flop is zero",
+    "ru": "образовательная виртуальная предустановка; Аппаратное обеспечение не имеет выводы нагрузки, и первый триггер равен нулю."
+  },
+  "پیش‌نشانی ناهمگام": {
+    "en": "Asynchronous preset",
+    "ru": "Асинхронная предустановка"
+  },
+  "پین": {
+    "en": "pin",
+    "ru": "контакт"
+  },
+  "پین ·": {
+    "en": "pin",
+    "ru": "контакт"
+  },
+  "پین متصل": {
+    "en": "connected pin",
+    "ru": "подключённый вывод"
+  },
+  "پین،": {
+    "en": "pin,",
+    "ru": "контакт,"
+  },
+  "پین‌اوت 2N3904 / 1N4148": {
+    "en": "Pinout 2N3904 / 1N4148",
+    "ru": "Распиновка 2N3904/1N4148"
+  },
+  "پین‌ها": {
+    "en": "pins",
+    "ru": "контакты"
+  },
+  "چشمک‌زن کولون": {
+    "en": "blinking colon",
+    "ru": "мигающее двоеточие"
+  },
+  "چقدر سخت": {
+    "en": "how hard",
+    "ru": "как тяжело"
+  },
+  "چند نتیجه؛ نام کامل را وارد کن:": {
+    "en": "several results; Enter full name:",
+    "ru": "несколько результатов; Введите полное имя:"
+  },
+  "چهار AND": {
+    "en": "Four ANDs",
+    "ru": "Четыре И"
+  },
+  "چهار NAND با ورودی اشمیت؛ در این مدار ورودی‌های هر گیت به هم وصل‌اند و نقش معکوس‌کننده دارند. هیسترزیس و آستانه‌های آنالوگ در مدل منطقی حل نشده‌اند.": {
+    "en": "four NAND with Schmitt inputs; In this circuit, the inputs of each gate are connected and have an inverting role. Hysteresis and analog thresholds are not resolved in the logic model.",
+    "ru": "четыре NAND со входами Шмитта; В этой схеме входы каждого вентиля соединены и выполняют инвертирующую роль. Гистерезис и аналоговые пороги не учитываются в логической модели."
+  },
+  "چهار OR": {
+    "en": "Four OR",
+    "ru": "Четыре ИЛИ"
+  },
+  "چهار گیت": {
+    "en": "Four gates",
+    "ru": "Четыре вентилей"
+  },
+  "چهار گیت AND؛ خروجی فقط وقتی هر دو ورودی ۱ باشند ۱ است.": {
+    "en": "four AND gates; The output is 1 only when both inputs are 1.",
+    "ru": "четыре вентиля И; Выход равен 1 только тогда, когда оба входа равны 1."
+  },
+  "چهار گیت OR؛ وجود حداقل یک ورودی ۱ خروجی را ۱ می‌کند.": {
+    "en": "four OR gates; The presence of at least one input 1 makes the output 1.",
+    "ru": "четыре вентиля ИЛИ; Наличие хотя бы одного входа 1 делает выход 1."
+  },
+  "چون نمایشگر کاتد-مشترک است، هر سگمنت با یک امیتر-فالوور NPN به +5V می‌رسد.": {
+    "en": "Because the display is common-cathode, each segment is fed to +5V by an NPN emitter-follower.",
+    "ru": "Поскольку дисплей имеет общий катод, каждый сегмент подается на +5 В через эмиттерный повторитель NPN."
+  },
+  "چک‌لیست خرید قطعات": {
+    "en": "Parts purchase checklist",
+    "ru": "Контрольный список покупки запчастей"
+  },
+  "چک‌لیست خرید قطعات — ساعت دیجیتال CMOS": {
+    "en": "Parts Purchase Checklist — CMOS Digital Clock",
+    "ru": "Контрольный список покупки запчастей — цифровые часы CMOS"
+  },
+  "چک‌لیست خرید قطعات — ساعت دیجیتال تمام‌سخت‌افزاری ۲۴ ساعته": {
+    "en": "Parts Purchase Checklist — All-Hardware 24-Hour Digital Clock",
+    "ru": "Контрольный список покупки запчастей — 24-часовые цифровые часы для всего оборудования"
+  },
+  "کاتد": {
+    "en": "Cathode",
+    "ru": "Катод"
+  },
+  "کاتد مشترک": {
+    "en": "common cathode",
+    "ru": "общий катод"
+  },
+  "کاتد-مشترک": {
+    "en": "common cathode",
+    "ru": "общий катод"
+  },
+  "کاتد-مشترک (CC)": {
+    "en": "common cathode (CC)",
+    "ru": "общий катод (CC)"
+  },
+  "کاتدهای LED کولن": {
+    "en": "colon LED cathodes",
+    "ru": "катоды светодиодов двоеточия"
+  },
+  "کاربرد": {
+    "en": "Application",
+    "ru": "Приложение"
+  },
+  "کانکتور ورودی ۹–۱۲V DC؛ سر مثبت به دیود حفاظت D1 می‌رود و سر منفی زمین مشترک است. فقط وضعیت روشن/خاموش ورودی شبیه‌سازی می‌شود.": {
+    "en": "9-12V DC input connector; The positive end goes to the protection diode D1 and the negative end is the common ground. Only the on/off state of the input is simulated.",
+    "ru": "Входной разъем постоянного тока 9–12 В; Положительный вывод идет к защитному диоду D1, а отрицательный вывод является общей землей. Моделируется только состояние включения/выключения входа."
+  },
+  "کد روی بدنه": {
+    "en": "Code on the body",
+    "ru": "Код на корпусе"
+  },
+  "کری": {
+    "en": "carry",
+    "ru": "перенос"
+  },
+  "کری یکان به دهگانِ ثانیه": {
+    "en": "Carry from seconds units to tens",
+    "ru": "Перенос из единиц секунд в десятки"
+  },
+  "کری یکان به دهگانِ دقیقه": {
+    "en": "Carry from minutes units to tens",
+    "ru": "Перенос из единиц минут в десятки"
+  },
+  "کری یکان به دهگانِ ساعت": {
+    "en": "Carry from hours units to tens",
+    "ru": "Перенос из единиц часов в десятки"
+  },
+  "کریستال": {
+    "en": "Crystal",
+    "ru": "Кристалл"
+  },
+  "کریستال 32.768kHz": {
+    "en": "Crystal 32.768kHz",
+    "ru": "Кристалл 32,768 кГц"
+  },
+  "کریستال 32.768kHz + یک ترانزیستور؛ منبع زمان": {
+    "en": "32.768kHz crystal + one transistor; The source of time",
+    "ru": "Кристалл 32,768 кГц + один транзистор; Источник времени"
+  },
+  "کریستال ۳۲٫۷۶۸ kHz → CD4060B → CD4013B → شش CD4026B (HH:MM:SS) — بدون میکروکنترلر، بدون برنامه، بدون FPGA": {
+    "en": "32.768 kHz crystal → CD4060B → CD4013B → six CD4026B (HH:MM:SS) — no microcontroller, no program, no FPGA",
+    "ru": "Кристалл 32,768 кГц → CD4060B → CD4013B → шесть CD4026B (ЧЧ:ММ:СС) — без микроконтроллера, без программы, без ПЛИС"
+  },
+  "کریستال ۳۲٫۷۶۸ کیلوهرتز. جهت ندارد. پایه‌هایش نازک‌اند؛ گرمای هویه را کوتاه نگه دار.": {
+    "en": "Crystal 32.768 kHz. It has no direction. Its pins are thin; Keep the heat short.",
+    "ru": "Кристалл 32,768 кГц. У него нет направления. Его выводы тонкие; Держите тепло коротким."
+  },
+  "کریستال ۳۲٫۷۶۸kHz مرجع فرکانس است؛ پایه‌ها ورودی/خروجی دیجیتال نیستند. CL=12.5pF مشخصهٔ بار کریستال است. مدل اسیلاتور ایده‌آل است و راه‌اندازی یا خطای فرکانس واقعی را ثابت نمی‌کند.": {
+    "en": "32.768kHz crystal is the reference frequency; Pins are not digital I/O. CL=12.5pF is the charge characteristic of the crystal. The oscillator model is ideal and does not fix the actual frequency set-up or error.",
+    "ru": "Кристалл 32,768 кГц — опорная частота; Выводы не являются цифровыми вводами/выводами. CL=12,5пФ – зарядовая характеристика кристалла. Модель генератора идеальна и не исправляет фактическую настройку частоты или ошибку."
+  },
+  "کل برد": {
+    "en": "whole board",
+    "ru": "вся плата"
+  },
+  "کل قطعات": {
+    "en": "total components",
+    "ru": "всего компонентов"
+  },
+  "کل مدار روی سخت‌افزار": {
+    "en": "The entire circuit is on hardware",
+    "ru": "Вся схема аппаратная"
+  },
+  "کل نقشه": {
+    "en": "The whole schematic",
+    "ru": "Вся схема"
+  },
+  "کل نقشه:": {
+    "en": "The whole schematic:",
+    "ru": "Вся схема:"
+  },
+  "کلاک": {
+    "en": "clock",
+    "ru": "такт"
+  },
+  "کلاک تنظیم دقیقه": {
+    "en": "Minute-set clock",
+    "ru": "Такт установки минут"
+  },
+  "کلاک تنظیم ساعت": {
+    "en": "Hour-set clock",
+    "ru": "Такт установки часов"
+  },
+  "کلاک یکان ثانیه": {
+    "en": "Seconds units clock",
+    "ru": "Такт единиц секунд"
+  },
+  "کلاک یکان دقیقه": {
+    "en": "Minutes units clock",
+    "ru": "Такт единиц минут"
+  },
+  "کلاک یکان ساعت": {
+    "en": "Hours units clock",
+    "ru": "Такт единиц часов"
+  },
+  "کلکتور؛ مسیر بار": {
+    "en": "collector; load path",
+    "ru": "коллектор; путь загрузки"
+  },
+  "کلید": {
+    "en": "the key",
+    "ru": "ключ"
+  },
+  "کلید tact 6×6": {
+    "en": "6x6 tact key",
+    "ru": "тактовый ключ 6x6"
+  },
+  "کلید فشاری ۴پایه. فقط دو پایهٔ ضربدری ۱ و ۳ سیم می‌خورند (این روش همیشه درست است). پایهٔ ۱↔۲ و ۳↔۴ داخل کلید به هم وصل‌اند.": {
+    "en": "4 foot push button. Only the two cross pins 1 and 3 feed (this method is always correct). Pins 1↔2 and 3↔4 are connected inside the key.",
+    "ru": "4-футовая кнопка. Подаются только два поперечных штифта 1 и 3 (этот метод всегда верен). Контакты 1↔2 и 3↔4 соединены внутри ключа."
+  },
+  "کلید لحظه‌ای معمولاً باز؛ پایه‌های ۱ و ۲ یک سر و پایه‌های ۳ و ۴ سر دیگرند. فشار کلید گره خام را به زمین وصل می‌کند؛ خروجی اشمیت پس از آن فعال ۱ می‌شود. برای کار با کلید از کنترل‌های بالای صفحه استفاده کن.": {
+    "en": "normally open momentary switch; Pins 1 and 2 are one end and pins 3 and 4 are the other. A key press connects the raw node to ground; The Schmitt output then becomes active 1. Use the controls at the top of the screen to work with the keys.",
+    "ru": "нормально открытый мгновенный переключатель; Выводы 1 и 2 — это один конец, а выводы 3 и 4 — другой. Нажатие клавиши подключает необработанный узел к земле; После этого выход Шмитта становится активным. 1. Для работы с клавишами используйте элементы управления в верхней части экрана."
+  },
+  "کلید ناشناخته است.": {
+    "en": "The key is unknown.",
+    "ru": "Ключ неизвестен."
+  },
+  "کلید/حالت": {
+    "en": "key/mode",
+    "ru": "клавиша/режим"
+  },
+  "کلیدها + دیبانس؛ هر کلید یک پالس تمیز بدهد.": {
+    "en": "keys + debouncing; Each key gives a clean pulse.",
+    "ru": "ключи+антидребезг; Каждая клавиша дает чистый пульс."
+  },
+  "کلیدها و دیبانس": {
+    "en": "Keys and debouncing",
+    "ru": "Клавиши и антидребезг"
+  },
+  "کلیدها پاک و بدون جهش مدل شده‌اند. در مدار واقعی R×C کلید برابر ۰٫۱ ثانیه است و آستانه و هیسترزیس CD4093 زمان تشخیص را تعیین می‌کند؛ شبیه‌ساز گذرای RC نیست.": {
+    "en": "The keys are modeled cleanly and without jumps. In the actual R×C circuit, the key is 0.1 seconds, and the threshold and hysteresis of the CD4093 determine the detection time; Not an RC transient simulator.",
+    "ru": "Клавиши смоделированы чисто и без скачков. В реальной схеме R×C ключ составляет 0,1 секунды, а пороговое значение и гистерезис CD4093 определяют время обнаружения; Не симулятор переходных процессов RC."
+  },
+  "کلیدها: ← مرحلهٔ بعد · → مرحلهٔ قبل · فاصله = «انجام شد» · چرخ موس = زوم · کشیدن = جابه‌جایی. اگر از پشت تخته لحیم می‌کنی یا آی‌سی را وارونه چسبانده‌ای، «نمای پشت» را بزن تا جای پایه‌ها دقیقاً همان چیزی باشد که می‌بینی. سیم لاکی عایق است؛ رنگ سیم‌ها فقط برای تشخیص روی نقشه است.": {
+    "en": "Keys: ← next step · → previous step · space = \"done\" · mouse wheel = zoom · drag = move. If you're soldering from the back of the board, or if you've glued the IC upside down, hit \"rear view\" so that the pins are exactly what you see. Lacquered wire is insulated; The color of the wires is only for identification on the schematic.",
+    "ru": "Клавиши: ← следующий шаг · → предыдущий шаг · пробел = «готово» · колесо мыши = масштабирование · перетаскивание = перемещение. Если вы паяете с обратной стороны платы или приклеиваете микросхему вверх ногами, нажмите «Вид сзади», чтобы контакты были именно такими, как вы видите. Лакированный провод изолирован; Цвет проводов предназначен только для идентификации на схеме."
+  },
+  "کلیدهای مدار": {
+    "en": "Circuit breakers",
+    "ru": "Автоматические выключатели"
+  },
+  "کلیدهای نگه‌داشته:": {
+    "en": "Keys held:",
+    "ru": "Ключи имеются:"
+  },
+  "کمیاب‌ترین قطعه — اول موجودی را چک کن": {
+    "en": "The rarest component — check inventory first",
+    "ru": "Самая редкая вещь — сначала проверьте инвентарь."
+  },
+  "کولن": {
+    "en": "colon",
+    "ru": "двоеточие"
+  },
+  "کولن Q1 + LEDها؛ با 1Hz چشمک بزند.": {
+    "en": "Colon Q1 + LEDs; flash at 1Hz.",
+    "ru": "Двоеточие Q1 + светодиоды; мигает с частотой 1 Гц."
+  },
+  "کولن چشمک‌زن": {
+    "en": "blinking colon",
+    "ru": "мигающее двоеточие"
+  },
+  "کوچک‌نمایی": {
+    "en": "zoom out",
+    "ru": "уменьшить масштаб"
+  },
+  "گام بعد": {
+    "en": "next step",
+    "ru": "следующий шаг"
+  },
+  "گام زمان باید عدد متناهی و نامنفی باشد.": {
+    "en": "The time step must be a finite and non-negative number.",
+    "ru": "Шаг по времени должен быть конечным и неотрицательным числом."
+  },
+  "گام قبل": {
+    "en": "previous step",
+    "ru": "предыдущий шаг"
+  },
+  "گره RCِ پالس روشن‌شدن": {
+    "en": "The RC node of the turn-on pulse",
+    "ru": "RC-узел импульса включения"
+  },
+  "گره خام ریست کل": {
+    "en": "Total reset crude node",
+    "ru": "Общий сброс грубого узла"
+  },
+  "گره خام صفر ثانیه": {
+    "en": "Zero second raw node",
+    "ru": "Нулевой второй необработанный узел"
+  },
+  "گره خام کلید HOUR+": {
+    "en": "HOUR+ key raw node",
+    "ru": "HOUR+ ключевой необработанный узел"
+  },
+  "گره خام کلید MIN+": {
+    "en": "Raw node MIN+ key",
+    "ru": "Необработанный ключ MIN+ узла"
+  },
+  "گره خام کلید SET": {
+    "en": "The raw node of the SET key",
+    "ru": "Необработанный узел ключа SET"
+  },
+  "گره خام:": {
+    "en": "raw node:",
+    "ru": "необработанный узел:"
+  },
+  "گزینهٔ آموزشی": {
+    "en": "Educational option",
+    "ru": "Образовательный вариант"
+  },
+  "گزینهٔ جایگزین: نسخهٔ تمام‌ترانزیستوری": {
+    "en": "Alternative option: all-transistor version",
+    "ru": "Альтернативный вариант: полностью транзисторная версия."
+  },
+  "گیت‌ها U9..U13 را سیم‌کشی کن؛ ورودی‌های استفاده‌نشده را شناور نگذار (به GND یا VCC طبق نت‌لیست).": {
+    "en": "Wire gates U9..U13; Do not leave unused inputs floating (to GND or VCC according to the netlist).",
+    "ru": "Проволочные вентиль У9..У13; Не оставляйте неиспользуемые входы плавающими (к GND или VCC в соответствии со списком соединений)."
+  },
+  "گیت‌ها از ورودی‌های همین نت‌لیست ارزیابی می‌شوند؛ معادلات زنده را ببین.": {
+    "en": "The gates are evaluated from the entries of this netlist; See live equations.",
+    "ru": "Элементы оцениваются по записям этого списка соединений; Смотрите живые уравнения."
+  },
+  "گیت‌های DTL (NAND / INV / AND)": {
+    "en": "DTL gates (NAND / INV / AND)",
+    "ru": "DTL-вентили (И-НЕ/ИНВ/И)"
+  },
+  "گیت‌های دیکود و مسیردهی": {
+    "en": "Decoding and routing gates",
+    "ru": "Декодирование и маршрутизация шлюзов"
+  },
+  "گیت‌های منطقی": {
+    "en": "Logic gates",
+    "ru": "Логические вентили"
+  },
+  "یا استوانه‌ای ۳×۸؛": {
+    "en": "or cylindrical 3x8;",
+    "ru": "или цилиндрический 3х8;"
+  },
+  "یافت نشد": {
+    "en": "not found",
+    "ru": "не найдено"
+  },
+  "یک TFF برای ورود/خروج از حالت تنظیم": {
+    "en": "A TFF to enter/exit setup mode",
+    "ru": "TFF для входа/выхода из режима настройки"
+  },
+  "یک سیم مسی": {
+    "en": "A copper wire",
+    "ru": "Медный провод"
+  },
+  "یکان ثانیه": {
+    "en": "seconds units",
+    "ru": "единицы секунд"
+  },
+  "یکان ثانیه (MOD-10)": {
+    "en": "seconds units (MOD-10)",
+    "ru": "единицы секунд (MOD-10)"
+  },
+  "یکان دقیقه": {
+    "en": "minutes units",
+    "ru": "единицы минут"
+  },
+  "یکان دقیقه (MOD-10)": {
+    "en": "minutes units (MOD-10)",
+    "ru": "единицы минут (MOD-10)"
+  },
+  "یکان ساعت": {
+    "en": "hours units",
+    "ru": "единицы часов"
+  },
+  "یکان ساعت (MOD-10)": {
+    "en": "hours units (MOD-10)",
+    "ru": "единицы часов (MOD-10)"
+  },
+  "یکان ساعت ۴ شد": {
+    "en": "hours units became 4",
+    "ru": "Единицы часов стали 4"
+  },
+  "یکسان": {
+    "en": "the same",
+    "ru": "одинаковый"
+  },
+  "یکپارچه · گام‌به‌گام · مستقل از اینترنت": {
+    "en": "Integrated · Step by step · Internet independent",
+    "ru": "Интегрировано · Шаг за шагом · Независимость от Интернета"
+  },
+  "۰۰:۰۰:۵۸ ← انتقال دقیقه": {
+    "en": "00:00:58 → minute transfer",
+    "ru": "00:00:58 → минутный перевод"
+  },
+  "۰۰:۵۹:۵۹ ← انتقال ساعت": {
+    "en": "00:59:59 → Clock transfer",
+    "ru": "00:59:59 → Перевод часов"
+  },
+  "۱ ثانیه جلو": {
+    "en": "1 second ahead",
+    "ru": "на 1 секунду впереди"
+  },
+  "۱ سیکل کریستال": {
+    "en": "1 crystal cycle",
+    "ru": "1 кристаллический цикл"
+  },
+  "۱) آی‌سیها — همه از خانوادهٔ": {
+    "en": "1) ICs - all from the family",
+    "ru": "1) Микросхемы - все из семейства"
+  },
+  "۱) تغذیه و رگولاتور": {
+    "en": "1) Nutrition and regulator",
+    "ru": "1) Питание и регулятор"
+  },
+  "۱) مقایسهٔ CMOS با تمام‌ترانزیستوری": {
+    "en": "1) Comparison of CMOS with all-transistor",
+    "ru": "1) Сравнение КМОП с полностью транзисторными"
+  },
+  "۱۰) یکان دقیقه": {
+    "en": "10) One minute",
+    "ru": "10) Одна минута"
+  },
+  "۱۱) دهگان ثانیه": {
+    "en": "11) Tens of seconds",
+    "ru": "11) Десятки секунд"
+  },
+  "۱۱۵ عدد": {
+    "en": "115 components",
+    "ru": "115 штук"
+  },
+  "۱۱۵ قطعه": {
+    "en": "115 components",
+    "ru": "115 штук"
+  },
+  "۱۱۵ قطعه با ابعاد واقعی روی تخته چیده شده و ۲۵۳ سیم لاکی نقطه‌به‌نقطه کشیده شده است؛ هیچ دو سیمی روی هم نمی‌افتند. حالت «ساخت مرحله‌به‌مرحله»: ۳۹۱ قدم با شمارش پیشرفت، شماره هر سیم، «از پایه X به پایه Y»، طول برش، آزمایش بعد از هر بخش و نمای آینه‌ایِ سمتِ لحیم. PDF دوازده‌صفحه‌ای فاز‌به‌فاز با جدول سیم‌ها هم دارد.": {
+    "en": "115 components with real dimensions are arranged on the board and 253 lacquered wires are drawn point by point; No two wires overlap. Step-by-step build mode: 391 steps with progress count, each wire number, \"from pin X to pin Y\", cut length, test after each section and mirror view of solder side. Also has a 12-page phase-by-phase PDF with a wiring diagram.",
+    "ru": "На доске расставлены 115 деталей реальных размеров и по точкам нарисованы 253 лакированных провода; Никакие два провода не перекрываются. Пошаговый режим сборки: 391 шаг с подсчетом прогресса, номер каждого провода «от контакта X до контакта Y», длина обрезки, проверка после каждой секции и зеркальный вид стороны пайки. Также имеется 12-страничный пошаговый PDF-файл со схемой подключения."
+  },
+  "۱۲ برابر قطعه، ۱۰ برابر زمان ساخت، ۴ برابر هزینه، ۲ برابر مصرف — و همان دقت.": {
+    "en": "12 times the parts, 10 times the build time, 4 times the cost, 2 times the consumption — and the same accuracy.",
+    "ru": "В 12 раз больше деталей, в 10 раз больше времени сборки, в 4 раза дороже, в 2 раза больше расхода — и та же точность."
+  },
+  "۱۲) یکان ثانیه": {
+    "en": "12) One second",
+    "ru": "12) Одна секунда"
+  },
+  "۱۳) کولن چشمک‌زن": {
+    "en": "13) Flashing colon",
+    "ru": "13) Мигающее двоеточие"
+  },
+  "۱۳۷ نت": {
+    "en": "137 nets",
+    "ru": "137 нот"
+  },
+  "۱۴) بای‌پس‌ها (چسبیده به هر IC)": {
+    "en": "14) Bypasses (attached to each IC)",
+    "ru": "14) Байпасы (подключаются к каждой микросхеме)"
+  },
+  "۱۴۳۰ قطعه · ۱۶۹ ترانزیستور": {
+    "en": "1430 components · 169 transistors",
+    "ru": "1430 штук · 169 транзисторов"
+  },
+  "۱۵ سلول TFF آبشاری ÷32768 → 1Hz": {
+    "en": "15 cascaded TFF cells ÷32768 → 1Hz",
+    "ru": "15 каскадных ячеек TFF ÷32768 → 1 Гц"
+  },
+  "۲) ریست روشن‌شدن": {
+    "en": "2) Reset power on",
+    "ru": "2) Сброс включения питания"
+  },
+  "۲) معماری و شمارش قطعات هر بلوک": {
+    "en": "2) Architecture and counting of parts of each block",
+    "ru": "2) Архитектура и подсчет деталей каждого блока"
+  },
+  "۲) نمایشگر و کریستال": {
+    "en": "2) Display and crystal",
+    "ru": "2) Дисплей и кристалл"
+  },
+  "۲۳:۵۹:۵۹ ← نیمه‌شب": {
+    "en": "23:59:59 → midnight",
+    "ru": "23:59:59 → полночь"
+  },
+  "۲۵V ورودی / ۱۶V خروجی": {
+    "en": "25V input / 16V output",
+    "ru": "Вход 25 В/выход 16 В"
+  },
+  "۳) مدار سلول‌ها (قلب طراحی)": {
+    "en": "3) Circuit of the cells (the heart of the design)",
+    "ru": "3) Схема ячеек (сердце конструкции)"
+  },
+  "۳) مقاومت‌ها — همگی ۰٫۲۵ وات": {
+    "en": "3) Resistors - all 0.25 watts",
+    "ru": "3) Резисторы – все по 0,25 Вт."
+  },
+  "۳) پایه زمان (4060 DIP-16 + کریستال + 4013)": {
+    "en": "3) Time base (4060 DIP-16 + crystal + 4013)",
+    "ru": "3) Развертка времени (4060 ДИП-16 + кристалл + 4013)"
+  },
+  "۴ بیت TFF + دیکودر + درایور + نمایشگر": {
+    "en": "4 bit TFF + decoder + driver + display",
+    "ru": "4-битный TFF + декодер + драйвер + дисплей"
+  },
+  "۴ بیت TFF + دیکودر ساده‌شده + درایور + نمایشگر": {
+    "en": "4-bit TFF + simplified decoder + driver + display",
+    "ru": "4-битный TFF + упрощенный декодер + драйвер + дисплей"
+  },
+  "۴ بیت TFF + دیکودر ماتریس دیودی + ۷ درایور + نمایشگر": {
+    "en": "4 bit TFF + diode matrix decoder + 7 drivers + display",
+    "ru": "4-битный TFF + диодно-матричный декодер + 7 драйверов + дисплей"
+  },
+  "۴) اشمیت تریگرها": {
+    "en": "4) Schmitt triggers",
+    "ru": "4) Триггеры Шмитта"
+  },
+  "۴) خازن‌ها": {
+    "en": "4) Capacitors",
+    "ru": "4) Конденсаторы"
+  },
+  "۴) وضعیت راستی‌آزمایی (صادقانه)": {
+    "en": "4) verification status (honest)",
+    "ru": "4) статус проверки (честный)"
+  },
+  "۴۸۴ پین": {
+    "en": "484 pins",
+    "ru": "484 контакта"
+  },
+  "۵ کلید SET/HOUR/MIN/SEC-RST/MSTR-RST با اشمیت": {
+    "en": "5 keys SET/HOUR/MIN/SEC-RST/MSTR-RST with Schmitt",
+    "ru": "5 клавиш SET/HOUR/MIN/SEC-RST/MSTR-RST с Шмиттом"
+  },
+  "۵) دیود / ترانزیستور / LED / کلید / تغذیه": {
+    "en": "5) Diode / transistor / LED / switch / power",
+    "ru": "5) Диод/транзистор/светодиод/переключатель/питание"
+  },
+  "۵) مسیر کم‌ریسک پیشنهادی": {
+    "en": "5) Suggested low-risk route",
+    "ru": "5) Предлагаемый маршрут с низким уровнем риска"
+  },
+  "۵) گیت‌های دیکود و مسیریابی": {
+    "en": "5) decoding and routing gates",
+    "ru": "5) декодирование и маршрутизация вентилей"
+  },
+  "۶) لوازم مونتاژ (در BOM نیست، ولی لازم است)": {
+    "en": "6) Assembly accessories (not in BOM, but required)",
+    "ru": "6) Монтажные принадлежности (нет в спецификации, но обязательны)"
+  },
+  "۶) کلیدها + دیبانس": {
+    "en": "6) keys + debouncing",
+    "ru": "6) ключи+антидребезг"
+  },
+  "۷) دهگان ساعت": {
+    "en": "7) Tens of hours",
+    "ru": "7) Десятки часов"
+  },
+  "۸) یکان ساعت": {
+    "en": "8) One hour",
+    "ru": "8) Один час"
+  },
+  "۹) دهگان دقیقه": {
+    "en": "9) Tens of minutes",
+    "ru": "9) Десятки минут"
+  },
+  "— CD4093B (تغذیه)": {
+    "en": "— CD4093B (feed)",
+    "ru": "— CD4093B (подача)"
+  },
+  "— برای بازتولید:": {
+    "en": "— To reproduce:",
+    "ru": "— Воспроизвести:"
+  },
+  "— کاتد مشترک": {
+    "en": "— common cathode",
+    "ru": "— общий катод"
+  },
+  "— یک ساعت کارکنندهٔ واقعی داشته باش.": {
+    "en": "- Have a real working clock.",
+    "ru": "- Имейте настоящие рабочие часы."
+  },
+  "› قبلی": {
+    "en": "› Previous",
+    "ru": "> Предыдущий"
+  },
+  "⚠️ نیازمند SPICE+بنچ": {
+    "en": "⚠️ Need SPICE + Bench",
+    "ru": "⚠️ Нужен SPICE + Стенд."
+  },
+  "⚠️ نیازمند بنچ‌تست": {
+    "en": "⚠️ need bench test",
+    "ru": "⚠️ нужен стендовый тест"
+  },
+  "✅ به‌عنوان پروژهٔ آموزشی: ارزش دارد": {
+    "en": "✅ As an educational project: it has value",
+    "ru": "✅ Как образовательный проект: он имеет ценность"
+  },
+  "✅ تأییدشده": {
+    "en": "✅ Confirmed",
+    "ru": "✅ Подтверждено"
+  },
+  "✓ انجام شد، بعدی": {
+    "en": "✓ Done, next",
+    "ru": "✓ Готово, дальше"
+  },
+  "✓ انجام شده": {
+    "en": "✓ Done",
+    "ru": "✓ Готово"
+  },
+  "❌ به‌عنوان ساعت عملی: ارزش ندارد": {
+    "en": "❌ As a practical watch: not worth it",
+    "ru": "❌ Как практичные часы: не стоят того."
+  },
+  "❌ ساخته/تست نشده": {
+    "en": "❌ Not built/tested",
+    "ru": "❌ Не создано/не протестировано"
+  },
+  "سلول TFF": {
+    "en": "TFF cell",
+    "ru": "Ячейка TFF"
+  },
+  "گیت‌های DTL": {
+    "en": "DTL gates",
+    "ru": "DTL-вентили"
+  },
+  "دیکودر ۷ سگمنت": {
+    "en": "7 segment decoder",
+    "ru": "7-сегментный декодер"
+  },
+  "درایور سگمنت": {
+    "en": "Segment driver",
+    "ru": "Сегментный драйвер"
+  }
+}

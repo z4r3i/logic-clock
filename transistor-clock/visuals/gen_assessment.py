@@ -10,6 +10,8 @@ from collections import defaultdict
 
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, '..', '..', 'tools'))
+from i18n import inject_i18n
 NET = os.path.join(HERE, '..', 'netlist', 'netlist.csv')
 
 rows = list(csv.DictReader(open(NET, encoding='utf-8-sig')))
@@ -108,7 +110,7 @@ h1{font-size:1.9rem;margin:0 0 8px}
 .sub{color:var(--mut);font-size:1rem;margin:0 auto;max-width:720px}
 .tag{display:inline-block;background:var(--chip);border:1px solid var(--line);
   color:var(--acc);border-radius:20px;padding:3px 14px;font-size:.8rem;margin-top:14px}
-h2{font-size:1.3rem;margin:40px 0 14px;border-right:4px solid var(--acc);padding-right:12px}
+h2{font-size:1.3rem;margin:40px 0 14px;border-inline-start:4px solid var(--acc);padding-inline-start:12px}
 h3{font-size:1.05rem;margin:18px 0 8px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
 .grid{display:grid;gap:14px}
@@ -125,7 +127,7 @@ h3{font-size:1.05rem;margin:18px 0 8px}
 .metric .num{font-size:1.7rem;font-weight:bold;color:var(--acc)}
 .metric .lbl{color:var(--mut);font-size:.78rem;margin-top:4px}
 table{width:100%;border-collapse:collapse;font-size:.92rem}
-th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:right}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:start}
 th{color:var(--mut);font-weight:normal;background:var(--panel2)}
 td.n,th.n{text-align:center;font-variant-numeric:tabular-nums}
 .bar-row{display:flex;align-items:center;gap:10px;margin:7px 0}
@@ -135,7 +137,7 @@ td.n,th.n{text-align:center;font-variant-numeric:tabular-nums}
   padding:0 8px;font-size:.78rem;color:#fff;white-space:nowrap;transition:width .8s ease}
 .bar-fill.cmos{background:#388bfd} .bar-fill.disc{background:#f0883e}
 .legend{display:flex;gap:18px;font-size:.82rem;color:var(--mut);margin:6px 0 14px}
-.dot{display:inline-block;width:11px;height:11px;border-radius:3px;margin-left:5px;vertical-align:middle}
+.dot{display:inline-block;width:11px;height:11px;border-radius:3px;margin-inline-end:5px;vertical-align:middle}
 .toggle{background:var(--chip);border:1px solid var(--line);color:var(--txt);
   border-radius:8px;padding:7px 16px;cursor:pointer;font-family:inherit;font-size:.85rem}
 .toggle:hover{border-color:var(--acc)}
@@ -203,7 +205,7 @@ footer{margin-top:50px;padding-top:20px;border-top:1px solid var(--line);
   <div class="legend">
     <span><span class="dot" style="background:#388bfd"></span>نسخهٔ CMOS</span>
     <span><span class="dot" style="background:#f0883e"></span>تمام‌ترانزیستوری</span>
-    <button class="toggle" id="scaleToggle" style="margin-right:auto">مقیاس: نسبی</button>
+    <button class="toggle" id="scaleToggle" style="margin-inline-start:auto">مقیاس: نسبی</button>
   </div>
   <div id="compareBars"></div>
   <table style="margin-top:16px">
@@ -432,6 +434,7 @@ showCell('TFF');
 '''
 
 out = HTML.replace('__DATA_JSON__', json.dumps(DATA, ensure_ascii=False))
+out = inject_i18n(out)
 dest = os.path.join(HERE, 'assessment.html')
 with open(dest, 'w', encoding='utf-8') as f:
     f.write(out)

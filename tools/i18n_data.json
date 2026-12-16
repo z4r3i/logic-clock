@@ -1,0 +1,2950 @@
+{
+ "+5V regulated USB rail": {
+  "fa": "ریل +5V تنظیم‌شدهٔ USB",
+  "ru": "стабилизированная шина USB +5 В"
+ },
+ "+5V regulated rail": {
+  "fa": "ریل +5V تنظیم‌شده",
+  "ru": "стабилизированная шина +5 В"
+ },
+ "0V common ground": {
+  "fa": "زمین مشترک 0V",
+  "ru": "общая земля 0 В"
+ },
+ "1 = set mode": {
+  "fa": "1 = حالت تنظیم",
+  "ru": "1 = режим настройки"
+ },
+ "1 = set mode (U2 Q2)": {
+  "fa": "1 = حالت تنظیم (U2 Q2)",
+  "ru": "1 = режим настройки (U2 Q2)"
+ },
+ "32.768kHz Pierce oscillator output": {
+  "fa": "خروجی اسیلاتور پیرس 32.768kHz",
+  "ru": "выход генератора Пирса 32,768 кГц"
+ },
+ "BTN_HOUR AND SET_MODE": {
+  "fa": "ANDِ BTN_HOUR و SET_MODE",
+  "ru": "BTN_HOUR И SET_MODE"
+ },
+ "BTN_MIN AND SET_MODE": {
+  "fa": "ANDِ BTN_MIN و SET_MODE",
+  "ru": "BTN_MIN И SET_MODE"
+ },
+ "CLK1HZ gated by nSET_MODE -> SU clock": {
+  "fa": "CLK1HZ با گیت nSET_MODE → کلاک SU",
+  "ru": "CLK1HZ, управляемый nSET_MODE → такт SU"
+ },
+ "CLK_HU_BUF EF emitter": {
+  "fa": "امیتر فالوئر (EF): CLK_HU_BUF",
+  "ru": "эмиттер повторителя (EF): CLK_HU_BUF"
+ },
+ "CLK_MU_BUF EF emitter": {
+  "fa": "امیتر فالوئر (EF): CLK_MU_BUF",
+  "ru": "эмиттер повторителя (EF): CLK_MU_BUF"
+ },
+ "D6_MT OR HOUR_GATE -> HU clock": {
+  "fa": "D6_MT OR HOUR_GATE → کلاک HU",
+  "ru": "D6_MT ИЛИ HOUR_GATE → такт HU"
+ },
+ "D6_ST OR MIN_GATE -> MU clock": {
+  "fa": "D6_ST OR MIN_GATE → کلاک MU",
+  "ru": "D6_ST ИЛИ MIN_GATE → такт MU"
+ },
+ "DIV1 base Q1": {
+  "fa": "بیس Q1 در DIV1",
+  "ru": "база Q1 в DIV1"
+ },
+ "DIV1 base Q2": {
+  "fa": "بیس Q2 در DIV1",
+  "ru": "база Q2 в DIV1"
+ },
+ "DIV1 bit Q (Q1 collector)": {
+  "fa": "بیت Q در DIV1 (کلکتور Q1)",
+  "ru": "бит Q в DIV1 (коллектор Q1)"
+ },
+ "DIV1 bit QN (Q2 collector)": {
+  "fa": "بیت QN در DIV1 (کلکتور Q2)",
+  "ru": "бит QN в DIV1 (коллектор Q2)"
+ },
+ "DIV1 reset injection node": {
+  "fa": "گرهٔ تزریق ریست DIV1",
+  "ru": "узел инжекции сброса DIV1"
+ },
+ "DIV10 base Q1": {
+  "fa": "بیس Q1 در DIV10",
+  "ru": "база Q1 в DIV10"
+ },
+ "DIV10 base Q2": {
+  "fa": "بیس Q2 در DIV10",
+  "ru": "база Q2 в DIV10"
+ },
+ "DIV10 bit Q (Q1 collector)": {
+  "fa": "بیت Q در DIV10 (کلکتور Q1)",
+  "ru": "бит Q в DIV10 (коллектор Q1)"
+ },
+ "DIV10 bit QN (Q2 collector)": {
+  "fa": "بیت QN در DIV10 (کلکتور Q2)",
+  "ru": "бит QN в DIV10 (коллектор Q2)"
+ },
+ "DIV10 reset injection node": {
+  "fa": "گرهٔ تزریق ریست DIV10",
+  "ru": "узел инжекции сброса DIV10"
+ },
+ "DIV11 base Q1": {
+  "fa": "بیس Q1 در DIV11",
+  "ru": "база Q1 в DIV11"
+ },
+ "DIV11 base Q2": {
+  "fa": "بیس Q2 در DIV11",
+  "ru": "база Q2 в DIV11"
+ },
+ "DIV11 bit Q (Q1 collector)": {
+  "fa": "بیت Q در DIV11 (کلکتور Q1)",
+  "ru": "бит Q в DIV11 (коллектор Q1)"
+ },
+ "DIV11 bit QN (Q2 collector)": {
+  "fa": "بیت QN در DIV11 (کلکتور Q2)",
+  "ru": "бит QN в DIV11 (коллектор Q2)"
+ },
+ "DIV11 reset injection node": {
+  "fa": "گرهٔ تزریق ریست DIV11",
+  "ru": "узел инжекции сброса DIV11"
+ },
+ "DIV12 base Q1": {
+  "fa": "بیس Q1 در DIV12",
+  "ru": "база Q1 в DIV12"
+ },
+ "DIV12 base Q2": {
+  "fa": "بیس Q2 در DIV12",
+  "ru": "база Q2 в DIV12"
+ },
+ "DIV12 bit Q (Q1 collector)": {
+  "fa": "بیت Q در DIV12 (کلکتور Q1)",
+  "ru": "бит Q в DIV12 (коллектор Q1)"
+ },
+ "DIV12 bit QN (Q2 collector)": {
+  "fa": "بیت QN در DIV12 (کلکتور Q2)",
+  "ru": "бит QN в DIV12 (коллектор Q2)"
+ },
+ "DIV12 reset injection node": {
+  "fa": "گرهٔ تزریق ریست DIV12",
+  "ru": "узел инжекции сброса DIV12"
+ },
+ "DIV13 base Q1": {
+  "fa": "بیس Q1 در DIV13",
+  "ru": "база Q1 в DIV13"
+ },
+ "DIV13 base Q2": {
+  "fa": "بیس Q2 در DIV13",
+  "ru": "база Q2 в DIV13"
+ },
+ "DIV13 bit Q (Q1 collector)": {
+  "fa": "بیت Q در DIV13 (کلکتور Q1)",
+  "ru": "бит Q в DIV13 (коллектор Q1)"
+ },
+ "DIV13 bit QN (Q2 collector)": {
+  "fa": "بیت QN در DIV13 (کلکتور Q2)",
+  "ru": "бит QN в DIV13 (коллектор Q2)"
+ },
+ "DIV13 reset injection node": {
+  "fa": "گرهٔ تزریق ریست DIV13",
+  "ru": "узел инжекции сброса DIV13"
+ },
+ "DIV14 base Q1": {
+  "fa": "بیس Q1 در DIV14",
+  "ru": "база Q1 в DIV14"
+ },
+ "DIV14 base Q2": {
+  "fa": "بیس Q2 در DIV14",
+  "ru": "база Q2 в DIV14"
+ },
+ "DIV14 bit Q (Q1 collector)": {
+  "fa": "بیت Q در DIV14 (کلکتور Q1)",
+  "ru": "бит Q в DIV14 (коллектор Q1)"
+ },
+ "DIV14 bit QN (Q2 collector)": {
+  "fa": "بیت QN در DIV14 (کلکتور Q2)",
+  "ru": "бит QN в DIV14 (коллектор Q2)"
+ },
+ "DIV14 reset injection node": {
+  "fa": "گرهٔ تزریق ریست DIV14",
+  "ru": "узел инжекции сброса DIV14"
+ },
+ "DIV15 base Q1": {
+  "fa": "بیس Q1 در DIV15",
+  "ru": "база Q1 в DIV15"
+ },
+ "DIV15 base Q2": {
+  "fa": "بیس Q2 در DIV15",
+  "ru": "база Q2 в DIV15"
+ },
+ "DIV15 bit Q (Q1 collector)": {
+  "fa": "بیت Q در DIV15 (کلکتور Q1)",
+  "ru": "бит Q в DIV15 (коллектор Q1)"
+ },
+ "DIV15 bit QN (Q2 collector)": {
+  "fa": "بیت QN در DIV15 (کلکتور Q2)",
+  "ru": "бит QN в DIV15 (коллектор Q2)"
+ },
+ "DIV15 reset injection node": {
+  "fa": "گرهٔ تزریق ریست DIV15",
+  "ru": "узел инжекции сброса DIV15"
+ },
+ "DIV2 base Q1": {
+  "fa": "بیس Q1 در DIV2",
+  "ru": "база Q1 в DIV2"
+ },
+ "DIV2 base Q2": {
+  "fa": "بیس Q2 در DIV2",
+  "ru": "база Q2 в DIV2"
+ },
+ "DIV2 bit Q (Q1 collector)": {
+  "fa": "بیت Q در DIV2 (کلکتور Q1)",
+  "ru": "бит Q в DIV2 (коллектор Q1)"
+ },
+ "DIV2 bit QN (Q2 collector)": {
+  "fa": "بیت QN در DIV2 (کلکتور Q2)",
+  "ru": "бит QN в DIV2 (коллектор Q2)"
+ },
+ "DIV2 reset injection node": {
+  "fa": "گرهٔ تزریق ریست DIV2",
+  "ru": "узел инжекции сброса DIV2"
+ },
+ "DIV3 base Q1": {
+  "fa": "بیس Q1 در DIV3",
+  "ru": "база Q1 в DIV3"
+ },
+ "DIV3 base Q2": {
+  "fa": "بیس Q2 در DIV3",
+  "ru": "база Q2 в DIV3"
+ },
+ "DIV3 bit Q (Q1 collector)": {
+  "fa": "بیت Q در DIV3 (کلکتور Q1)",
+  "ru": "бит Q в DIV3 (коллектор Q1)"
+ },
+ "DIV3 bit QN (Q2 collector)": {
+  "fa": "بیت QN در DIV3 (کلکتور Q2)",
+  "ru": "бит QN в DIV3 (коллектор Q2)"
+ },
+ "DIV3 reset injection node": {
+  "fa": "گرهٔ تزریق ریست DIV3",
+  "ru": "узел инжекции сброса DIV3"
+ },
+ "DIV4 base Q1": {
+  "fa": "بیس Q1 در DIV4",
+  "ru": "база Q1 в DIV4"
+ },
+ "DIV4 base Q2": {
+  "fa": "بیس Q2 در DIV4",
+  "ru": "база Q2 в DIV4"
+ },
+ "DIV4 bit Q (Q1 collector)": {
+  "fa": "بیت Q در DIV4 (کلکتور Q1)",
+  "ru": "бит Q в DIV4 (коллектор Q1)"
+ },
+ "DIV4 bit QN (Q2 collector)": {
+  "fa": "بیت QN در DIV4 (کلکتور Q2)",
+  "ru": "бит QN в DIV4 (коллектор Q2)"
+ },
+ "DIV4 reset injection node": {
+  "fa": "گرهٔ تزریق ریست DIV4",
+  "ru": "узел инжекции сброса DIV4"
+ },
+ "DIV5 base Q1": {
+  "fa": "بیس Q1 در DIV5",
+  "ru": "база Q1 в DIV5"
+ },
+ "DIV5 base Q2": {
+  "fa": "بیس Q2 در DIV5",
+  "ru": "база Q2 в DIV5"
+ },
+ "DIV5 bit Q (Q1 collector)": {
+  "fa": "بیت Q در DIV5 (کلکتور Q1)",
+  "ru": "бит Q в DIV5 (коллектор Q1)"
+ },
+ "DIV5 bit QN (Q2 collector)": {
+  "fa": "بیت QN در DIV5 (کلکتور Q2)",
+  "ru": "бит QN в DIV5 (коллектор Q2)"
+ },
+ "DIV5 reset injection node": {
+  "fa": "گرهٔ تزریق ریست DIV5",
+  "ru": "узел инжекции сброса DIV5"
+ },
+ "DIV6 base Q1": {
+  "fa": "بیس Q1 در DIV6",
+  "ru": "база Q1 в DIV6"
+ },
+ "DIV6 base Q2": {
+  "fa": "بیس Q2 در DIV6",
+  "ru": "база Q2 в DIV6"
+ },
+ "DIV6 bit Q (Q1 collector)": {
+  "fa": "بیت Q در DIV6 (کلکتور Q1)",
+  "ru": "бит Q в DIV6 (коллектор Q1)"
+ },
+ "DIV6 bit QN (Q2 collector)": {
+  "fa": "بیت QN در DIV6 (کلکتور Q2)",
+  "ru": "бит QN в DIV6 (коллектор Q2)"
+ },
+ "DIV6 reset injection node": {
+  "fa": "گرهٔ تزریق ریست DIV6",
+  "ru": "узел инжекции сброса DIV6"
+ },
+ "DIV7 base Q1": {
+  "fa": "بیس Q1 در DIV7",
+  "ru": "база Q1 в DIV7"
+ },
+ "DIV7 base Q2": {
+  "fa": "بیس Q2 در DIV7",
+  "ru": "база Q2 в DIV7"
+ },
+ "DIV7 bit Q (Q1 collector)": {
+  "fa": "بیت Q در DIV7 (کلکتور Q1)",
+  "ru": "бит Q в DIV7 (коллектор Q1)"
+ },
+ "DIV7 bit QN (Q2 collector)": {
+  "fa": "بیت QN در DIV7 (کلکتور Q2)",
+  "ru": "бит QN в DIV7 (коллектор Q2)"
+ },
+ "DIV7 reset injection node": {
+  "fa": "گرهٔ تزریق ریست DIV7",
+  "ru": "узел инжекции сброса DIV7"
+ },
+ "DIV8 base Q1": {
+  "fa": "بیس Q1 در DIV8",
+  "ru": "база Q1 в DIV8"
+ },
+ "DIV8 base Q2": {
+  "fa": "بیس Q2 در DIV8",
+  "ru": "база Q2 в DIV8"
+ },
+ "DIV8 bit Q (Q1 collector)": {
+  "fa": "بیت Q در DIV8 (کلکتور Q1)",
+  "ru": "бит Q в DIV8 (коллектор Q1)"
+ },
+ "DIV8 bit QN (Q2 collector)": {
+  "fa": "بیت QN در DIV8 (کلکتور Q2)",
+  "ru": "бит QN в DIV8 (коллектор Q2)"
+ },
+ "DIV8 reset injection node": {
+  "fa": "گرهٔ تزریق ریست DIV8",
+  "ru": "узел инжекции сброса DIV8"
+ },
+ "DIV9 base Q1": {
+  "fa": "بیس Q1 در DIV9",
+  "ru": "база Q1 в DIV9"
+ },
+ "DIV9 base Q2": {
+  "fa": "بیس Q2 در DIV9",
+  "ru": "база Q2 в DIV9"
+ },
+ "DIV9 bit Q (Q1 collector)": {
+  "fa": "بیت Q در DIV9 (کلکتور Q1)",
+  "ru": "бит Q в DIV9 (коллектор Q1)"
+ },
+ "DIV9 bit QN (Q2 collector)": {
+  "fa": "بیت QN در DIV9 (کلکتور Q2)",
+  "ru": "бит QN в DIV9 (коллектор Q2)"
+ },
+ "DIV9 reset injection node": {
+  "fa": "گرهٔ تزریق ریست DIV9",
+  "ru": "узел инжекции сброса DIV9"
+ },
+ "G_CLKSEC NAND intermediate": {
+  "fa": "G_CLKSEC: خروجی میانی NAND",
+  "ru": "G_CLKSEC: промежуточный выход NAND"
+ },
+ "G_CLKSEC_i DTL base": {
+  "fa": "پایهٔ DTL: G_CLKSEC_i",
+  "ru": "база DTL: G_CLKSEC_i"
+ },
+ "G_CLKSEC_i DTL input node": {
+  "fa": "گرهٔ ورودی DTL: G_CLKSEC_i",
+  "ru": "входной узел DTL: G_CLKSEC_i"
+ },
+ "G_CLKSEC_n DTL base": {
+  "fa": "پایهٔ DTL: G_CLKSEC_n",
+  "ru": "база DTL: G_CLKSEC_n"
+ },
+ "G_CLKSEC_n DTL input node": {
+  "fa": "گرهٔ ورودی DTL: G_CLKSEC_n",
+  "ru": "входной узел DTL: G_CLKSEC_n"
+ },
+ "G_D24 NAND intermediate": {
+  "fa": "G_D24: خروجی میانی NAND",
+  "ru": "G_D24: промежуточный выход NAND"
+ },
+ "G_D24_i DTL base": {
+  "fa": "پایهٔ DTL: G_D24_i",
+  "ru": "база DTL: G_D24_i"
+ },
+ "G_D24_i DTL input node": {
+  "fa": "گرهٔ ورودی DTL: G_D24_i",
+  "ru": "входной узел DTL: G_D24_i"
+ },
+ "G_D24_n DTL base": {
+  "fa": "پایهٔ DTL: G_D24_n",
+  "ru": "база DTL: G_D24_n"
+ },
+ "G_D24_n DTL input node": {
+  "fa": "گرهٔ ورودی DTL: G_D24_n",
+  "ru": "входной узел DTL: G_D24_n"
+ },
+ "G_HOUR NAND intermediate": {
+  "fa": "G_HOUR: خروجی میانی NAND",
+  "ru": "G_HOUR: промежуточный выход NAND"
+ },
+ "G_HOUR_i DTL base": {
+  "fa": "پایهٔ DTL: G_HOUR_i",
+  "ru": "база DTL: G_HOUR_i"
+ },
+ "G_HOUR_i DTL input node": {
+  "fa": "گرهٔ ورودی DTL: G_HOUR_i",
+  "ru": "входной узел DTL: G_HOUR_i"
+ },
+ "G_HOUR_n DTL base": {
+  "fa": "پایهٔ DTL: G_HOUR_n",
+  "ru": "база DTL: G_HOUR_n"
+ },
+ "G_HOUR_n DTL input node": {
+  "fa": "گرهٔ ورودی DTL: G_HOUR_n",
+  "ru": "входной узел DTL: G_HOUR_n"
+ },
+ "G_MIN NAND intermediate": {
+  "fa": "G_MIN: خروجی میانی NAND",
+  "ru": "G_MIN: промежуточный выход NAND"
+ },
+ "G_MIN_i DTL base": {
+  "fa": "پایهٔ DTL: G_MIN_i",
+  "ru": "база DTL: G_MIN_i"
+ },
+ "G_MIN_i DTL input node": {
+  "fa": "گرهٔ ورودی DTL: G_MIN_i",
+  "ru": "входной узел DTL: G_MIN_i"
+ },
+ "G_MIN_n DTL base": {
+  "fa": "پایهٔ DTL: G_MIN_n",
+  "ru": "база DTL: G_MIN_n"
+ },
+ "G_MIN_n DTL input node": {
+  "fa": "گرهٔ ورودی DTL: G_MIN_n",
+  "ru": "входной узел DTL: G_MIN_n"
+ },
+ "HOUR debounced pulse (active HIGH)": {
+  "fa": "پالس دیبانس‌شدهٔ HOUR (فعال HIGH)",
+  "ru": "антидребезговый импульс HOUR (активный HIGH)"
+ },
+ "HOUR raw node (HIGH while pressed)": {
+  "fa": "گرهٔ خام HOUR (هنگام فشار HIGH)",
+  "ru": "сырой узел HOUR (HIGH при нажатии)"
+ },
+ "HT = 0011 decode (Q1.Q0)": {
+  "fa": "دیکد HT = 0011 (Q1.Q0)",
+  "ru": "декодер HT = 0011 (Q1.Q0)"
+ },
+ "HT = 2 decode": {
+  "fa": "دیکد HT = 2",
+  "ru": "декодер HT = 2"
+ },
+ "HT a AND d": {
+  "fa": "HT: a AND d",
+  "ru": "HT: a И d"
+ },
+ "HT decimal point (unused)": {
+  "fa": "نقطهٔ اعشار HT (بلااستفاده)",
+  "ru": "десятичная точка HT (не используется)"
+ },
+ "HT reset bus (buffered)": {
+  "fa": "گذرگاه ریست HT (بافر شده)",
+  "ru": "шина сброса HT (с буфером)"
+ },
+ "HT reset diode-OR": {
+  "fa": "دیود-OR ریست HT",
+  "ru": "диодное ИЛИ сброса HT"
+ },
+ "HT seg a display anode": {
+  "fa": "آند نمایشگر سگمنت a در HT",
+  "ru": "анод индикатора сегмента a в HT"
+ },
+ "HT seg a driver emitter": {
+  "fa": "امیتر درایور سگمنت a در HT",
+  "ru": "эмиттер драйвера сегмента a в HT"
+ },
+ "HT seg b display anode": {
+  "fa": "آند نمایشگر سگمنت b در HT",
+  "ru": "анод индикатора сегмента b в HT"
+ },
+ "HT seg b driver emitter": {
+  "fa": "امیتر درایور سگمنت b در HT",
+  "ru": "эмиттер драйвера сегмента b в HT"
+ },
+ "HT seg c display anode": {
+  "fa": "آند نمایشگر سگمنت c در HT",
+  "ru": "анод индикатора сегмента c в HT"
+ },
+ "HT seg c driver emitter": {
+  "fa": "امیتر درایور سگمنت c در HT",
+  "ru": "эмиттер драйвера сегмента c в HT"
+ },
+ "HT seg d display anode": {
+  "fa": "آند نمایشگر سگمنت d در HT",
+  "ru": "анод индикатора сегмента d в HT"
+ },
+ "HT seg d driver emitter": {
+  "fa": "امیتر درایور سگمنت d در HT",
+  "ru": "эмиттер драйвера сегмента d в HT"
+ },
+ "HT seg e display anode": {
+  "fa": "آند نمایشگر سگمنت e در HT",
+  "ru": "анод индикатора сегмента e в HT"
+ },
+ "HT seg e driver emitter": {
+  "fa": "امیتر درایور سگمنت e در HT",
+  "ru": "эмиттер драйвера сегмента e в HT"
+ },
+ "HT seg f AND term 0": {
+  "fa": "سگمنت f در HT: جملهٔ AND شمارهٔ 0",
+  "ru": "сегмент f в HT: член И 0"
+ },
+ "HT seg f display anode": {
+  "fa": "آند نمایشگر سگمنت f در HT",
+  "ru": "анод индикатора сегмента f в HT"
+ },
+ "HT seg f driver emitter": {
+  "fa": "امیتر درایور سگمنت f در HT",
+  "ru": "эмиттер драйвера сегмента f в HT"
+ },
+ "HT seg g AND term 0": {
+  "fa": "سگمنت g در HT: جملهٔ AND شمارهٔ 0",
+  "ru": "сегмент g в HT: член И 0"
+ },
+ "HT seg g display anode": {
+  "fa": "آند نمایشگر سگمنت g در HT",
+  "ru": "анод индикатора сегмента g в HT"
+ },
+ "HT seg g driver emitter": {
+  "fa": "امیتر درایور سگمنت g در HT",
+  "ru": "эмиттер драйвера сегмента g в HT"
+ },
+ "HT segment a (IC pin)": {
+  "fa": "سگمنت a در HT (پایهٔ آی‌سی)",
+  "ru": "сегмент a в HT (вывод ИС)"
+ },
+ "HT segment a (display side of 470R)": {
+  "fa": "سگمنت a در HT (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент a в HT (сторона индикатора резистора 470R)"
+ },
+ "HT segment a diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت a در HT",
+  "ru": "узел диодного ИЛИ сегмента a в HT"
+ },
+ "HT segment b (IC pin)": {
+  "fa": "سگمنت b در HT (پایهٔ آی‌سی)",
+  "ru": "сегмент b в HT (вывод ИС)"
+ },
+ "HT segment b (display side of 470R)": {
+  "fa": "سگمنت b در HT (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент b в HT (сторона индикатора резистора 470R)"
+ },
+ "HT segment b diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت b در HT",
+  "ru": "узел диодного ИЛИ сегмента b в HT"
+ },
+ "HT segment c (IC pin)": {
+  "fa": "سگمنت c در HT (پایهٔ آی‌سی)",
+  "ru": "сегмент c в HT (вывод ИС)"
+ },
+ "HT segment c (display side of 470R)": {
+  "fa": "سگمنت c در HT (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент c в HT (сторона индикатора резистора 470R)"
+ },
+ "HT segment c diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت c در HT",
+  "ru": "узел диодного ИЛИ сегмента c в HT"
+ },
+ "HT segment d (IC pin)": {
+  "fa": "سگمنت d در HT (پایهٔ آی‌سی)",
+  "ru": "сегмент d в HT (вывод ИС)"
+ },
+ "HT segment d (display side of 470R)": {
+  "fa": "سگمنت d در HT (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент d в HT (сторона индикатора резистора 470R)"
+ },
+ "HT segment d diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت d در HT",
+  "ru": "узел диодного ИЛИ сегмента d в HT"
+ },
+ "HT segment e (IC pin)": {
+  "fa": "سگمنت e در HT (پایهٔ آی‌سی)",
+  "ru": "сегмент e в HT (вывод ИС)"
+ },
+ "HT segment e (display side of 470R)": {
+  "fa": "سگمنت e در HT (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент e в HT (сторона индикатора резистора 470R)"
+ },
+ "HT segment e diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت e در HT",
+  "ru": "узел диодного ИЛИ сегмента e в HT"
+ },
+ "HT segment f (IC pin)": {
+  "fa": "سگمنت f در HT (پایهٔ آی‌سی)",
+  "ru": "сегмент f в HT (вывод ИС)"
+ },
+ "HT segment f (display side of 470R)": {
+  "fa": "سگمنت f در HT (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент f в HT (сторона индикатора резистора 470R)"
+ },
+ "HT segment f diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت f در HT",
+  "ru": "узел диодного ИЛИ сегмента f в HT"
+ },
+ "HT segment g (IC pin)": {
+  "fa": "سگمنت g در HT (پایهٔ آی‌سی)",
+  "ru": "сегмент g в HT (вывод ИС)"
+ },
+ "HT segment g (display side of 470R)": {
+  "fa": "سگمنت g در HT (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент g в HT (сторона индикатора резистора 470R)"
+ },
+ "HT segment g diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت g در HT",
+  "ru": "узел диодного ИЛИ сегмента g в HT"
+ },
+ "HT_DEC NAND intermediate": {
+  "fa": "HT_DEC: خروجی میانی NAND",
+  "ru": "HT_DEC: промежуточный выход NAND"
+ },
+ "HT_DEC_i DTL base": {
+  "fa": "پایهٔ DTL: HT_DEC_i",
+  "ru": "база DTL: HT_DEC_i"
+ },
+ "HT_DEC_i DTL input node": {
+  "fa": "گرهٔ ورودی DTL: HT_DEC_i",
+  "ru": "входной узел DTL: HT_DEC_i"
+ },
+ "HT_DEC_n DTL base": {
+  "fa": "پایهٔ DTL: HT_DEC_n",
+  "ru": "база DTL: HT_DEC_n"
+ },
+ "HT_DEC_n DTL input node": {
+  "fa": "گرهٔ ورودی DTL: HT_DEC_n",
+  "ru": "входной узел DTL: HT_DEC_n"
+ },
+ "HT_RST_BUF EF emitter": {
+  "fa": "امیتر فالوئر (EF): HT_RST_BUF",
+  "ru": "эмиттер повторителя (EF): HT_RST_BUF"
+ },
+ "HT_b0 base Q1": {
+  "fa": "بیس Q1 در HT_b0",
+  "ru": "база Q1 в HT_b0"
+ },
+ "HT_b0 base Q2": {
+  "fa": "بیس Q2 در HT_b0",
+  "ru": "база Q2 в HT_b0"
+ },
+ "HT_b0 bit Q (Q1 collector)": {
+  "fa": "بیت Q در HT_b0 (کلکتور Q1)",
+  "ru": "бит Q в HT_b0 (коллектор Q1)"
+ },
+ "HT_b0 bit QN (Q2 collector)": {
+  "fa": "بیت QN در HT_b0 (کلکتور Q2)",
+  "ru": "бит QN в HT_b0 (коллектор Q2)"
+ },
+ "HT_b0 reset injection node": {
+  "fa": "گرهٔ تزریق ریست HT_b0",
+  "ru": "узел инжекции сброса HT_b0"
+ },
+ "HT_b1 base Q1": {
+  "fa": "بیس Q1 در HT_b1",
+  "ru": "база Q1 в HT_b1"
+ },
+ "HT_b1 base Q2": {
+  "fa": "بیس Q2 در HT_b1",
+  "ru": "база Q2 в HT_b1"
+ },
+ "HT_b1 bit Q (Q1 collector)": {
+  "fa": "بیت Q در HT_b1 (کلکتور Q1)",
+  "ru": "бит Q в HT_b1 (коллектор Q1)"
+ },
+ "HT_b1 bit QN (Q2 collector)": {
+  "fa": "بیت QN در HT_b1 (کلکتور Q2)",
+  "ru": "бит QN в HT_b1 (коллектор Q2)"
+ },
+ "HT_b1 reset injection node": {
+  "fa": "گرهٔ تزریق ریست HT_b1",
+  "ru": "узел инжекции сброса HT_b1"
+ },
+ "HT_b2 base Q1": {
+  "fa": "بیس Q1 در HT_b2",
+  "ru": "база Q1 в HT_b2"
+ },
+ "HT_b2 base Q2": {
+  "fa": "بیس Q2 در HT_b2",
+  "ru": "база Q2 в HT_b2"
+ },
+ "HT_b2 bit Q (Q1 collector)": {
+  "fa": "بیت Q در HT_b2 (کلکتور Q1)",
+  "ru": "бит Q в HT_b2 (коллектор Q1)"
+ },
+ "HT_b2 bit QN (Q2 collector)": {
+  "fa": "بیت QN در HT_b2 (کلکتور Q2)",
+  "ru": "бит QN в HT_b2 (коллектор Q2)"
+ },
+ "HT_b2 reset injection node": {
+  "fa": "گرهٔ تزریق ریست HT_b2",
+  "ru": "узел инжекции сброса HT_b2"
+ },
+ "HT_b3 base Q1": {
+  "fa": "بیس Q1 در HT_b3",
+  "ru": "база Q1 в HT_b3"
+ },
+ "HT_b3 base Q2": {
+  "fa": "بیس Q2 در HT_b3",
+  "ru": "база Q2 в HT_b3"
+ },
+ "HT_b3 bit Q (Q1 collector)": {
+  "fa": "بیت Q در HT_b3 (کلکتور Q1)",
+  "ru": "бит Q в HT_b3 (коллектор Q1)"
+ },
+ "HT_b3 bit QN (Q2 collector)": {
+  "fa": "بیت QN در HT_b3 (کلکتور Q2)",
+  "ru": "бит QN в HT_b3 (коллектор Q2)"
+ },
+ "HT_b3 reset injection node": {
+  "fa": "گرهٔ تزریق ریست HT_b3",
+  "ru": "узел инжекции сброса HT_b3"
+ },
+ "HU = 1010 decode (Q3.Q1)": {
+  "fa": "دیکد HU = 1010 (Q3.Q1)",
+  "ru": "декодер HU = 1010 (Q3.Q1)"
+ },
+ "HU = 4 decode": {
+  "fa": "دیکد HU = 4",
+  "ru": "декодер HU = 4"
+ },
+ "HU c AND f": {
+  "fa": "HU: c AND f",
+  "ru": "HU: c И f"
+ },
+ "HU carry -> HT clock": {
+  "fa": "کری HU → کلاک HT",
+  "ru": "перенос HU → такт HT"
+ },
+ "HU clock diode-OR": {
+  "fa": "دیود-OR کلاک HU",
+  "ru": "диодное ИЛИ такта HU"
+ },
+ "HU decimal point (unused)": {
+  "fa": "نقطهٔ اعشار HU (بلااستفاده)",
+  "ru": "десятичная точка HU (не используется)"
+ },
+ "HU reset bus (buffered)": {
+  "fa": "گذرگاه ریست HU (بافر شده)",
+  "ru": "шина сброса HU (с буфером)"
+ },
+ "HU reset diode-OR": {
+  "fa": "دیود-OR ریست HU",
+  "ru": "диодное ИЛИ сброса HU"
+ },
+ "HU seg a AND term 2": {
+  "fa": "سگمنت a در HU: جملهٔ AND شمارهٔ 2",
+  "ru": "сегмент a в HU: член И 2"
+ },
+ "HU seg a AND term 3": {
+  "fa": "سگمنت a در HU: جملهٔ AND شمارهٔ 3",
+  "ru": "сегмент a в HU: член И 3"
+ },
+ "HU seg a display anode": {
+  "fa": "آند نمایشگر سگمنت a در HU",
+  "ru": "анод индикатора сегмента a в HU"
+ },
+ "HU seg a driver emitter": {
+  "fa": "امیتر درایور سگمنت a در HU",
+  "ru": "эмиттер драйвера сегмента a в HU"
+ },
+ "HU seg b AND term 1": {
+  "fa": "سگمنت b در HU: جملهٔ AND شمارهٔ 1",
+  "ru": "сегмент b в HU: член И 1"
+ },
+ "HU seg b AND term 2": {
+  "fa": "سگمنت b در HU: جملهٔ AND شمارهٔ 2",
+  "ru": "сегмент b в HU: член И 2"
+ },
+ "HU seg b display anode": {
+  "fa": "آند نمایشگر سگمنت b در HU",
+  "ru": "анод индикатора сегмента b в HU"
+ },
+ "HU seg b driver emitter": {
+  "fa": "امیتر درایور سگمنت b در HU",
+  "ru": "эмиттер драйвера сегмента b в HU"
+ },
+ "HU seg c display anode": {
+  "fa": "آند نمایشگر سگمنت c در HU",
+  "ru": "анод индикатора сегмента c в HU"
+ },
+ "HU seg c driver emitter": {
+  "fa": "امیتر درایور سگمنت c در HU",
+  "ru": "эмиттер драйвера сегмента c в HU"
+ },
+ "HU seg d AND term 1": {
+  "fa": "سگمنت d در HU: جملهٔ AND شمارهٔ 1",
+  "ru": "сегмент d в HU: член И 1"
+ },
+ "HU seg d AND term 2": {
+  "fa": "سگمنت d در HU: جملهٔ AND شمارهٔ 2",
+  "ru": "сегмент d в HU: член И 2"
+ },
+ "HU seg d AND term 3": {
+  "fa": "سگمنت d در HU: جملهٔ AND شمارهٔ 3",
+  "ru": "сегмент d в HU: член И 3"
+ },
+ "HU seg d AND term 4": {
+  "fa": "سگمنت d در HU: جملهٔ AND شمارهٔ 4",
+  "ru": "сегмент d в HU: член И 4"
+ },
+ "HU seg d display anode": {
+  "fa": "آند نمایشگر سگمنت d در HU",
+  "ru": "анод индикатора сегмента d в HU"
+ },
+ "HU seg d driver emitter": {
+  "fa": "امیتر درایور سگمنت d در HU",
+  "ru": "эмиттер драйвера сегмента d в HU"
+ },
+ "HU seg e AND term 0": {
+  "fa": "سگمنت e در HU: جملهٔ AND شمارهٔ 0",
+  "ru": "сегмент e в HU: член И 0"
+ },
+ "HU seg e AND term 1": {
+  "fa": "سگمنت e در HU: جملهٔ AND شمارهٔ 1",
+  "ru": "сегмент e в HU: член И 1"
+ },
+ "HU seg e display anode": {
+  "fa": "آند نمایشگر سگمنت e در HU",
+  "ru": "анод индикатора сегмента e в HU"
+ },
+ "HU seg e driver emitter": {
+  "fa": "امیتر درایور سگمنت e در HU",
+  "ru": "эмиттер драйвера сегмента e в HU"
+ },
+ "HU seg f AND term 1": {
+  "fa": "سگمنت f در HU: جملهٔ AND شمارهٔ 1",
+  "ru": "сегмент f в HU: член И 1"
+ },
+ "HU seg f AND term 2": {
+  "fa": "سگمنت f در HU: جملهٔ AND شمارهٔ 2",
+  "ru": "сегмент f в HU: член И 2"
+ },
+ "HU seg f AND term 3": {
+  "fa": "سگمنت f در HU: جملهٔ AND شمارهٔ 3",
+  "ru": "сегмент f в HU: член И 3"
+ },
+ "HU seg f display anode": {
+  "fa": "آند نمایشگر سگمنت f در HU",
+  "ru": "анод индикатора сегмента f в HU"
+ },
+ "HU seg f driver emitter": {
+  "fa": "امیتر درایور سگمنت f در HU",
+  "ru": "эмиттер драйвера сегмента f в HU"
+ },
+ "HU seg g AND term 1": {
+  "fa": "سگمنت g در HU: جملهٔ AND شمارهٔ 1",
+  "ru": "сегмент g в HU: член И 1"
+ },
+ "HU seg g AND term 2": {
+  "fa": "سگمنت g در HU: جملهٔ AND شمارهٔ 2",
+  "ru": "сегмент g в HU: член И 2"
+ },
+ "HU seg g AND term 3": {
+  "fa": "سگمنت g در HU: جملهٔ AND شمارهٔ 3",
+  "ru": "сегмент g в HU: член И 3"
+ },
+ "HU seg g display anode": {
+  "fa": "آند نمایشگر سگمنت g در HU",
+  "ru": "анод индикатора сегмента g в HU"
+ },
+ "HU seg g driver emitter": {
+  "fa": "امیتر درایور سگمنت g در HU",
+  "ru": "эмиттер драйвера сегмента g в HU"
+ },
+ "HU segment a (IC pin)": {
+  "fa": "سگمنت a در HU (پایهٔ آی‌سی)",
+  "ru": "сегмент a в HU (вывод ИС)"
+ },
+ "HU segment a (display side of 470R)": {
+  "fa": "سگمنت a در HU (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент a в HU (сторона индикатора резистора 470R)"
+ },
+ "HU segment a diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت a در HU",
+  "ru": "узел диодного ИЛИ сегмента a в HU"
+ },
+ "HU segment b (IC pin)": {
+  "fa": "سگمنت b در HU (پایهٔ آی‌سی)",
+  "ru": "сегмент b в HU (вывод ИС)"
+ },
+ "HU segment b (display side of 470R)": {
+  "fa": "سگمنت b در HU (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент b в HU (сторона индикатора резистора 470R)"
+ },
+ "HU segment b diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت b در HU",
+  "ru": "узел диодного ИЛИ сегмента b в HU"
+ },
+ "HU segment c (IC pin)": {
+  "fa": "سگمنت c در HU (پایهٔ آی‌سی)",
+  "ru": "сегмент c в HU (вывод ИС)"
+ },
+ "HU segment c (display side of 470R)": {
+  "fa": "سگمنت c در HU (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент c в HU (сторона индикатора резистора 470R)"
+ },
+ "HU segment c diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت c در HU",
+  "ru": "узел диодного ИЛИ сегмента c в HU"
+ },
+ "HU segment d (IC pin)": {
+  "fa": "سگمنت d در HU (پایهٔ آی‌سی)",
+  "ru": "сегмент d в HU (вывод ИС)"
+ },
+ "HU segment d (display side of 470R)": {
+  "fa": "سگمنت d در HU (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент d в HU (сторона индикатора резистора 470R)"
+ },
+ "HU segment d diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت d در HU",
+  "ru": "узел диодного ИЛИ сегмента d в HU"
+ },
+ "HU segment e (IC pin)": {
+  "fa": "سگمنت e در HU (پایهٔ آی‌سی)",
+  "ru": "сегмент e в HU (вывод ИС)"
+ },
+ "HU segment e (display side of 470R)": {
+  "fa": "سگمنت e در HU (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент e в HU (сторона индикатора резистора 470R)"
+ },
+ "HU segment e diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت e در HU",
+  "ru": "узел диодного ИЛИ сегмента e в HU"
+ },
+ "HU segment f (IC pin)": {
+  "fa": "سگمنت f در HU (پایهٔ آی‌سی)",
+  "ru": "сегмент f в HU (вывод ИС)"
+ },
+ "HU segment f (display side of 470R)": {
+  "fa": "سگمنت f در HU (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент f в HU (сторона индикатора резистора 470R)"
+ },
+ "HU segment f diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت f در HU",
+  "ru": "узел диодного ИЛИ сегмента f в HU"
+ },
+ "HU segment g (IC pin)": {
+  "fa": "سگمنت g در HU (پایهٔ آی‌سی)",
+  "ru": "сегмент g в HU (вывод ИС)"
+ },
+ "HU segment g (display side of 470R)": {
+  "fa": "سگمنت g در HU (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент g в HU (сторона индикатора резистора 470R)"
+ },
+ "HU segment g diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت g در HU",
+  "ru": "узел диодного ИЛИ сегмента g в HU"
+ },
+ "HU_DEC NAND intermediate": {
+  "fa": "HU_DEC: خروجی میانی NAND",
+  "ru": "HU_DEC: промежуточный выход NAND"
+ },
+ "HU_DEC_i DTL base": {
+  "fa": "پایهٔ DTL: HU_DEC_i",
+  "ru": "база DTL: HU_DEC_i"
+ },
+ "HU_DEC_i DTL input node": {
+  "fa": "گرهٔ ورودی DTL: HU_DEC_i",
+  "ru": "входной узел DTL: HU_DEC_i"
+ },
+ "HU_DEC_n DTL base": {
+  "fa": "پایهٔ DTL: HU_DEC_n",
+  "ru": "база DTL: HU_DEC_n"
+ },
+ "HU_DEC_n DTL input node": {
+  "fa": "گرهٔ ورودی DTL: HU_DEC_n",
+  "ru": "входной узел DTL: HU_DEC_n"
+ },
+ "HU_RST_BUF EF emitter": {
+  "fa": "امیتر فالوئر (EF): HU_RST_BUF",
+  "ru": "эмиттер повторителя (EF): HU_RST_BUF"
+ },
+ "HU_b0 base Q1": {
+  "fa": "بیس Q1 در HU_b0",
+  "ru": "база Q1 в HU_b0"
+ },
+ "HU_b0 base Q2": {
+  "fa": "بیس Q2 در HU_b0",
+  "ru": "база Q2 в HU_b0"
+ },
+ "HU_b0 bit Q (Q1 collector)": {
+  "fa": "بیت Q در HU_b0 (کلکتور Q1)",
+  "ru": "бит Q в HU_b0 (коллектор Q1)"
+ },
+ "HU_b0 bit QN (Q2 collector)": {
+  "fa": "بیت QN در HU_b0 (کلکتور Q2)",
+  "ru": "бит QN в HU_b0 (коллектор Q2)"
+ },
+ "HU_b0 reset injection node": {
+  "fa": "گرهٔ تزریق ریست HU_b0",
+  "ru": "узел инжекции сброса HU_b0"
+ },
+ "HU_b1 base Q1": {
+  "fa": "بیس Q1 در HU_b1",
+  "ru": "база Q1 в HU_b1"
+ },
+ "HU_b1 base Q2": {
+  "fa": "بیس Q2 در HU_b1",
+  "ru": "база Q2 в HU_b1"
+ },
+ "HU_b1 bit Q (Q1 collector)": {
+  "fa": "بیت Q در HU_b1 (کلکتور Q1)",
+  "ru": "бит Q в HU_b1 (коллектор Q1)"
+ },
+ "HU_b1 bit QN (Q2 collector)": {
+  "fa": "بیت QN در HU_b1 (کلکتور Q2)",
+  "ru": "бит QN в HU_b1 (коллектор Q2)"
+ },
+ "HU_b1 reset injection node": {
+  "fa": "گرهٔ تزریق ریست HU_b1",
+  "ru": "узел инжекции сброса HU_b1"
+ },
+ "HU_b2 base Q1": {
+  "fa": "بیس Q1 در HU_b2",
+  "ru": "база Q1 в HU_b2"
+ },
+ "HU_b2 base Q2": {
+  "fa": "بیس Q2 در HU_b2",
+  "ru": "база Q2 в HU_b2"
+ },
+ "HU_b2 bit Q (Q1 collector)": {
+  "fa": "بیت Q در HU_b2 (کلکتور Q1)",
+  "ru": "бит Q в HU_b2 (коллектор Q1)"
+ },
+ "HU_b2 bit QN (Q2 collector)": {
+  "fa": "بیت QN در HU_b2 (کلکتور Q2)",
+  "ru": "бит QN в HU_b2 (коллектор Q2)"
+ },
+ "HU_b2 reset injection node": {
+  "fa": "گرهٔ تزریق ریست HU_b2",
+  "ru": "узел инжекции сброса HU_b2"
+ },
+ "HU_b3 base Q1": {
+  "fa": "بیس Q1 در HU_b3",
+  "ru": "база Q1 в HU_b3"
+ },
+ "HU_b3 base Q2": {
+  "fa": "بیس Q2 در HU_b3",
+  "ru": "база Q2 в HU_b3"
+ },
+ "HU_b3 bit Q (Q1 collector)": {
+  "fa": "بیت Q در HU_b3 (کلکتور Q1)",
+  "ru": "бит Q в HU_b3 (коллектор Q1)"
+ },
+ "HU_b3 bit QN (Q2 collector)": {
+  "fa": "بیت QN در HU_b3 (کلکتور Q2)",
+  "ru": "бит QN в HU_b3 (коллектор Q2)"
+ },
+ "HU_b3 reset injection node": {
+  "fa": "گرهٔ تزریق ریست HU_b3",
+  "ru": "узел инжекции сброса HU_b3"
+ },
+ "LED1 anode (via 1k)": {
+  "fa": "آند LED1 (از طریق 1k)",
+  "ru": "анод LED1 (через 1 кОм)"
+ },
+ "LED1 anode via 1k": {
+  "fa": "آند LED1 (از طریق 1k)",
+  "ru": "анод LED1 (через 1 кОм)"
+ },
+ "LED2 anode (via 1k)": {
+  "fa": "آند LED2 (از طریق 1k)",
+  "ru": "анод LED2 (через 1 кОм)"
+ },
+ "LED2 anode via 1k": {
+  "fa": "آند LED2 (از طریق 1k)",
+  "ru": "анод LED2 (через 1 кОм)"
+ },
+ "MIN debounced pulse (active HIGH)": {
+  "fa": "پالس دیبانس‌شدهٔ MIN (فعال HIGH)",
+  "ru": "антидребезговый импульс MIN (активный HIGH)"
+ },
+ "MIN raw node (HIGH while pressed)": {
+  "fa": "گرهٔ خام MIN (هنگام فشار HIGH)",
+  "ru": "сырой узел MIN (HIGH при нажатии)"
+ },
+ "MSTRST debounced pulse (active HIGH)": {
+  "fa": "پالس دیبانس‌شدهٔ MSTRST (فعال HIGH)",
+  "ru": "антидребезговый импульс MSTRST (активный HIGH)"
+ },
+ "MSTRST raw node (HIGH while pressed)": {
+  "fa": "گرهٔ خام MSTRST (هنگام فشار HIGH)",
+  "ru": "сырой узел MSTRST (HIGH при нажатии)"
+ },
+ "MT = 0110 decode (Q2.Q1)": {
+  "fa": "دیکد MT = 0110 (Q2.Q1)",
+  "ru": "декодер MT = 0110 (Q2.Q1)"
+ },
+ "MT decimal point (unused)": {
+  "fa": "نقطهٔ اعشار MT (بلااستفاده)",
+  "ru": "десятичная точка MT (не используется)"
+ },
+ "MT e AND f": {
+  "fa": "MT: e AND f",
+  "ru": "MT: e И f"
+ },
+ "MT reset bus (buffered)": {
+  "fa": "گذرگاه ریست MT (بافر شده)",
+  "ru": "шина сброса MT (с буфером)"
+ },
+ "MT reset diode-OR": {
+  "fa": "دیود-OR ریست MT",
+  "ru": "диодное ИЛИ сброса MT"
+ },
+ "MT seg a AND term 2": {
+  "fa": "سگمنت a در MT: جملهٔ AND شمارهٔ 2",
+  "ru": "сегмент a в MT: член И 2"
+ },
+ "MT seg a AND term 3": {
+  "fa": "سگمنت a در MT: جملهٔ AND شمارهٔ 3",
+  "ru": "сегмент a в MT: член И 3"
+ },
+ "MT seg a display anode": {
+  "fa": "آند نمایشگر سگمنت a در MT",
+  "ru": "анод индикатора сегмента a в MT"
+ },
+ "MT seg a driver emitter": {
+  "fa": "امیتر درایور سگمنت a در MT",
+  "ru": "эмиттер драйвера сегмента a в MT"
+ },
+ "MT seg b AND term 1": {
+  "fa": "سگمنت b در MT: جملهٔ AND شمارهٔ 1",
+  "ru": "сегмент b в MT: член И 1"
+ },
+ "MT seg b AND term 2": {
+  "fa": "سگمنت b در MT: جملهٔ AND شمارهٔ 2",
+  "ru": "сегмент b в MT: член И 2"
+ },
+ "MT seg b display anode": {
+  "fa": "آند نمایشگر سگمنت b در MT",
+  "ru": "анод индикатора сегмента b в MT"
+ },
+ "MT seg b driver emitter": {
+  "fa": "امیتر درایور سگمنت b در MT",
+  "ru": "эмиттер драйвера сегмента b в MT"
+ },
+ "MT seg c display anode": {
+  "fa": "آند نمایشگر سگمنت c در MT",
+  "ru": "анод индикатора сегмента c в MT"
+ },
+ "MT seg c driver emitter": {
+  "fa": "امیتر درایور سگمنت c در MT",
+  "ru": "эмиттер драйвера сегмента c в MT"
+ },
+ "MT seg d AND term 1": {
+  "fa": "سگمنت d در MT: جملهٔ AND شمارهٔ 1",
+  "ru": "сегмент d в MT: член И 1"
+ },
+ "MT seg d AND term 2": {
+  "fa": "سگمنت d در MT: جملهٔ AND شمارهٔ 2",
+  "ru": "сегмент d в MT: член И 2"
+ },
+ "MT seg d AND term 3": {
+  "fa": "سگمنت d در MT: جملهٔ AND شمارهٔ 3",
+  "ru": "сегмент d в MT: член И 3"
+ },
+ "MT seg d AND term 4": {
+  "fa": "سگمنت d در MT: جملهٔ AND شمارهٔ 4",
+  "ru": "сегмент d в MT: член И 4"
+ },
+ "MT seg d display anode": {
+  "fa": "آند نمایشگر سگمنت d در MT",
+  "ru": "анод индикатора сегмента d в MT"
+ },
+ "MT seg d driver emitter": {
+  "fa": "امیتر درایور سگمنت d در MT",
+  "ru": "эмиттер драйвера сегмента d в MT"
+ },
+ "MT seg e AND term 0": {
+  "fa": "سگمنت e در MT: جملهٔ AND شمارهٔ 0",
+  "ru": "сегмент e в MT: член И 0"
+ },
+ "MT seg e AND term 1": {
+  "fa": "سگمنت e در MT: جملهٔ AND شمارهٔ 1",
+  "ru": "сегмент e в MT: член И 1"
+ },
+ "MT seg e display anode": {
+  "fa": "آند نمایشگر سگمنت e در MT",
+  "ru": "анод индикатора сегмента e в MT"
+ },
+ "MT seg e driver emitter": {
+  "fa": "امیتر درایور سگمنت e در MT",
+  "ru": "эмиттер драйвера сегмента e в MT"
+ },
+ "MT seg f AND term 1": {
+  "fa": "سگمنت f در MT: جملهٔ AND شمارهٔ 1",
+  "ru": "сегмент f в MT: член И 1"
+ },
+ "MT seg f AND term 2": {
+  "fa": "سگمنت f در MT: جملهٔ AND شمارهٔ 2",
+  "ru": "сегмент f в MT: член И 2"
+ },
+ "MT seg f AND term 3": {
+  "fa": "سگمنت f در MT: جملهٔ AND شمارهٔ 3",
+  "ru": "сегмент f в MT: член И 3"
+ },
+ "MT seg f display anode": {
+  "fa": "آند نمایشگر سگمنت f در MT",
+  "ru": "анод индикатора сегмента f в MT"
+ },
+ "MT seg f driver emitter": {
+  "fa": "امیتر درایور سگمنت f در MT",
+  "ru": "эмиттер драйвера сегмента f в MT"
+ },
+ "MT seg g AND term 1": {
+  "fa": "سگمنت g در MT: جملهٔ AND شمارهٔ 1",
+  "ru": "сегмент g в MT: член И 1"
+ },
+ "MT seg g AND term 2": {
+  "fa": "سگمنت g در MT: جملهٔ AND شمارهٔ 2",
+  "ru": "сегмент g в MT: член И 2"
+ },
+ "MT seg g AND term 3": {
+  "fa": "سگمنت g در MT: جملهٔ AND شمارهٔ 3",
+  "ru": "сегмент g в MT: член И 3"
+ },
+ "MT seg g display anode": {
+  "fa": "آند نمایشگر سگمنت g در MT",
+  "ru": "анод индикатора сегмента g в MT"
+ },
+ "MT seg g driver emitter": {
+  "fa": "امیتر درایور سگمنت g در MT",
+  "ru": "эмиттер драйвера сегмента g в MT"
+ },
+ "MT segment a (IC pin)": {
+  "fa": "سگمنت a در MT (پایهٔ آی‌سی)",
+  "ru": "сегмент a в MT (вывод ИС)"
+ },
+ "MT segment a (display side of 470R)": {
+  "fa": "سگمنت a در MT (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент a в MT (сторона индикатора резистора 470R)"
+ },
+ "MT segment a diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت a در MT",
+  "ru": "узел диодного ИЛИ сегмента a в MT"
+ },
+ "MT segment b (IC pin)": {
+  "fa": "سگمنت b در MT (پایهٔ آی‌سی)",
+  "ru": "сегмент b в MT (вывод ИС)"
+ },
+ "MT segment b (display side of 470R)": {
+  "fa": "سگمنت b در MT (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент b в MT (сторона индикатора резистора 470R)"
+ },
+ "MT segment b diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت b در MT",
+  "ru": "узел диодного ИЛИ сегмента b в MT"
+ },
+ "MT segment c (IC pin)": {
+  "fa": "سگمنت c در MT (پایهٔ آی‌سی)",
+  "ru": "сегмент c в MT (вывод ИС)"
+ },
+ "MT segment c (display side of 470R)": {
+  "fa": "سگمنت c در MT (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент c в MT (сторона индикатора резистора 470R)"
+ },
+ "MT segment c diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت c در MT",
+  "ru": "узел диодного ИЛИ сегмента c в MT"
+ },
+ "MT segment d (IC pin)": {
+  "fa": "سگمنت d در MT (پایهٔ آی‌سی)",
+  "ru": "сегмент d в MT (вывод ИС)"
+ },
+ "MT segment d (display side of 470R)": {
+  "fa": "سگمنت d در MT (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент d в MT (сторона индикатора резистора 470R)"
+ },
+ "MT segment d diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت d در MT",
+  "ru": "узел диодного ИЛИ сегмента d в MT"
+ },
+ "MT segment e (IC pin)": {
+  "fa": "سگمنت e در MT (پایهٔ آی‌سی)",
+  "ru": "сегмент e в MT (вывод ИС)"
+ },
+ "MT segment e (display side of 470R)": {
+  "fa": "سگمنت e در MT (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент e в MT (сторона индикатора резистора 470R)"
+ },
+ "MT segment e diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت e در MT",
+  "ru": "узел диодного ИЛИ сегмента e в MT"
+ },
+ "MT segment f (IC pin)": {
+  "fa": "سگمنت f در MT (پایهٔ آی‌سی)",
+  "ru": "сегмент f в MT (вывод ИС)"
+ },
+ "MT segment f (display side of 470R)": {
+  "fa": "سگمنت f در MT (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент f в MT (сторона индикатора резистора 470R)"
+ },
+ "MT segment f diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت f در MT",
+  "ru": "узел диодного ИЛИ сегмента f в MT"
+ },
+ "MT segment g (IC pin)": {
+  "fa": "سگمنت g در MT (پایهٔ آی‌سی)",
+  "ru": "сегмент g в MT (вывод ИС)"
+ },
+ "MT segment g (display side of 470R)": {
+  "fa": "سگمنت g در MT (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент g в MT (сторона индикатора резистора 470R)"
+ },
+ "MT segment g diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت g در MT",
+  "ru": "узел диодного ИЛИ сегмента g в MT"
+ },
+ "MT_DEC NAND intermediate": {
+  "fa": "MT_DEC: خروجی میانی NAND",
+  "ru": "MT_DEC: промежуточный выход NAND"
+ },
+ "MT_DEC_i DTL base": {
+  "fa": "پایهٔ DTL: MT_DEC_i",
+  "ru": "база DTL: MT_DEC_i"
+ },
+ "MT_DEC_i DTL input node": {
+  "fa": "گرهٔ ورودی DTL: MT_DEC_i",
+  "ru": "входной узел DTL: MT_DEC_i"
+ },
+ "MT_DEC_n DTL base": {
+  "fa": "پایهٔ DTL: MT_DEC_n",
+  "ru": "база DTL: MT_DEC_n"
+ },
+ "MT_DEC_n DTL input node": {
+  "fa": "گرهٔ ورودی DTL: MT_DEC_n",
+  "ru": "входной узел DTL: MT_DEC_n"
+ },
+ "MT_R6 OR HOUR_GATE -> HU clock": {
+  "fa": "MT_R6 OR HOUR_GATE → کلاک HU",
+  "ru": "MT_R6 ИЛИ HOUR_GATE → такт HU"
+ },
+ "MT_RST_BUF EF emitter": {
+  "fa": "امیتر فالوئر (EF): MT_RST_BUF",
+  "ru": "эмиттер повторителя (EF): MT_RST_BUF"
+ },
+ "MT_b0 base Q1": {
+  "fa": "بیس Q1 در MT_b0",
+  "ru": "база Q1 в MT_b0"
+ },
+ "MT_b0 base Q2": {
+  "fa": "بیس Q2 در MT_b0",
+  "ru": "база Q2 в MT_b0"
+ },
+ "MT_b0 bit Q (Q1 collector)": {
+  "fa": "بیت Q در MT_b0 (کلکتور Q1)",
+  "ru": "бит Q в MT_b0 (коллектор Q1)"
+ },
+ "MT_b0 bit QN (Q2 collector)": {
+  "fa": "بیت QN در MT_b0 (کلکتور Q2)",
+  "ru": "бит QN в MT_b0 (коллектор Q2)"
+ },
+ "MT_b0 reset injection node": {
+  "fa": "گرهٔ تزریق ریست MT_b0",
+  "ru": "узел инжекции сброса MT_b0"
+ },
+ "MT_b1 base Q1": {
+  "fa": "بیس Q1 در MT_b1",
+  "ru": "база Q1 в MT_b1"
+ },
+ "MT_b1 base Q2": {
+  "fa": "بیس Q2 در MT_b1",
+  "ru": "база Q2 в MT_b1"
+ },
+ "MT_b1 bit Q (Q1 collector)": {
+  "fa": "بیت Q در MT_b1 (کلکتور Q1)",
+  "ru": "бит Q в MT_b1 (коллектор Q1)"
+ },
+ "MT_b1 bit QN (Q2 collector)": {
+  "fa": "بیت QN در MT_b1 (کلکتور Q2)",
+  "ru": "бит QN в MT_b1 (коллектор Q2)"
+ },
+ "MT_b1 reset injection node": {
+  "fa": "گرهٔ تزریق ریست MT_b1",
+  "ru": "узел инжекции сброса MT_b1"
+ },
+ "MT_b2 base Q1": {
+  "fa": "بیس Q1 در MT_b2",
+  "ru": "база Q1 в MT_b2"
+ },
+ "MT_b2 base Q2": {
+  "fa": "بیس Q2 در MT_b2",
+  "ru": "база Q2 в MT_b2"
+ },
+ "MT_b2 bit Q (Q1 collector)": {
+  "fa": "بیت Q در MT_b2 (کلکتور Q1)",
+  "ru": "бит Q в MT_b2 (коллектор Q1)"
+ },
+ "MT_b2 bit QN (Q2 collector)": {
+  "fa": "بیت QN در MT_b2 (کلکتور Q2)",
+  "ru": "бит QN в MT_b2 (коллектор Q2)"
+ },
+ "MT_b2 reset injection node": {
+  "fa": "گرهٔ تزریق ریست MT_b2",
+  "ru": "узел инжекции сброса MT_b2"
+ },
+ "MT_b3 base Q1": {
+  "fa": "بیس Q1 در MT_b3",
+  "ru": "база Q1 в MT_b3"
+ },
+ "MT_b3 base Q2": {
+  "fa": "بیس Q2 در MT_b3",
+  "ru": "база Q2 в MT_b3"
+ },
+ "MT_b3 bit Q (Q1 collector)": {
+  "fa": "بیت Q در MT_b3 (کلکتور Q1)",
+  "ru": "бит Q в MT_b3 (коллектор Q1)"
+ },
+ "MT_b3 bit QN (Q2 collector)": {
+  "fa": "بیت QN در MT_b3 (کلکتور Q2)",
+  "ru": "бит QN в MT_b3 (коллектор Q2)"
+ },
+ "MT_b3 reset injection node": {
+  "fa": "گرهٔ تزریق ریست MT_b3",
+  "ru": "узел инжекции сброса MT_b3"
+ },
+ "MU = 1010 decode (Q3.Q1)": {
+  "fa": "دیکد MU = 1010 (Q3.Q1)",
+  "ru": "декодер MU = 1010 (Q3.Q1)"
+ },
+ "MU carry -> MT clock": {
+  "fa": "کری MU → کلاک MT",
+  "ru": "перенос MU → такт MT"
+ },
+ "MU clock diode-OR": {
+  "fa": "دیود-OR کلاک MU",
+  "ru": "диодное ИЛИ такта MU"
+ },
+ "MU decimal point (unused)": {
+  "fa": "نقطهٔ اعشار MU (بلااستفاده)",
+  "ru": "десятичная точка MU (не используется)"
+ },
+ "MU reset bus (buffered)": {
+  "fa": "گذرگاه ریست MU (بافر شده)",
+  "ru": "шина сброса MU (с буфером)"
+ },
+ "MU reset diode-OR": {
+  "fa": "دیود-OR ریست MU",
+  "ru": "диодное ИЛИ сброса MU"
+ },
+ "MU seg a AND term 2": {
+  "fa": "سگمنت a در MU: جملهٔ AND شمارهٔ 2",
+  "ru": "сегмент a в MU: член И 2"
+ },
+ "MU seg a AND term 3": {
+  "fa": "سگمنت a در MU: جملهٔ AND شمارهٔ 3",
+  "ru": "сегмент a в MU: член И 3"
+ },
+ "MU seg a display anode": {
+  "fa": "آند نمایشگر سگمنت a در MU",
+  "ru": "анод индикатора сегмента a в MU"
+ },
+ "MU seg a driver emitter": {
+  "fa": "امیتر درایور سگمنت a در MU",
+  "ru": "эмиттер драйвера сегмента a в MU"
+ },
+ "MU seg b AND term 1": {
+  "fa": "سگمنت b در MU: جملهٔ AND شمارهٔ 1",
+  "ru": "сегмент b в MU: член И 1"
+ },
+ "MU seg b AND term 2": {
+  "fa": "سگمنت b در MU: جملهٔ AND شمارهٔ 2",
+  "ru": "сегмент b в MU: член И 2"
+ },
+ "MU seg b display anode": {
+  "fa": "آند نمایشگر سگمنت b در MU",
+  "ru": "анод индикатора сегмента b в MU"
+ },
+ "MU seg b driver emitter": {
+  "fa": "امیتر درایور سگمنت b در MU",
+  "ru": "эмиттер драйвера сегмента b в MU"
+ },
+ "MU seg c display anode": {
+  "fa": "آند نمایشگر سگمنت c در MU",
+  "ru": "анод индикатора сегмента c в MU"
+ },
+ "MU seg c driver emitter": {
+  "fa": "امیتر درایور سگمنت c در MU",
+  "ru": "эмиттер драйвера сегмента c в MU"
+ },
+ "MU seg d AND term 1": {
+  "fa": "سگمنت d در MU: جملهٔ AND شمارهٔ 1",
+  "ru": "сегмент d в MU: член И 1"
+ },
+ "MU seg d AND term 2": {
+  "fa": "سگمنت d در MU: جملهٔ AND شمارهٔ 2",
+  "ru": "сегмент d в MU: член И 2"
+ },
+ "MU seg d AND term 3": {
+  "fa": "سگمنت d در MU: جملهٔ AND شمارهٔ 3",
+  "ru": "сегмент d в MU: член И 3"
+ },
+ "MU seg d AND term 4": {
+  "fa": "سگمنت d در MU: جملهٔ AND شمارهٔ 4",
+  "ru": "сегмент d в MU: член И 4"
+ },
+ "MU seg d display anode": {
+  "fa": "آند نمایشگر سگمنت d در MU",
+  "ru": "анод индикатора сегмента d в MU"
+ },
+ "MU seg d driver emitter": {
+  "fa": "امیتر درایور سگمنت d در MU",
+  "ru": "эмиттер драйвера сегмента d в MU"
+ },
+ "MU seg e AND term 0": {
+  "fa": "سگمنت e در MU: جملهٔ AND شمارهٔ 0",
+  "ru": "сегмент e в MU: член И 0"
+ },
+ "MU seg e AND term 1": {
+  "fa": "سگمنت e در MU: جملهٔ AND شمارهٔ 1",
+  "ru": "сегмент e в MU: член И 1"
+ },
+ "MU seg e display anode": {
+  "fa": "آند نمایشگر سگمنت e در MU",
+  "ru": "анод индикатора сегмента e в MU"
+ },
+ "MU seg e driver emitter": {
+  "fa": "امیتر درایور سگمنت e در MU",
+  "ru": "эмиттер драйвера сегмента e в MU"
+ },
+ "MU seg f AND term 1": {
+  "fa": "سگمنت f در MU: جملهٔ AND شمارهٔ 1",
+  "ru": "сегмент f в MU: член И 1"
+ },
+ "MU seg f AND term 2": {
+  "fa": "سگمنت f در MU: جملهٔ AND شمارهٔ 2",
+  "ru": "сегмент f в MU: член И 2"
+ },
+ "MU seg f AND term 3": {
+  "fa": "سگمنت f در MU: جملهٔ AND شمارهٔ 3",
+  "ru": "сегмент f в MU: член И 3"
+ },
+ "MU seg f display anode": {
+  "fa": "آند نمایشگر سگمنت f در MU",
+  "ru": "анод индикатора сегмента f в MU"
+ },
+ "MU seg f driver emitter": {
+  "fa": "امیتر درایور سگمنت f در MU",
+  "ru": "эмиттер драйвера сегмента f в MU"
+ },
+ "MU seg g AND term 1": {
+  "fa": "سگمنت g در MU: جملهٔ AND شمارهٔ 1",
+  "ru": "сегмент g в MU: член И 1"
+ },
+ "MU seg g AND term 2": {
+  "fa": "سگمنت g در MU: جملهٔ AND شمارهٔ 2",
+  "ru": "сегмент g в MU: член И 2"
+ },
+ "MU seg g AND term 3": {
+  "fa": "سگمنت g در MU: جملهٔ AND شمارهٔ 3",
+  "ru": "сегмент g в MU: член И 3"
+ },
+ "MU seg g display anode": {
+  "fa": "آند نمایشگر سگمنت g در MU",
+  "ru": "анод индикатора сегмента g в MU"
+ },
+ "MU seg g driver emitter": {
+  "fa": "امیتر درایور سگمنت g در MU",
+  "ru": "эмиттер драйвера сегмента g в MU"
+ },
+ "MU segment a (IC pin)": {
+  "fa": "سگمنت a در MU (پایهٔ آی‌سی)",
+  "ru": "сегмент a в MU (вывод ИС)"
+ },
+ "MU segment a (display side of 470R)": {
+  "fa": "سگمنت a در MU (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент a в MU (сторона индикатора резистора 470R)"
+ },
+ "MU segment a diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت a در MU",
+  "ru": "узел диодного ИЛИ сегмента a в MU"
+ },
+ "MU segment b (IC pin)": {
+  "fa": "سگمنت b در MU (پایهٔ آی‌سی)",
+  "ru": "сегмент b в MU (вывод ИС)"
+ },
+ "MU segment b (display side of 470R)": {
+  "fa": "سگمنت b در MU (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент b в MU (сторона индикатора резистора 470R)"
+ },
+ "MU segment b diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت b در MU",
+  "ru": "узел диодного ИЛИ сегмента b в MU"
+ },
+ "MU segment c (IC pin)": {
+  "fa": "سگمنت c در MU (پایهٔ آی‌سی)",
+  "ru": "сегмент c в MU (вывод ИС)"
+ },
+ "MU segment c (display side of 470R)": {
+  "fa": "سگمنت c در MU (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент c в MU (сторона индикатора резистора 470R)"
+ },
+ "MU segment c diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت c در MU",
+  "ru": "узел диодного ИЛИ сегмента c в MU"
+ },
+ "MU segment d (IC pin)": {
+  "fa": "سگمنت d در MU (پایهٔ آی‌سی)",
+  "ru": "сегмент d в MU (вывод ИС)"
+ },
+ "MU segment d (display side of 470R)": {
+  "fa": "سگمنت d در MU (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент d в MU (сторона индикатора резистора 470R)"
+ },
+ "MU segment d diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت d در MU",
+  "ru": "узел диодного ИЛИ сегмента d в MU"
+ },
+ "MU segment e (IC pin)": {
+  "fa": "سگمنت e در MU (پایهٔ آی‌سی)",
+  "ru": "сегмент e в MU (вывод ИС)"
+ },
+ "MU segment e (display side of 470R)": {
+  "fa": "سگمنت e در MU (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент e в MU (сторона индикатора резистора 470R)"
+ },
+ "MU segment e diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت e در MU",
+  "ru": "узел диодного ИЛИ сегмента e в MU"
+ },
+ "MU segment f (IC pin)": {
+  "fa": "سگمنت f در MU (پایهٔ آی‌سی)",
+  "ru": "сегмент f в MU (вывод ИС)"
+ },
+ "MU segment f (display side of 470R)": {
+  "fa": "سگمنت f در MU (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент f в MU (сторона индикатора резистора 470R)"
+ },
+ "MU segment f diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت f در MU",
+  "ru": "узел диодного ИЛИ сегмента f в MU"
+ },
+ "MU segment g (IC pin)": {
+  "fa": "سگمنت g در MU (پایهٔ آی‌سی)",
+  "ru": "сегмент g в MU (вывод ИС)"
+ },
+ "MU segment g (display side of 470R)": {
+  "fa": "سگمنت g در MU (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент g в MU (сторона индикатора резистора 470R)"
+ },
+ "MU segment g diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت g در MU",
+  "ru": "узел диодного ИЛИ сегмента g в MU"
+ },
+ "MU_DEC NAND intermediate": {
+  "fa": "MU_DEC: خروجی میانی NAND",
+  "ru": "MU_DEC: промежуточный выход NAND"
+ },
+ "MU_DEC_i DTL base": {
+  "fa": "پایهٔ DTL: MU_DEC_i",
+  "ru": "база DTL: MU_DEC_i"
+ },
+ "MU_DEC_i DTL input node": {
+  "fa": "گرهٔ ورودی DTL: MU_DEC_i",
+  "ru": "входной узел DTL: MU_DEC_i"
+ },
+ "MU_DEC_n DTL base": {
+  "fa": "پایهٔ DTL: MU_DEC_n",
+  "ru": "база DTL: MU_DEC_n"
+ },
+ "MU_DEC_n DTL input node": {
+  "fa": "گرهٔ ورودی DTL: MU_DEC_n",
+  "ru": "входной узел DTL: MU_DEC_n"
+ },
+ "MU_RST_BUF EF emitter": {
+  "fa": "امیتر فالوئر (EF): MU_RST_BUF",
+  "ru": "эмиттер повторителя (EF): MU_RST_BUF"
+ },
+ "MU_b0 base Q1": {
+  "fa": "بیس Q1 در MU_b0",
+  "ru": "база Q1 в MU_b0"
+ },
+ "MU_b0 base Q2": {
+  "fa": "بیس Q2 در MU_b0",
+  "ru": "база Q2 в MU_b0"
+ },
+ "MU_b0 bit Q (Q1 collector)": {
+  "fa": "بیت Q در MU_b0 (کلکتور Q1)",
+  "ru": "бит Q в MU_b0 (коллектор Q1)"
+ },
+ "MU_b0 bit QN (Q2 collector)": {
+  "fa": "بیت QN در MU_b0 (کلکتور Q2)",
+  "ru": "бит QN в MU_b0 (коллектор Q2)"
+ },
+ "MU_b0 reset injection node": {
+  "fa": "گرهٔ تزریق ریست MU_b0",
+  "ru": "узел инжекции сброса MU_b0"
+ },
+ "MU_b1 base Q1": {
+  "fa": "بیس Q1 در MU_b1",
+  "ru": "база Q1 в MU_b1"
+ },
+ "MU_b1 base Q2": {
+  "fa": "بیس Q2 در MU_b1",
+  "ru": "база Q2 в MU_b1"
+ },
+ "MU_b1 bit Q (Q1 collector)": {
+  "fa": "بیت Q در MU_b1 (کلکتور Q1)",
+  "ru": "бит Q в MU_b1 (коллектор Q1)"
+ },
+ "MU_b1 bit QN (Q2 collector)": {
+  "fa": "بیت QN در MU_b1 (کلکتور Q2)",
+  "ru": "бит QN в MU_b1 (коллектор Q2)"
+ },
+ "MU_b1 reset injection node": {
+  "fa": "گرهٔ تزریق ریست MU_b1",
+  "ru": "узел инжекции сброса MU_b1"
+ },
+ "MU_b2 base Q1": {
+  "fa": "بیس Q1 در MU_b2",
+  "ru": "база Q1 в MU_b2"
+ },
+ "MU_b2 base Q2": {
+  "fa": "بیس Q2 در MU_b2",
+  "ru": "база Q2 в MU_b2"
+ },
+ "MU_b2 bit Q (Q1 collector)": {
+  "fa": "بیت Q در MU_b2 (کلکتور Q1)",
+  "ru": "бит Q в MU_b2 (коллектор Q1)"
+ },
+ "MU_b2 bit QN (Q2 collector)": {
+  "fa": "بیت QN در MU_b2 (کلکتور Q2)",
+  "ru": "бит QN в MU_b2 (коллектор Q2)"
+ },
+ "MU_b2 reset injection node": {
+  "fa": "گرهٔ تزریق ریست MU_b2",
+  "ru": "узел инжекции сброса MU_b2"
+ },
+ "MU_b3 base Q1": {
+  "fa": "بیس Q1 در MU_b3",
+  "ru": "база Q1 в MU_b3"
+ },
+ "MU_b3 base Q2": {
+  "fa": "بیس Q2 در MU_b3",
+  "ru": "база Q2 в MU_b3"
+ },
+ "MU_b3 bit Q (Q1 collector)": {
+  "fa": "بیت Q در MU_b3 (کلکتور Q1)",
+  "ru": "бит Q в MU_b3 (коллектор Q1)"
+ },
+ "MU_b3 bit QN (Q2 collector)": {
+  "fa": "بیت QN در MU_b3 (کلکتور Q2)",
+  "ru": "бит QN в MU_b3 (коллектор Q2)"
+ },
+ "MU_b3 reset injection node": {
+  "fa": "گرهٔ تزریق ریست MU_b3",
+  "ru": "узел инжекции сброса MU_b3"
+ },
+ "POR OR master reset; resets divider, FFs, SU, MU": {
+  "fa": "ORِ POR و ریست اصلی؛ تقسیم‌کننده، فلیپ‌فلاپ‌ها، SU و MU را ریست می‌کند",
+  "ru": "POR ИЛИ общий сброс; сбрасывает делитель, триггеры, SU, MU"
+ },
+ "POR OR master-reset (diode-OR)": {
+  "fa": "ORِ POR و ریست اصلی (دیود-OR)",
+  "ru": "POR ИЛИ общий сброс (диодное ИЛИ)"
+ },
+ "POR RC node (HIGH at power-up)": {
+  "fa": "گرهٔ RC ریست روشن‌شدن (در زمان روشن شدن HIGH)",
+  "ru": "RC-узел POR (HIGH при включении)"
+ },
+ "POR Schmitt output": {
+  "fa": "خروجی اشمیت POR",
+  "ru": "выход триггера Шмитта POR"
+ },
+ "POR pulse active HIGH ~0.87s": {
+  "fa": "پالس POR فعال HIGH، حدود 0.87 ثانیه",
+  "ru": "импульс POR активный HIGH, около 0,87 с"
+ },
+ "Q1 base via 10k": {
+  "fa": "بیس Q1 از طریق 10k",
+  "ru": "база Q1 через 10 кОм"
+ },
+ "RST_BUF EF emitter": {
+  "fa": "امیتر فالوئر (EF): RST_BUF",
+  "ru": "эмиттер повторителя (EF): RST_BUF"
+ },
+ "RST_GLOBAL OR BTN_SECRST -> SU reset": {
+  "fa": "RST_GLOBAL OR BTN_SECRST → ریست SU",
+  "ru": "RST_GLOBAL ИЛИ BTN_SECRST → сброс SU"
+ },
+ "RST_GLOBAL OR D24 -> HU+HT reset": {
+  "fa": "RST_GLOBAL OR D24 → ریست HU+HT",
+  "ru": "RST_GLOBAL ИЛИ D24 → сброс HU+HT"
+ },
+ "RST_GLOBAL OR D6_MT -> MT reset": {
+  "fa": "RST_GLOBAL OR D6_MT → ریست MT",
+  "ru": "RST_GLOBAL ИЛИ D6_MT → сброс MT"
+ },
+ "RST_HOURS_BUF EF emitter": {
+  "fa": "امیتر فالوئر (EF): RST_HOURS_BUF",
+  "ru": "эмиттер повторителя (EF): RST_HOURS_BUF"
+ },
+ "RST_SEC OR D6_ST -> ST reset": {
+  "fa": "RST_SEC OR D6_ST → ریست ST",
+  "ru": "RST_SEC ИЛИ D6_ST → сброс ST"
+ },
+ "RST_SEC_BUF EF emitter": {
+  "fa": "امیتر فالوئر (EF): RST_SEC_BUF",
+  "ru": "эмиттер повторителя (EF): RST_SEC_BUF"
+ },
+ "SCH_1HZ Qa base": {
+  "fa": "بیس Qa در SCH_1HZ",
+  "ru": "база Qa в SCH_1HZ"
+ },
+ "SCH_1HZ Qa collector": {
+  "fa": "کلکتور Qa در SCH_1HZ",
+  "ru": "коллектор Qa в SCH_1HZ"
+ },
+ "SCH_1HZ Qb base": {
+  "fa": "بیس Qb در SCH_1HZ",
+  "ru": "база Qb в SCH_1HZ"
+ },
+ "SCH_1HZ common emitter": {
+  "fa": "امیتر مشترک SCH_1HZ",
+  "ru": "общий эмиттер SCH_1HZ"
+ },
+ "SCH_HOUR Qa base": {
+  "fa": "بیس Qa در SCH_HOUR",
+  "ru": "база Qa в SCH_HOUR"
+ },
+ "SCH_HOUR Qa collector": {
+  "fa": "کلکتور Qa در SCH_HOUR",
+  "ru": "коллектор Qa в SCH_HOUR"
+ },
+ "SCH_HOUR Qb base": {
+  "fa": "بیس Qb در SCH_HOUR",
+  "ru": "база Qb в SCH_HOUR"
+ },
+ "SCH_HOUR common emitter": {
+  "fa": "امیتر مشترک SCH_HOUR",
+  "ru": "общий эмиттер SCH_HOUR"
+ },
+ "SCH_MIN Qa base": {
+  "fa": "بیس Qa در SCH_MIN",
+  "ru": "база Qa в SCH_MIN"
+ },
+ "SCH_MIN Qa collector": {
+  "fa": "کلکتور Qa در SCH_MIN",
+  "ru": "коллектор Qa в SCH_MIN"
+ },
+ "SCH_MIN Qb base": {
+  "fa": "بیس Qb در SCH_MIN",
+  "ru": "база Qb в SCH_MIN"
+ },
+ "SCH_MIN common emitter": {
+  "fa": "امیتر مشترک SCH_MIN",
+  "ru": "общий эмиттер SCH_MIN"
+ },
+ "SCH_MSTRST Qa base": {
+  "fa": "بیس Qa در SCH_MSTRST",
+  "ru": "база Qa в SCH_MSTRST"
+ },
+ "SCH_MSTRST Qa collector": {
+  "fa": "کلکتور Qa در SCH_MSTRST",
+  "ru": "коллектор Qa в SCH_MSTRST"
+ },
+ "SCH_MSTRST Qb base": {
+  "fa": "بیس Qb در SCH_MSTRST",
+  "ru": "база Qb в SCH_MSTRST"
+ },
+ "SCH_MSTRST common emitter": {
+  "fa": "امیتر مشترک SCH_MSTRST",
+  "ru": "общий эмиттер SCH_MSTRST"
+ },
+ "SCH_POR Qa base": {
+  "fa": "بیس Qa در SCH_POR",
+  "ru": "база Qa в SCH_POR"
+ },
+ "SCH_POR Qa collector": {
+  "fa": "کلکتور Qa در SCH_POR",
+  "ru": "коллектор Qa в SCH_POR"
+ },
+ "SCH_POR Qb base": {
+  "fa": "بیس Qb در SCH_POR",
+  "ru": "база Qb в SCH_POR"
+ },
+ "SCH_POR common emitter": {
+  "fa": "امیتر مشترک SCH_POR",
+  "ru": "общий эмиттер SCH_POR"
+ },
+ "SCH_SECRST Qa base": {
+  "fa": "بیس Qa در SCH_SECRST",
+  "ru": "база Qa в SCH_SECRST"
+ },
+ "SCH_SECRST Qa collector": {
+  "fa": "کلکتور Qa در SCH_SECRST",
+  "ru": "коллектор Qa в SCH_SECRST"
+ },
+ "SCH_SECRST Qb base": {
+  "fa": "بیس Qb در SCH_SECRST",
+  "ru": "база Qb в SCH_SECRST"
+ },
+ "SCH_SECRST common emitter": {
+  "fa": "امیتر مشترک SCH_SECRST",
+  "ru": "общий эмиттер SCH_SECRST"
+ },
+ "SCH_SET Qa base": {
+  "fa": "بیس Qa در SCH_SET",
+  "ru": "база Qa в SCH_SET"
+ },
+ "SCH_SET Qa collector": {
+  "fa": "کلکتور Qa در SCH_SET",
+  "ru": "коллектор Qa в SCH_SET"
+ },
+ "SCH_SET Qb base": {
+  "fa": "بیس Qb در SCH_SET",
+  "ru": "база Qb в SCH_SET"
+ },
+ "SCH_SET common emitter": {
+  "fa": "امیتر مشترک SCH_SET",
+  "ru": "общий эмиттер SCH_SET"
+ },
+ "SECRST debounced pulse (active HIGH)": {
+  "fa": "پالس دیبانس‌شدهٔ SECRST (فعال HIGH)",
+  "ru": "антидребезговый импульс SECRST (активный HIGH)"
+ },
+ "SECRST raw node (HIGH while pressed)": {
+  "fa": "گرهٔ خام SECRST (هنگام فشار HIGH)",
+  "ru": "сырой узел SECRST (HIGH при нажатии)"
+ },
+ "SET debounced pulse (active HIGH)": {
+  "fa": "پالس دیبانس‌شدهٔ SET (فعال HIGH)",
+  "ru": "антидребезговый импульс SET (активный HIGH)"
+ },
+ "SET raw node (HIGH while pressed)": {
+  "fa": "گرهٔ خام SET (هنگام فشار HIGH)",
+  "ru": "сырой узел SET (HIGH при нажатии)"
+ },
+ "SET_FF base Q1": {
+  "fa": "بیس Q1 در SET_FF",
+  "ru": "база Q1 в SET_FF"
+ },
+ "SET_FF base Q2": {
+  "fa": "بیس Q2 در SET_FF",
+  "ru": "база Q2 в SET_FF"
+ },
+ "SET_FF bit Q (Q1 collector)": {
+  "fa": "بیت Q در SET_FF (کلکتور Q1)",
+  "ru": "бит Q в SET_FF (коллектор Q1)"
+ },
+ "SET_FF bit QN (Q2 collector)": {
+  "fa": "بیت QN در SET_FF (کلکتور Q2)",
+  "ru": "бит QN в SET_FF (коллектор Q2)"
+ },
+ "SET_FF reset injection node": {
+  "fa": "گرهٔ تزریق ریست SET_FF",
+  "ru": "узел инжекции сброса SET_FF"
+ },
+ "ST = 0110 decode (Q2.Q1)": {
+  "fa": "دیکد ST = 0110 (Q2.Q1)",
+  "ru": "декодер ST = 0110 (Q2.Q1)"
+ },
+ "ST decimal point (unused)": {
+  "fa": "نقطهٔ اعشار ST (بلااستفاده)",
+  "ru": "десятичная точка ST (не используется)"
+ },
+ "ST e AND f": {
+  "fa": "ST: e AND f",
+  "ru": "ST: e И f"
+ },
+ "ST reset bus (buffered)": {
+  "fa": "گذرگاه ریست ST (بافر شده)",
+  "ru": "шина сброса ST (с буфером)"
+ },
+ "ST reset diode-OR": {
+  "fa": "دیود-OR ریست ST",
+  "ru": "диодное ИЛИ сброса ST"
+ },
+ "ST seg a AND term 2": {
+  "fa": "سگمنت a در ST: جملهٔ AND شمارهٔ 2",
+  "ru": "сегмент a в ST: член И 2"
+ },
+ "ST seg a AND term 3": {
+  "fa": "سگمنت a در ST: جملهٔ AND شمارهٔ 3",
+  "ru": "сегмент a в ST: член И 3"
+ },
+ "ST seg a display anode": {
+  "fa": "آند نمایشگر سگمنت a در ST",
+  "ru": "анод индикатора сегмента a в ST"
+ },
+ "ST seg a driver emitter": {
+  "fa": "امیتر درایور سگمنت a در ST",
+  "ru": "эмиттер драйвера сегмента a в ST"
+ },
+ "ST seg b AND term 1": {
+  "fa": "سگمنت b در ST: جملهٔ AND شمارهٔ 1",
+  "ru": "сегмент b в ST: член И 1"
+ },
+ "ST seg b AND term 2": {
+  "fa": "سگمنت b در ST: جملهٔ AND شمارهٔ 2",
+  "ru": "сегмент b в ST: член И 2"
+ },
+ "ST seg b display anode": {
+  "fa": "آند نمایشگر سگمنت b در ST",
+  "ru": "анод индикатора сегмента b в ST"
+ },
+ "ST seg b driver emitter": {
+  "fa": "امیتر درایور سگمنت b در ST",
+  "ru": "эмиттер драйвера сегмента b в ST"
+ },
+ "ST seg c display anode": {
+  "fa": "آند نمایشگر سگمنت c در ST",
+  "ru": "анод индикатора сегмента c в ST"
+ },
+ "ST seg c driver emitter": {
+  "fa": "امیتر درایور سگمنت c در ST",
+  "ru": "эмиттер драйвера сегмента c в ST"
+ },
+ "ST seg d AND term 1": {
+  "fa": "سگمنت d در ST: جملهٔ AND شمارهٔ 1",
+  "ru": "сегмент d в ST: член И 1"
+ },
+ "ST seg d AND term 2": {
+  "fa": "سگمنت d در ST: جملهٔ AND شمارهٔ 2",
+  "ru": "сегмент d в ST: член И 2"
+ },
+ "ST seg d AND term 3": {
+  "fa": "سگمنت d در ST: جملهٔ AND شمارهٔ 3",
+  "ru": "сегмент d в ST: член И 3"
+ },
+ "ST seg d AND term 4": {
+  "fa": "سگمنت d در ST: جملهٔ AND شمارهٔ 4",
+  "ru": "сегмент d в ST: член И 4"
+ },
+ "ST seg d display anode": {
+  "fa": "آند نمایشگر سگمنت d در ST",
+  "ru": "анод индикатора сегмента d в ST"
+ },
+ "ST seg d driver emitter": {
+  "fa": "امیتر درایور سگمنت d در ST",
+  "ru": "эмиттер драйвера сегмента d в ST"
+ },
+ "ST seg e AND term 0": {
+  "fa": "سگمنت e در ST: جملهٔ AND شمارهٔ 0",
+  "ru": "сегмент e в ST: член И 0"
+ },
+ "ST seg e AND term 1": {
+  "fa": "سگمنت e در ST: جملهٔ AND شمارهٔ 1",
+  "ru": "сегмент e в ST: член И 1"
+ },
+ "ST seg e display anode": {
+  "fa": "آند نمایشگر سگمنت e در ST",
+  "ru": "анод индикатора сегмента e в ST"
+ },
+ "ST seg e driver emitter": {
+  "fa": "امیتر درایور سگمنت e در ST",
+  "ru": "эмиттер драйвера сегмента e в ST"
+ },
+ "ST seg f AND term 1": {
+  "fa": "سگمنت f در ST: جملهٔ AND شمارهٔ 1",
+  "ru": "сегмент f в ST: член И 1"
+ },
+ "ST seg f AND term 2": {
+  "fa": "سگمنت f در ST: جملهٔ AND شمارهٔ 2",
+  "ru": "сегмент f в ST: член И 2"
+ },
+ "ST seg f AND term 3": {
+  "fa": "سگمنت f در ST: جملهٔ AND شمارهٔ 3",
+  "ru": "сегмент f в ST: член И 3"
+ },
+ "ST seg f display anode": {
+  "fa": "آند نمایشگر سگمنت f در ST",
+  "ru": "анод индикатора сегмента f в ST"
+ },
+ "ST seg f driver emitter": {
+  "fa": "امیتر درایور سگمنت f در ST",
+  "ru": "эмиттер драйвера сегмента f в ST"
+ },
+ "ST seg g AND term 1": {
+  "fa": "سگمنت g در ST: جملهٔ AND شمارهٔ 1",
+  "ru": "сегмент g в ST: член И 1"
+ },
+ "ST seg g AND term 2": {
+  "fa": "سگمنت g در ST: جملهٔ AND شمارهٔ 2",
+  "ru": "сегмент g в ST: член И 2"
+ },
+ "ST seg g AND term 3": {
+  "fa": "سگمنت g در ST: جملهٔ AND شمارهٔ 3",
+  "ru": "сегмент g в ST: член И 3"
+ },
+ "ST seg g display anode": {
+  "fa": "آند نمایشگر سگمنت g در ST",
+  "ru": "анод индикатора сегмента g в ST"
+ },
+ "ST seg g driver emitter": {
+  "fa": "امیتر درایور سگمنت g در ST",
+  "ru": "эмиттер драйвера сегмента g в ST"
+ },
+ "ST segment a (IC pin)": {
+  "fa": "سگمنت a در ST (پایهٔ آی‌سی)",
+  "ru": "сегмент a в ST (вывод ИС)"
+ },
+ "ST segment a (display side of 470R)": {
+  "fa": "سگمنت a در ST (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент a в ST (сторона индикатора резистора 470R)"
+ },
+ "ST segment a diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت a در ST",
+  "ru": "узел диодного ИЛИ сегмента a в ST"
+ },
+ "ST segment b (IC pin)": {
+  "fa": "سگمنت b در ST (پایهٔ آی‌سی)",
+  "ru": "сегмент b в ST (вывод ИС)"
+ },
+ "ST segment b (display side of 470R)": {
+  "fa": "سگمنت b در ST (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент b в ST (сторона индикатора резистора 470R)"
+ },
+ "ST segment b diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت b در ST",
+  "ru": "узел диодного ИЛИ сегмента b в ST"
+ },
+ "ST segment c (IC pin)": {
+  "fa": "سگمنت c در ST (پایهٔ آی‌سی)",
+  "ru": "сегмент c в ST (вывод ИС)"
+ },
+ "ST segment c (display side of 470R)": {
+  "fa": "سگمنت c در ST (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент c в ST (сторона индикатора резистора 470R)"
+ },
+ "ST segment c diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت c در ST",
+  "ru": "узел диодного ИЛИ сегмента c в ST"
+ },
+ "ST segment d (IC pin)": {
+  "fa": "سگمنت d در ST (پایهٔ آی‌سی)",
+  "ru": "сегмент d в ST (вывод ИС)"
+ },
+ "ST segment d (display side of 470R)": {
+  "fa": "سگمنت d در ST (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент d в ST (сторона индикатора резистора 470R)"
+ },
+ "ST segment d diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت d در ST",
+  "ru": "узел диодного ИЛИ сегмента d в ST"
+ },
+ "ST segment e (IC pin)": {
+  "fa": "سگمنت e در ST (پایهٔ آی‌سی)",
+  "ru": "сегмент e в ST (вывод ИС)"
+ },
+ "ST segment e (display side of 470R)": {
+  "fa": "سگمنت e در ST (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент e в ST (сторона индикатора резистора 470R)"
+ },
+ "ST segment e diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت e در ST",
+  "ru": "узел диодного ИЛИ сегмента e в ST"
+ },
+ "ST segment f (IC pin)": {
+  "fa": "سگمنت f در ST (پایهٔ آی‌سی)",
+  "ru": "сегмент f в ST (вывод ИС)"
+ },
+ "ST segment f (display side of 470R)": {
+  "fa": "سگمنت f در ST (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент f в ST (сторона индикатора резистора 470R)"
+ },
+ "ST segment f diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت f در ST",
+  "ru": "узел диодного ИЛИ сегмента f в ST"
+ },
+ "ST segment g (IC pin)": {
+  "fa": "سگمنت g در ST (پایهٔ آی‌سی)",
+  "ru": "сегмент g в ST (вывод ИС)"
+ },
+ "ST segment g (display side of 470R)": {
+  "fa": "سگمنت g در ST (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент g в ST (сторона индикатора резистора 470R)"
+ },
+ "ST segment g diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت g در ST",
+  "ru": "узел диодного ИЛИ сегмента g в ST"
+ },
+ "ST_DEC NAND intermediate": {
+  "fa": "ST_DEC: خروجی میانی NAND",
+  "ru": "ST_DEC: промежуточный выход NAND"
+ },
+ "ST_DEC_i DTL base": {
+  "fa": "پایهٔ DTL: ST_DEC_i",
+  "ru": "база DTL: ST_DEC_i"
+ },
+ "ST_DEC_i DTL input node": {
+  "fa": "گرهٔ ورودی DTL: ST_DEC_i",
+  "ru": "входной узел DTL: ST_DEC_i"
+ },
+ "ST_DEC_n DTL base": {
+  "fa": "پایهٔ DTL: ST_DEC_n",
+  "ru": "база DTL: ST_DEC_n"
+ },
+ "ST_DEC_n DTL input node": {
+  "fa": "گرهٔ ورودی DTL: ST_DEC_n",
+  "ru": "входной узел DTL: ST_DEC_n"
+ },
+ "ST_R6 OR MIN_GATE -> MU clock": {
+  "fa": "ST_R6 OR MIN_GATE → کلاک MU",
+  "ru": "ST_R6 ИЛИ MIN_GATE → такт MU"
+ },
+ "ST_RST_BUF EF emitter": {
+  "fa": "امیتر فالوئر (EF): ST_RST_BUF",
+  "ru": "эмиттер повторителя (EF): ST_RST_BUF"
+ },
+ "ST_b0 base Q1": {
+  "fa": "بیس Q1 در ST_b0",
+  "ru": "база Q1 в ST_b0"
+ },
+ "ST_b0 base Q2": {
+  "fa": "بیس Q2 در ST_b0",
+  "ru": "база Q2 в ST_b0"
+ },
+ "ST_b0 bit Q (Q1 collector)": {
+  "fa": "بیت Q در ST_b0 (کلکتور Q1)",
+  "ru": "бит Q в ST_b0 (коллектор Q1)"
+ },
+ "ST_b0 bit QN (Q2 collector)": {
+  "fa": "بیت QN در ST_b0 (کلکتور Q2)",
+  "ru": "бит QN в ST_b0 (коллектор Q2)"
+ },
+ "ST_b0 reset injection node": {
+  "fa": "گرهٔ تزریق ریست ST_b0",
+  "ru": "узел инжекции сброса ST_b0"
+ },
+ "ST_b1 base Q1": {
+  "fa": "بیس Q1 در ST_b1",
+  "ru": "база Q1 в ST_b1"
+ },
+ "ST_b1 base Q2": {
+  "fa": "بیس Q2 در ST_b1",
+  "ru": "база Q2 в ST_b1"
+ },
+ "ST_b1 bit Q (Q1 collector)": {
+  "fa": "بیت Q در ST_b1 (کلکتور Q1)",
+  "ru": "бит Q в ST_b1 (коллектор Q1)"
+ },
+ "ST_b1 bit QN (Q2 collector)": {
+  "fa": "بیت QN در ST_b1 (کلکتور Q2)",
+  "ru": "бит QN в ST_b1 (коллектор Q2)"
+ },
+ "ST_b1 reset injection node": {
+  "fa": "گرهٔ تزریق ریست ST_b1",
+  "ru": "узел инжекции сброса ST_b1"
+ },
+ "ST_b2 base Q1": {
+  "fa": "بیس Q1 در ST_b2",
+  "ru": "база Q1 в ST_b2"
+ },
+ "ST_b2 base Q2": {
+  "fa": "بیس Q2 در ST_b2",
+  "ru": "база Q2 в ST_b2"
+ },
+ "ST_b2 bit Q (Q1 collector)": {
+  "fa": "بیت Q در ST_b2 (کلکتور Q1)",
+  "ru": "бит Q в ST_b2 (коллектор Q1)"
+ },
+ "ST_b2 bit QN (Q2 collector)": {
+  "fa": "بیت QN در ST_b2 (کلکتور Q2)",
+  "ru": "бит QN в ST_b2 (коллектор Q2)"
+ },
+ "ST_b2 reset injection node": {
+  "fa": "گرهٔ تزریق ریست ST_b2",
+  "ru": "узел инжекции сброса ST_b2"
+ },
+ "ST_b3 base Q1": {
+  "fa": "بیس Q1 در ST_b3",
+  "ru": "база Q1 в ST_b3"
+ },
+ "ST_b3 base Q2": {
+  "fa": "بیس Q2 در ST_b3",
+  "ru": "база Q2 в ST_b3"
+ },
+ "ST_b3 bit Q (Q1 collector)": {
+  "fa": "بیت Q در ST_b3 (کلکتور Q1)",
+  "ru": "бит Q в ST_b3 (коллектор Q1)"
+ },
+ "ST_b3 bit QN (Q2 collector)": {
+  "fa": "بیت QN در ST_b3 (کلکتور Q2)",
+  "ru": "бит QN в ST_b3 (коллектор Q2)"
+ },
+ "ST_b3 reset injection node": {
+  "fa": "گرهٔ تزریق ریست ST_b3",
+  "ru": "узел инжекции сброса ST_b3"
+ },
+ "SU = 1010 decode (Q3.Q1)": {
+  "fa": "دیکد SU = 1010 (Q3.Q1)",
+  "ru": "декодер SU = 1010 (Q3.Q1)"
+ },
+ "SU carry (1/10 Hz) -> ST clock": {
+  "fa": "کری SU (1/10 Hz) → کلاک ST",
+  "ru": "перенос SU (1/10 Гц) → такт ST"
+ },
+ "SU decimal point (unused)": {
+  "fa": "نقطهٔ اعشار SU (بلااستفاده)",
+  "ru": "десятичная точка SU (не используется)"
+ },
+ "SU reset bus (buffered)": {
+  "fa": "گذرگاه ریست SU (بافر شده)",
+  "ru": "шина сброса SU (с буфером)"
+ },
+ "SU reset diode-OR": {
+  "fa": "دیود-OR ریست SU",
+  "ru": "диодное ИЛИ сброса SU"
+ },
+ "SU seg a AND term 2": {
+  "fa": "سگمنت a در SU: جملهٔ AND شمارهٔ 2",
+  "ru": "сегмент a в SU: член И 2"
+ },
+ "SU seg a AND term 3": {
+  "fa": "سگمنت a در SU: جملهٔ AND شمارهٔ 3",
+  "ru": "сегмент a в SU: член И 3"
+ },
+ "SU seg a display anode": {
+  "fa": "آند نمایشگر سگمنت a در SU",
+  "ru": "анод индикатора сегмента a в SU"
+ },
+ "SU seg a driver emitter": {
+  "fa": "امیتر درایور سگمنت a در SU",
+  "ru": "эмиттер драйвера сегмента a в SU"
+ },
+ "SU seg b AND term 1": {
+  "fa": "سگمنت b در SU: جملهٔ AND شمارهٔ 1",
+  "ru": "сегмент b в SU: член И 1"
+ },
+ "SU seg b AND term 2": {
+  "fa": "سگمنت b در SU: جملهٔ AND شمارهٔ 2",
+  "ru": "сегмент b в SU: член И 2"
+ },
+ "SU seg b display anode": {
+  "fa": "آند نمایشگر سگمنت b در SU",
+  "ru": "анод индикатора сегмента b в SU"
+ },
+ "SU seg b driver emitter": {
+  "fa": "امیتر درایور سگمنت b در SU",
+  "ru": "эмиттер драйвера сегмента b в SU"
+ },
+ "SU seg c display anode": {
+  "fa": "آند نمایشگر سگمنت c در SU",
+  "ru": "анод индикатора сегмента c в SU"
+ },
+ "SU seg c driver emitter": {
+  "fa": "امیتر درایور سگمنت c در SU",
+  "ru": "эмиттер драйвера сегмента c в SU"
+ },
+ "SU seg d AND term 1": {
+  "fa": "سگمنت d در SU: جملهٔ AND شمارهٔ 1",
+  "ru": "сегмент d в SU: член И 1"
+ },
+ "SU seg d AND term 2": {
+  "fa": "سگمنت d در SU: جملهٔ AND شمارهٔ 2",
+  "ru": "сегмент d в SU: член И 2"
+ },
+ "SU seg d AND term 3": {
+  "fa": "سگمنت d در SU: جملهٔ AND شمارهٔ 3",
+  "ru": "сегмент d в SU: член И 3"
+ },
+ "SU seg d AND term 4": {
+  "fa": "سگمنت d در SU: جملهٔ AND شمارهٔ 4",
+  "ru": "сегмент d в SU: член И 4"
+ },
+ "SU seg d display anode": {
+  "fa": "آند نمایشگر سگمنت d در SU",
+  "ru": "анод индикатора сегмента d в SU"
+ },
+ "SU seg d driver emitter": {
+  "fa": "امیتر درایور سگمنت d در SU",
+  "ru": "эмиттер драйвера сегмента d в SU"
+ },
+ "SU seg e AND term 0": {
+  "fa": "سگمنت e در SU: جملهٔ AND شمارهٔ 0",
+  "ru": "сегмент e в SU: член И 0"
+ },
+ "SU seg e AND term 1": {
+  "fa": "سگمنت e در SU: جملهٔ AND شمارهٔ 1",
+  "ru": "сегмент e в SU: член И 1"
+ },
+ "SU seg e display anode": {
+  "fa": "آند نمایشگر سگمنت e در SU",
+  "ru": "анод индикатора сегмента e в SU"
+ },
+ "SU seg e driver emitter": {
+  "fa": "امیتر درایور سگمنت e در SU",
+  "ru": "эмиттер драйвера сегмента e в SU"
+ },
+ "SU seg f AND term 1": {
+  "fa": "سگمنت f در SU: جملهٔ AND شمارهٔ 1",
+  "ru": "сегмент f в SU: член И 1"
+ },
+ "SU seg f AND term 2": {
+  "fa": "سگمنت f در SU: جملهٔ AND شمارهٔ 2",
+  "ru": "сегмент f в SU: член И 2"
+ },
+ "SU seg f AND term 3": {
+  "fa": "سگمنت f در SU: جملهٔ AND شمارهٔ 3",
+  "ru": "сегмент f в SU: член И 3"
+ },
+ "SU seg f display anode": {
+  "fa": "آند نمایشگر سگمنت f در SU",
+  "ru": "анод индикатора сегмента f в SU"
+ },
+ "SU seg f driver emitter": {
+  "fa": "امیتر درایور سگمنت f در SU",
+  "ru": "эмиттер драйвера сегмента f в SU"
+ },
+ "SU seg g AND term 1": {
+  "fa": "سگمنت g در SU: جملهٔ AND شمارهٔ 1",
+  "ru": "сегмент g в SU: член И 1"
+ },
+ "SU seg g AND term 2": {
+  "fa": "سگمنت g در SU: جملهٔ AND شمارهٔ 2",
+  "ru": "сегмент g в SU: член И 2"
+ },
+ "SU seg g AND term 3": {
+  "fa": "سگمنت g در SU: جملهٔ AND شمارهٔ 3",
+  "ru": "сегмент g в SU: член И 3"
+ },
+ "SU seg g display anode": {
+  "fa": "آند نمایشگر سگمنت g در SU",
+  "ru": "анод индикатора сегмента g в SU"
+ },
+ "SU seg g driver emitter": {
+  "fa": "امیتر درایور سگمنت g در SU",
+  "ru": "эмиттер драйвера сегмента g в SU"
+ },
+ "SU segment a (IC pin)": {
+  "fa": "سگمنت a در SU (پایهٔ آی‌سی)",
+  "ru": "сегмент a в SU (вывод ИС)"
+ },
+ "SU segment a (display side of 470R)": {
+  "fa": "سگمنت a در SU (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент a в SU (сторона индикатора резистора 470R)"
+ },
+ "SU segment a diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت a در SU",
+  "ru": "узел диодного ИЛИ сегмента a в SU"
+ },
+ "SU segment b (IC pin)": {
+  "fa": "سگمنت b در SU (پایهٔ آی‌سی)",
+  "ru": "сегмент b в SU (вывод ИС)"
+ },
+ "SU segment b (display side of 470R)": {
+  "fa": "سگمنت b در SU (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент b в SU (сторона индикатора резистора 470R)"
+ },
+ "SU segment b diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت b در SU",
+  "ru": "узел диодного ИЛИ сегмента b в SU"
+ },
+ "SU segment c (IC pin)": {
+  "fa": "سگمنت c در SU (پایهٔ آی‌سی)",
+  "ru": "сегмент c в SU (вывод ИС)"
+ },
+ "SU segment c (display side of 470R)": {
+  "fa": "سگمنت c در SU (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент c в SU (сторона индикатора резистора 470R)"
+ },
+ "SU segment c diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت c در SU",
+  "ru": "узел диодного ИЛИ сегмента c в SU"
+ },
+ "SU segment d (IC pin)": {
+  "fa": "سگمنت d در SU (پایهٔ آی‌سی)",
+  "ru": "сегмент d в SU (вывод ИС)"
+ },
+ "SU segment d (display side of 470R)": {
+  "fa": "سگمنت d در SU (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент d в SU (сторона индикатора резистора 470R)"
+ },
+ "SU segment d diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت d در SU",
+  "ru": "узел диодного ИЛИ сегмента d в SU"
+ },
+ "SU segment e (IC pin)": {
+  "fa": "سگمنت e در SU (پایهٔ آی‌سی)",
+  "ru": "сегмент e в SU (вывод ИС)"
+ },
+ "SU segment e (display side of 470R)": {
+  "fa": "سگمنت e در SU (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент e в SU (сторона индикатора резистора 470R)"
+ },
+ "SU segment e diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت e در SU",
+  "ru": "узел диодного ИЛИ сегмента e в SU"
+ },
+ "SU segment f (IC pin)": {
+  "fa": "سگمنت f در SU (پایهٔ آی‌سی)",
+  "ru": "сегмент f в SU (вывод ИС)"
+ },
+ "SU segment f (display side of 470R)": {
+  "fa": "سگمنت f در SU (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент f в SU (сторона индикатора резистора 470R)"
+ },
+ "SU segment f diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت f در SU",
+  "ru": "узел диодного ИЛИ сегмента f в SU"
+ },
+ "SU segment g (IC pin)": {
+  "fa": "سگمنت g در SU (پایهٔ آی‌سی)",
+  "ru": "сегмент g в SU (вывод ИС)"
+ },
+ "SU segment g (display side of 470R)": {
+  "fa": "سگمنت g در SU (سمت نمایشگر مقاومت 470R)",
+  "ru": "сегмент g в SU (сторона индикатора резистора 470R)"
+ },
+ "SU segment g diode-OR node": {
+  "fa": "گرهٔ دیود-OR سگمنت g در SU",
+  "ru": "узел диодного ИЛИ сегмента g в SU"
+ },
+ "SU_DEC NAND intermediate": {
+  "fa": "SU_DEC: خروجی میانی NAND",
+  "ru": "SU_DEC: промежуточный выход NAND"
+ },
+ "SU_DEC_i DTL base": {
+  "fa": "پایهٔ DTL: SU_DEC_i",
+  "ru": "база DTL: SU_DEC_i"
+ },
+ "SU_DEC_i DTL input node": {
+  "fa": "گرهٔ ورودی DTL: SU_DEC_i",
+  "ru": "входной узел DTL: SU_DEC_i"
+ },
+ "SU_DEC_n DTL base": {
+  "fa": "پایهٔ DTL: SU_DEC_n",
+  "ru": "база DTL: SU_DEC_n"
+ },
+ "SU_DEC_n DTL input node": {
+  "fa": "گرهٔ ورودی DTL: SU_DEC_n",
+  "ru": "входной узел DTL: SU_DEC_n"
+ },
+ "SU_RST_BUF EF emitter": {
+  "fa": "امیتر فالوئر (EF): SU_RST_BUF",
+  "ru": "эмиттер повторителя (EF): SU_RST_BUF"
+ },
+ "SU_b0 base Q1": {
+  "fa": "بیس Q1 در SU_b0",
+  "ru": "база Q1 в SU_b0"
+ },
+ "SU_b0 base Q2": {
+  "fa": "بیس Q2 در SU_b0",
+  "ru": "база Q2 в SU_b0"
+ },
+ "SU_b0 bit Q (Q1 collector)": {
+  "fa": "بیت Q در SU_b0 (کلکتور Q1)",
+  "ru": "бит Q в SU_b0 (коллектор Q1)"
+ },
+ "SU_b0 bit QN (Q2 collector)": {
+  "fa": "بیت QN در SU_b0 (کلکتور Q2)",
+  "ru": "бит QN в SU_b0 (коллектор Q2)"
+ },
+ "SU_b0 reset injection node": {
+  "fa": "گرهٔ تزریق ریست SU_b0",
+  "ru": "узел инжекции сброса SU_b0"
+ },
+ "SU_b1 base Q1": {
+  "fa": "بیس Q1 در SU_b1",
+  "ru": "база Q1 в SU_b1"
+ },
+ "SU_b1 base Q2": {
+  "fa": "بیس Q2 در SU_b1",
+  "ru": "база Q2 в SU_b1"
+ },
+ "SU_b1 bit Q (Q1 collector)": {
+  "fa": "بیت Q در SU_b1 (کلکتور Q1)",
+  "ru": "бит Q в SU_b1 (коллектор Q1)"
+ },
+ "SU_b1 bit QN (Q2 collector)": {
+  "fa": "بیت QN در SU_b1 (کلکتور Q2)",
+  "ru": "бит QN в SU_b1 (коллектор Q2)"
+ },
+ "SU_b1 reset injection node": {
+  "fa": "گرهٔ تزریق ریست SU_b1",
+  "ru": "узел инжекции сброса SU_b1"
+ },
+ "SU_b2 base Q1": {
+  "fa": "بیس Q1 در SU_b2",
+  "ru": "база Q1 в SU_b2"
+ },
+ "SU_b2 base Q2": {
+  "fa": "بیس Q2 در SU_b2",
+  "ru": "база Q2 в SU_b2"
+ },
+ "SU_b2 bit Q (Q1 collector)": {
+  "fa": "بیت Q در SU_b2 (کلکتور Q1)",
+  "ru": "бит Q в SU_b2 (коллектор Q1)"
+ },
+ "SU_b2 bit QN (Q2 collector)": {
+  "fa": "بیت QN در SU_b2 (کلکتور Q2)",
+  "ru": "бит QN в SU_b2 (коллектор Q2)"
+ },
+ "SU_b2 reset injection node": {
+  "fa": "گرهٔ تزریق ریست SU_b2",
+  "ru": "узел инжекции сброса SU_b2"
+ },
+ "SU_b3 base Q1": {
+  "fa": "بیس Q1 در SU_b3",
+  "ru": "база Q1 в SU_b3"
+ },
+ "SU_b3 base Q2": {
+  "fa": "بیس Q2 در SU_b3",
+  "ru": "база Q2 в SU_b3"
+ },
+ "SU_b3 bit Q (Q1 collector)": {
+  "fa": "بیت Q در SU_b3 (کلکتور Q1)",
+  "ru": "бит Q в SU_b3 (коллектор Q1)"
+ },
+ "SU_b3 bit QN (Q2 collector)": {
+  "fa": "بیت QN در SU_b3 (کلکتور Q2)",
+  "ru": "бит QN в SU_b3 (коллектор Q2)"
+ },
+ "SU_b3 reset injection node": {
+  "fa": "گرهٔ تزریق ریست SU_b3",
+  "ru": "узел инжекции сброса SU_b3"
+ },
+ "U1 Q14 = 2Hz": {
+  "fa": "U1 Q14 = 2Hz",
+  "ru": "U1 Q14 = 2 Гц"
+ },
+ "U1 pin 10 to Rs (osc feedback)": {
+  "fa": "پایهٔ 10 U1 به Rs (بازخورد اسیلاتور)",
+  "ru": "вывод 10 U1 к Rs (обратная связь генератора)"
+ },
+ "U2 Q1/ tied to D1 (toggle)": {
+  "fa": "Q1/ در U2 به D1 وصل شده (تیگل)",
+  "ru": "Q1/ в U2 соединён с D1 (триггер)"
+ },
+ "U2 Q2/ tied to D2 (toggle)": {
+  "fa": "Q2/ در U2 به D2 وصل شده (تیگل)",
+  "ru": "Q2/ в U2 соединён с D2 (триггер)"
+ },
+ "active HIGH": {
+  "fa": "فعال HIGH",
+  "ru": "активный HIGH"
+ },
+ "after reverse-protection diode D1, regulator input": {
+  "fa": "پس از دیود محافظت معکوس D1، ورودی رگولاتور",
+  "ru": "после диода защиты от обратной полярности D1, вход стабилизатора"
+ },
+ "at U1 VDD": {
+  "fa": "در نقطهٔ VDD آی‌سی U1",
+  "ru": "в точке VDD ИС U1"
+ },
+ "at U1 VSS": {
+  "fa": "در نقطهٔ VSS آی‌سی U1",
+  "ru": "в точке VSS ИС U1"
+ },
+ "at U10 VDD": {
+  "fa": "در نقطهٔ VDD آی‌سی U10",
+  "ru": "в точке VDD ИС U10"
+ },
+ "at U10 VSS": {
+  "fa": "در نقطهٔ VSS آی‌سی U10",
+  "ru": "в точке VSS ИС U10"
+ },
+ "at U11 VDD": {
+  "fa": "در نقطهٔ VDD آی‌سی U11",
+  "ru": "в точке VDD ИС U11"
+ },
+ "at U11 VSS": {
+  "fa": "در نقطهٔ VSS آی‌سی U11",
+  "ru": "в точке VSS ИС U11"
+ },
+ "at U12 VDD": {
+  "fa": "در نقطهٔ VDD آی‌سی U12",
+  "ru": "в точке VDD ИС U12"
+ },
+ "at U12 VSS": {
+  "fa": "در نقطهٔ VSS آی‌سی U12",
+  "ru": "в точке VSS ИС U12"
+ },
+ "at U13 VDD": {
+  "fa": "در نقطهٔ VDD آی‌سی U13",
+  "ru": "в точке VDD ИС U13"
+ },
+ "at U13 VSS": {
+  "fa": "در نقطهٔ VSS آی‌سی U13",
+  "ru": "в точке VSS ИС U13"
+ },
+ "at U14 VDD": {
+  "fa": "در نقطهٔ VDD آی‌سی U14",
+  "ru": "в точке VDD ИС U14"
+ },
+ "at U14 VSS": {
+  "fa": "در نقطهٔ VSS آی‌سی U14",
+  "ru": "в точке VSS ИС U14"
+ },
+ "at U15 VDD": {
+  "fa": "در نقطهٔ VDD آی‌سی U15",
+  "ru": "в точке VDD ИС U15"
+ },
+ "at U15 VSS": {
+  "fa": "در نقطهٔ VSS آی‌سی U15",
+  "ru": "в точке VSS ИС U15"
+ },
+ "at U2 VDD": {
+  "fa": "در نقطهٔ VDD آی‌سی U2",
+  "ru": "в точке VDD ИС U2"
+ },
+ "at U2 VSS": {
+  "fa": "در نقطهٔ VSS آی‌سی U2",
+  "ru": "в точке VSS ИС U2"
+ },
+ "at U3 VDD": {
+  "fa": "در نقطهٔ VDD آی‌سی U3",
+  "ru": "в точке VDD ИС U3"
+ },
+ "at U3 VSS": {
+  "fa": "در نقطهٔ VSS آی‌سی U3",
+  "ru": "в точке VSS ИС U3"
+ },
+ "at U4 VDD": {
+  "fa": "در نقطهٔ VDD آی‌سی U4",
+  "ru": "в точке VDD ИС U4"
+ },
+ "at U4 VSS": {
+  "fa": "در نقطهٔ VSS آی‌سی U4",
+  "ru": "в точке VSS ИС U4"
+ },
+ "at U5 VDD": {
+  "fa": "در نقطهٔ VDD آی‌سی U5",
+  "ru": "в точке VDD ИС U5"
+ },
+ "at U5 VSS": {
+  "fa": "در نقطهٔ VSS آی‌سی U5",
+  "ru": "в точке VSS ИС U5"
+ },
+ "at U6 VDD": {
+  "fa": "در نقطهٔ VDD آی‌سی U6",
+  "ru": "в точке VDD ИС U6"
+ },
+ "at U6 VSS": {
+  "fa": "در نقطهٔ VSS آی‌سی U6",
+  "ru": "в точке VSS ИС U6"
+ },
+ "at U7 VDD": {
+  "fa": "در نقطهٔ VDD آی‌سی U7",
+  "ru": "в точке VDD ИС U7"
+ },
+ "at U7 VSS": {
+  "fa": "در نقطهٔ VSS آی‌سی U7",
+  "ru": "в точке VSS ИС U7"
+ },
+ "at U8 VDD": {
+  "fa": "در نقطهٔ VDD آی‌سی U8",
+  "ru": "в точке VDD ИС U8"
+ },
+ "at U8 VSS": {
+  "fa": "در نقطهٔ VSS آی‌سی U8",
+  "ru": "в точке VSS ИС U8"
+ },
+ "at U9 VDD": {
+  "fa": "در نقطهٔ VDD آی‌سی U9",
+  "ru": "в точке VDD ИС U9"
+ },
+ "at U9 VSS": {
+  "fa": "در نقطهٔ VSS آی‌سی U9",
+  "ru": "в точке VSS ИС U9"
+ },
+ "clean 1Hz after Schmitt; first rising edge t=1.000s": {
+  "fa": "1Hz تمیز پس از اشمیت؛ اولین لبهٔ بالارونده t=1.000s",
+  "ru": "чистый 1 Гц после Шмитта; первый фронт t=1,000 с"
+ },
+ "colon LED cathodes": {
+  "fa": "کاتدهای LED کولن",
+  "ru": "катоды светодиодов двоеточия"
+ },
+ "colon LED cathodes = Q1 collector": {
+  "fa": "کاتدهای LED کولن = کلکتور Q1",
+  "ru": "катоды светодиодов двоеточия = коллектор Q1"
+ },
+ "colon driver base via 10k": {
+  "fa": "بیس درایور کولن از طریق 10k",
+  "ru": "база драйвера двоеточия через 10 кОм"
+ },
+ "colon driver emitter": {
+  "fa": "امیتر درایور کولن",
+  "ru": "эмиттер драйвера двоеточия"
+ },
+ "common cathode": {
+  "fa": "کاتد مشترک",
+  "ru": "общий катод"
+ },
+ "crystal node A = U1 pin 11 (osc in)": {
+  "fa": "گرهٔ کریستال A = پایهٔ 11 U1 (ورودی اسیلاتور)",
+  "ru": "узел кристалла A = вывод 11 U1 (вход генератора)"
+ },
+ "crystal node A = base side": {
+  "fa": "گرهٔ کریستال A = سمت بیس",
+  "ru": "узел кристалла A = сторона базы"
+ },
+ "crystal node B = C2/Rc/Rs junction": {
+  "fa": "گرهٔ کریستال B = اتصال C2/Rc/Rs",
+  "ru": "узел кристалла B = соединение C2/Rc/Rs"
+ },
+ "crystal node B = collector side": {
+  "fa": "گرهٔ کریستال B = سمت کلکتور",
+  "ru": "узел кристалла B = сторона коллектора"
+ },
+ "debounced HOUR+ pulse": {
+  "fa": "پالس دیبانس‌شدهٔ HOUR+",
+  "ru": "антидребезговый импульс HOUR+"
+ },
+ "debounced MIN+ pulse": {
+  "fa": "پالس دیبانس‌شدهٔ MIN+",
+  "ru": "антидребезговый импульс MIN+"
+ },
+ "debounced SET pulse (active HIGH)": {
+  "fa": "پالس دیبانس‌شدهٔ SET (فعال HIGH)",
+  "ru": "антидребезговый импульс SET (активный HIGH)"
+ },
+ "debounced master-reset pulse": {
+  "fa": "پالس دیبانس‌شدهٔ ریست اصلی",
+  "ru": "антидребезговый импульс общего сброса"
+ },
+ "debounced seconds-zero pulse": {
+  "fa": "پالس دیبانس‌شدهٔ صفرکردن ثانیه‌ها",
+  "ru": "антидребезговый импульс сброса секунд"
+ },
+ "discharge on power-down": {
+  "fa": "تخلیه هنگام قطع برق",
+  "ru": "разряд при выключении питания"
+ },
+ "exact 1Hz, first rising edge t=1.000s after reset release": {
+  "fa": "1Hz دقیق، اولین لبهٔ بالارونده t=1.000s پس از آزادسازی ریست",
+  "ru": "точный 1 Гц, первый фронт t=1,000 с после снятия сброса"
+ },
+ "global reset bus (active HIGH, buffered)": {
+  "fa": "گذرگاه ریست سراسری (فعال HIGH، بافر شده)",
+  "ru": "шина общего сброса (активный HIGH, с буфером)"
+ },
+ "hour = 24 decode (HT.Q1 AND HU.Q2)": {
+  "fa": "ساعت = دیکد 24 (HT.Q1 AND HU.Q2)",
+  "ru": "час = декодер 24 (HT.Q1 И HU.Q2)"
+ },
+ "hour = 24 decode (HT2 AND HU4); reset pulse": {
+  "fa": "ساعت = دیکد 24 (HT2 AND HU4)؛ پالس ریست",
+  "ru": "час = декодер 24 (HT2 И HU4); импульс сброса"
+ },
+ "hours reset (global OR 24-decode)": {
+  "fa": "ریست ساعت‌ها (ORِ سراسری و دیکد 24)",
+  "ru": "сброс часов (общий ИЛИ декодер 24)"
+ },
+ "hours reset diode-OR": {
+  "fa": "دیود-OR ریست ساعت‌ها",
+  "ru": "диодное ИЛИ сброса часов"
+ },
+ "inputs tied => inverter": {
+  "fa": "ورودی‌ها به هم وصل → اینورتر",
+  "ru": "входы соединены → инвертор"
+ },
+ "internal osc output; leave open per Fig.13": {
+  "fa": "خروجی اسیلاتور داخلی؛ طبق شکل 13 باز بماند",
+  "ru": "выход внутреннего генератора; оставить свободным по рис. 13"
+ },
+ "inverted Q14 (U15/4) = clock of divide-by-2 FF": {
+  "fa": "Q14 معکوس (U15/4) = کلاک فلیپ‌فلاپ تقسیم بر 2",
+  "ru": "инверсный Q14 (U15/4) = такт триггера делителя на 2"
+ },
+ "inverted SET_MODE": {
+  "fa": "SET_MODE معکوس",
+  "ru": "инверсный SET_MODE"
+ },
+ "minutes-tens = 6 decode (e.f.g); reset+carry pulse": {
+  "fa": "دهگان دقیقه = دیکد 6 (e.f.g)؛ پالس ریست+کری",
+  "ru": "десятки минут = декодер 6 (e.f.g); импульс сброса+переноса"
+ },
+ "not connected": {
+  "fa": "متصل نشده",
+  "ru": "не подключено"
+ },
+ "oscillator emitter": {
+  "fa": "امیتر اسیلاتور",
+  "ru": "эмиттер генератора"
+ },
+ "pins 1-2 joined": {
+  "fa": "پایه‌های 1-2 به هم وصل",
+  "ru": "выводы 1-2 соединены"
+ },
+ "pins 3-4 joined": {
+  "fa": "پایه‌های 3-4 به هم وصل",
+  "ru": "выводы 3-4 соединены"
+ },
+ "power-on reset RC node (LOW at power-up)": {
+  "fa": "گرهٔ RC ریست روشن‌شدن (در زمان روشن شدن LOW)",
+  "ru": "RC-узел сброса при включении (LOW при включении)"
+ },
+ "preset Q1=1 during reset => first 1Hz edge 1.000s after POR release": {
+  "fa": "پیش‌تنظیم Q1=1 هنگام ریست → اولین لبهٔ 1Hz در 1.000s پس از آزادسازی POR",
+  "ru": "предустановка Q1=1 при сбросе → первый фронт 1 Гц через 1,000 с после снятия POR"
+ },
+ "raw 9-12V input at connector": {
+  "fa": "ورودی خام 9-12V در کانکتور",
+  "ru": "сырой вход 9–12 В на разъёме"
+ },
+ "raw HOUR+ node": {
+  "fa": "گرهٔ خام HOUR+",
+  "ru": "сырой узел HOUR+"
+ },
+ "raw MASTER RESET node": {
+  "fa": "گرهٔ خام MASTER RESET",
+  "ru": "сырой узел MASTER RESET"
+ },
+ "raw MIN+ node": {
+  "fa": "گرهٔ خام MIN+",
+  "ru": "сырой узел MIN+"
+ },
+ "raw SEC RESET node": {
+  "fa": "گرهٔ خام SEC RESET",
+  "ru": "сырой узел SEC RESET"
+ },
+ "raw SET node (pull-up + cap, LOW while pressed)": {
+  "fa": "گرهٔ خام SET (پول‌آپ + خازن، هنگام فشار LOW)",
+  "ru": "сырой узел SET (подтяжка + конденсатор, LOW при нажатии)"
+ },
+ "reverse-polarity protection": {
+  "fa": "محافظت در برابر قطبیت معکوس",
+  "ru": "защита от обратной полярности"
+ },
+ "seconds reset (global OR sec-reset button)": {
+  "fa": "ریست ثانیه‌ها (ORِ سراسری و دکمهٔ ریست ثانیه)",
+  "ru": "сброс секунд (общий ИЛИ кнопка сброса секунд)"
+ },
+ "seconds reset diode-OR": {
+  "fa": "دیود-OR ریست ثانیه‌ها",
+  "ru": "диодное ИЛИ сброса секунд"
+ },
+ "seconds-tens = 6 decode (e.f.g); reset+carry pulse": {
+  "fa": "دهگان ثانیه = دیکد 6 (e.f.g)؛ پالس ریست+کری",
+  "ru": "десятки секунд = декодер 6 (e.f.g); импульс сброса+переноса"
+ },
+ "segments always on": {
+  "fa": "سگمنت‌ها همیشه روشن",
+  "ru": "сегменты всегда включены"
+ },
+ "tab = pin 2": {
+  "fa": "تب = پایهٔ 2",
+  "ru": "фланец = вывод 2"
+ },
+ "tie LOW: count on CLOCK rising edge": {
+  "fa": "به LOW وصل کنید: شمارش در لبهٔ بالاروندهٔ CLOCK",
+  "ru": "подключить к LOW: счёт по фронту CLOCK"
+ },
+ "to Rs then XTAL_B per Fig.13": {
+  "fa": "به Rs و سپس XTAL_B طبق شکل 13",
+  "ru": "к Rs, затем XTAL_B по рис. 13"
+ },
+ "unused gate: inputs tied LOW": {
+  "fa": "گیت بلااستفاده: ورودی‌ها به LOW وصل",
+  "ru": "неиспользуемый вентиль: входы подключены к LOW"
+ }
+}

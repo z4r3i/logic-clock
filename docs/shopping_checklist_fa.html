@@ -13,9 +13,9 @@
   h1{font-size:18px;margin:0 0 2px;color:#000}
   .sub{color:var(--mut);font-size:11px;margin:0 0 3px}
   .meta{color:var(--mut);font-size:10px;border-bottom:2px solid #000;padding-bottom:6px;margin-bottom:10px}
-  h2{font-size:12.5px;margin:12px 0 5px;padding:3px 7px;background:var(--head);border-right:4px solid var(--acc);color:#000}
+  h2{font-size:12.5px;margin:12px 0 5px;padding:3px 7px;background:var(--head);border-inline-start:4px solid var(--acc);color:#000}
   table{width:100%;border-collapse:collapse;margin:0 0 4px}
-  th,td{border:1px solid var(--line);padding:3px 6px;text-align:right;vertical-align:top}
+  th,td{border:1px solid var(--line);padding:3px 6px;text-align:start;vertical-align:top}
   th{background:var(--head);font-size:10.5px;font-weight:700}
   td.ck{width:20px;text-align:center;font-size:14px;line-height:1;color:#000}
   td.qty{width:78px;text-align:center;white-space:nowrap;font-weight:700}
@@ -30,7 +30,7 @@
   .warn{color:#9a0000;font-weight:700}
   .box{border:1.5px solid #000;border-radius:5px;padding:7px 10px;margin:10px 0;font-size:10.5px;background:#fafafa}
   .box b{color:#000}
-  ul.tips{margin:4px 0 0;padding-right:18px}
+  ul.tips{margin:4px 0 0;padding-inline-start:18px}
   ul.tips li{margin:2px 0}
   .total{font-size:11px;font-weight:700;margin:8px 0;padding:6px 9px;background:var(--head);border:1px solid var(--line);border-radius:4px}
   .foot{margin-top:12px;border-top:1px solid var(--line);padding-top:5px;color:var(--mut);font-size:9.5px}
@@ -42,6 +42,285 @@
     a{color:inherit;text-decoration:none}
   }
 </style>
+
+
+<!--LC_I18N_START-->
+<script id="lc-i18n-data">window.__LC_I18N__={"k":["(اختیاری) اسیلوسکوپ برای دیباگ","(اعداد داخل پرانتز = پیشنهادیِ اضافه برای یدک)","(نه 74HC)","(یا معادل",") طراحی را عوض می‌کند و نباید خودسرانه عوض شود.",") — بدون میکروکنترلر، بدون برنامه","DIP-16 — منبع زمان","LED قرمز ۵mm","LED کولن","NP0 — بار کریستال","TO-220 — رگولاتور ۵V","X7R — دیبانس کلیدها","· تغذیه: آداپتور ۹–۱۲V → 7805 → ۵V","· جمع قطعات اصلی:","· وضعیت تأیید: منطق در شبیه‌سازی تأیید شده؛ رفتار آنالوگ نیازمند تست روی برد واقعی است. این فهرست صرفاً خرید است، نه تأیید سخت‌افزاری.","؛ اشتباه در این دو، کل مدار را از کار می‌اندازد.","؛ پین‌اوت:","آداپتور ۹ یا ۱۲V DC","آی‌سی","از","اسیلاتور","الکترولیت","الکترولیت — POR","الکترولیت — خروجی 7805","الکترولیت — ذخیرهٔ برد","الکترولیت — ورودی 7805","اول موجودی","باشد (نه آند-مشترک) و کریستال","بالاکش کلیدها + POR","بایاس اسیلاتور","برای ICهای چهارده‌پایه","برای U1 و U3..U8","برد پرفراژ یا PCB","بیس 2N3904","ترانزیستور","تعداد","تغذیه","توان","جریان کریستال","جمع قطعات اصلی: ۱۶ IC + ۶ نمایشگر + ۱ کریستال + ۵۳ مقاومت + ۲۸ خازن + ۲ دیود + ۱ ترانزیستور + ۵ کلید + ۲ LED + ۱ کانکتور =","جک DC","جک DC آداپتوری / ترمینال پیچی","حداقل ۵۰۰mA","حفاظت پلاریتهٔ ورودی","خازن","خروجی","درایور کولن","دو نکتهٔ حیاتی قبل از خرید:","دیود","دیود تخلیهٔ POR","را چک کن؛ اگر نبود، قبل از خرید بقیه خبر بده — جایگزین (","رگولاتور ۵V","ساعت","ساعت دیجیتال تمام‌سخت‌افزاری ۲۴ ساعته","سر","سرامیک — ۱۵ بای‌پس + ۱ خروجی 7805","سوکت DIP-14","سوکت DIP-16","سگمنت","سیم","سیم مفتولی نازک روکش‌دار","سیم‌چین / دم‌باریک","قرمز","قرمز ۰٫۵۲ اینچ،","قطعات","قطعه","قلع + flux و هویه","مبنا:","محدودکنندهٔ سگمنت — یک بستهٔ ۵۰تایی بخر","مشخصات دقیق","مقاومت","مقدار","منبع:","مورد","مولتی‌متر (تست مرحله‌به‌مرحله)","نام","نت","نسخهٔ CMOS","نسخهٔ CMOS (پروژهٔ","نمایشگر حتماً","نوع","نوع / کاربرد","نکته","همه","ورودی","ورودی 7805","ورودی تغذیه","وضعیت","وضعیت تأیید:","پکیج","پکیج / نکته","پین","چک‌لیست خرید قطعات","چک‌لیست خرید قطعات — ساعت دیجیتال CMOS","چک‌لیست خرید قطعات — ساعت دیجیتال تمام‌سخت‌افزاری ۲۴ ساعته","کاتد","کاتد-مشترک","کاتد-مشترک (CC)","کاربرد","کری","کریستال","کلید","کلید tact 6×6","کمیاب‌ترین قطعه — اول موجودی را چک کن","کولن","کولن چشمک‌زن","یا استوانه‌ای ۳×۸؛","۱) آی‌سیها — همه از خانوادهٔ","۱۱۵ عدد","۲) نمایشگر و کریستال","۳) مقاومت‌ها — همگی ۰٫۲۵ وات","۴) خازن‌ها","۵) دیود / ترانزیستور / LED / کلید / تغذیه","۶) لوازم مونتاژ (در BOM نیست، ولی لازم است)"],"en":["(Optional) Oscilloscope for debugging","(numbers in parentheses = additional suggestion for spare parts)","(not 74HC)","(or equivalent",") changes the design and should not be changed arbitrarily.",") — no microcontroller, no program","DIP-16 — Time Source","5mm red LED","colon LED","NP0 — crystal load","TO-220 — 5V regulator","X7R — key debouncing","Power supply: 9-12V → 7805 → 5V adapter","Sum of main parts:","· Validation status: logic in simulation verified; Analog behavior requires real board testing. This listing is for purchase only, not hardware verification.","; A mistake in these two will disable the entire circuit.","; Pinout:","9 or 12V DC adapter","IC","from","Oscillator","Electrolytic","Electrolytic — POR","Electrolytic — 7805 output","Electrolytic — board bulk storage","Electrolytic — 7805 input","First inventory","be (not anode-common) and crystal","Pull up keys + POR","Oscillator bias","For fourteen-pin ICs","For U1 and U3..U8","Perforated board or PCB","Base 2N3904","Transistor","quantity","power supply","power","crystal current","Total of main parts: 16 IC + 6 display + 1 crystal + 53 resistors + 28 capacitors + 2 diodes + 1 transistor + 5 keys + 2 LEDs + 1 connector =","DC jack","DC jack adapter / screw terminal","At least 500mA","Input polarity protection","capacitor","output","colon driver","Two important points before buying:","Diode","POR discharge diode","check the If not, let me know before buying the rest - replacement.","5V regulator","hour","24-hour full hardware digital clock","end","Ceramic — 15 bypass + 1 output 7805","DIP-14 socket","DIP-16 socket","Segment","wire","thin insulated solid-core wire","Wire cutters / needle-nose pliers","red","0.52 inch red,","components","component","Solder + flux and soldering iron","Basis:","Segment limiter - buy a pack of 50","Detailed specifications","resistor","value","Source:","item","Multimeter (step by step test)","name","net","CMOS version","CMOS version (project","Display for sure","type","Type / Application","Tip","All","input","7805 input","Power input","status","Verification Status:","package","Package / tip","pin","Parts purchase checklist","Parts Purchase Checklist — CMOS Digital Clock","Parts Purchase Checklist — All-Hardware 24-Hour Digital Clock","Cathode","common cathode","common cathode (CC)","Application","carry","Crystal","the key","6x6 tact key","The rarest component — check inventory first","colon","blinking colon","or cylindrical 3x8;","1) ICs - all from the family","115 components","2) Display and crystal","3) Resistors - all 0.25 watts","4) Capacitors","5) Diode / transistor / LED / switch / power","6) Assembly accessories (not in BOM, but required)"],"ru":["(Дополнительно) Осциллограф для отладки","(цифры в скобках = дополнительные предложения по запчастям)","(не 74HC)","(или эквивалент",") меняет дизайн и не может быть изменен произвольно.",") — ни микроконтроллера, ни программы","DIP-16 — Источник времени","Красный светодиод 5 мм","светодиод двоеточия","NP0 — кристаллическая нагрузка","TO-220 — стабилизатор 5 В","X7R — антидребезг клавиш","Источник питания: адаптер 9-12 В → 7805 → 5 В.","Сумма основных деталей:","· Статус валидации: логика моделирования проверена; Аналоговое поведение требует реального тестирования платы. Этот список предназначен только для покупки, а не для проверки оборудования.","; Ошибка в этих двух случаях приведет к отключению всей схемы.","; Распиновка:","Адаптер постоянного тока 9 или 12 В","IC","из","Осциллятор","Электролит","Электролит — POR","Электролит — выход 7805","Электролит — накопитель платы","Электролит — вход 7805","Первая инвентаризация","быть (не анодно-общий) и кристаллический","Подтянуть клавиши + POR","Смещение генератора","Для четырнадцатиконтактных микросхем","Для U1 и U3..U8","Перфорированная плата или печатная плата","База 2Н3904","Транзистор","количество","питание","мощность","кристаллический ток","Общее количество основных деталей: 16 микросхем + 6 дисплеев + 1 кристалл + 53 резистора + 28 конденсаторов + 2 диода + 1 транзистор + 5 ключей + 2 светодиода + 1 разъем =","разъем постоянного тока","Адаптер постоянного тока / винтовая клемма","Не менее 500 мА","Защита входной полярности","конденсатор","выход","драйвер двоеточия","Два важных момента перед покупкой:","Диод","POR разрядный диод","проверьте. Если нет, дайте знать перед покупкой, остальное - замена.","Стабилизатор 5 В","час","24-часовые полностью аппаратные цифровые часы","конец","Керамический — 15 байпас + 1 выход 7805","Розетка ДИП-14","Розетка ДИП-16","Сегмент","проволока","тонкий одножильный провод в изоляции","Кусачки / тонкогубцы","красный","0,52 дюйма красный,","компоненты","компонент","Припой + флюс и паяльник","Основа:","Ограничитель сегментов - купить упаковку по 50 шт.","Подробные характеристики","сопротивление","значение","Источник:","элемент","Мультиметр (пошаговая проверка)","название","цепь","КМОП-версия","Версия CMOS (проект","Показать обязательно","тип","Тип / Применение","Кончик","Все","вход","Вход 7805","Вход питания","статус","Статус проверки:","упаковка","Корпус / примечание","контакт","Контрольный список покупки запчастей","Контрольный список покупки запчастей — цифровые часы CMOS","Контрольный список покупки запчастей — 24-часовые цифровые часы для всего оборудования","Катод","общий катод","общий катод (CC)","Приложение","перенос","Кристалл","ключ","тактовый ключ 6x6","Самая редкая вещь — сначала проверьте инвентарь.","двоеточие","мигающее двоеточие","или цилиндрический 3х8;","1) Микросхемы - все из семейства","115 штук","2) Дисплей и кристалл","3) Резисторы – все по 0,25 Вт.","4) Конденсаторы","5) Диод/транзистор/светодиод/переключатель/питание","6) Монтажные принадлежности (нет в спецификации, но обязательны)"],"dk":[],"dfa":[],"dru":[]};</script>
+<script id="lc-i18n-runtime">
+/* logic-clock trilingual runtime (English / Russian / Persian) — inlined into standalone pages. */
+(function () {
+  'use strict';
+  var DATA = window.__LC_I18N__ || {};
+  var STORE_KEY = 'logic-clock-lang';
+  var LANGS = ['en', 'ru', 'fa'];
+  var lang = 'en';
+
+  function readInitialLang() {
+    var q = null;
+    try { q = new URLSearchParams(location.search).get('lang'); } catch (e) {}
+    if (q && LANGS.indexOf(q) >= 0) {
+      try { localStorage.setItem(STORE_KEY, q); } catch (e) {}
+      return q;
+    }
+    try {
+      var saved = localStorage.getItem(STORE_KEY);
+      if (saved && LANGS.indexOf(saved) >= 0) return saved;
+    } catch (e) {}
+    return 'en';
+  }
+  lang = readInitialLang();
+  try { localStorage.setItem(STORE_KEY, lang); } catch (e) {}
+
+  var root = document.documentElement;
+  root.lang = lang;
+  root.dir = lang === 'fa' ? 'rtl' : 'ltr';
+  root.setAttribute('data-lang', lang);
+
+  function escRe(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+  function isFaChar(ch) { return !!ch && /[\u0600-\u06FF\u200c]/.test(ch); }
+  function isWordChar(ch) { return !!ch && /[A-Za-z0-9_]/.test(ch); }
+  function asciiDigits(s) {
+    return s.replace(/[\u06F0-\u06F9\u0660-\u0669]/g, function (c) {
+      var code = c.charCodeAt(0);
+      return String(code >= 0x06F0 ? code - 0x06F0 : code - 0x0660);
+    });
+  }
+  // Arabic punctuation / separators -> ASCII for EN/RU output.
+  function normalizePunct(s) {
+    return s
+      .replace(/\u060C/g, ',')    // Arabic comma
+      .replace(/\u061B/g, ';')    // Arabic semicolon
+      .replace(/\u066A/g, '%')    // Arabic percent
+      .replace(/\u066C/g, ',')    // Arabic thousands separator
+      .replace(/\u066B/g, '.')    // Arabic decimal separator
+      .replace(/\u061F/g, '?');   // Arabic question mark
+  }
+
+  function makeReplacer(keys, values) {
+    if (!keys || !keys.length) return null;
+    var map = Object.create(null);
+    var entries = [];
+    for (var i = 0; i < keys.length; i++) {
+      var raw = keys[i], val = values[i];
+      if (!raw || !val) continue;
+      var k = raw.replace(/\s+/g, ' ').trim();
+      if (!k) continue;
+      if (map[k] !== undefined) continue;
+      map[k] = val;
+      entries.push(k);
+    }
+    if (!entries.length) return null;
+    entries.sort(function (a, b) { return b.length - a.length; });
+    var tokens = entries.map(function (k) {
+      var body = k.split(' ').map(escRe).join('\\s+');
+      var first = k.charAt(0), last = k.charAt(k.length - 1);
+      var pre = '', post = '';
+      if (isFaChar(first)) pre = '(?<![\\u0600-\\u06FF\\u200c])';
+      else if (isWordChar(first)) pre = '(?<![A-Za-z0-9_])';
+      if (isFaChar(last)) post = '(?![\\u0600-\\u06FF\\u200c])';
+      else if (isWordChar(last)) post = '(?![A-Za-z0-9_])';
+      return pre + body + post;
+    });
+    var re = new RegExp(tokens.join('|'), 'g');
+    return function (str) {
+      return str.replace(re, function (m) {
+        var k = m.replace(/\s+/g, ' ').trim();
+        var v = map[k];
+        return v === undefined ? m : v;
+      });
+    };
+  }
+
+  var fa2en = makeReplacer(DATA.k, DATA.en);
+  var fa2ru = makeReplacer(DATA.k, DATA.ru);
+  var en2fa = makeReplacer(DATA.dk, DATA.dfa);
+  var en2ru = makeReplacer(DATA.dk, DATA.dru);
+
+  var cache = Object.create(null);
+  var cacheSize = 0;
+  function translateString(s) {
+    if (typeof s !== 'string' || !s) return s;
+    var hit = cache[s];
+    if (hit !== undefined) return hit;
+    var out = s;
+    if (lang === 'fa') {
+      if (en2fa && /[A-Za-z]/.test(out)) out = en2fa(out);
+    } else if (lang === 'ru') {
+      if (en2ru && /[A-Za-z]/.test(out)) out = en2ru(out);
+      if (fa2ru && /[\u0600-\u06FF]/.test(out)) out = fa2ru(out);
+      out = asciiDigits(out);
+      out = normalizePunct(out);
+    } else {
+      if (fa2en && /[\u0600-\u06FF]/.test(out)) out = fa2en(out);
+      out = asciiDigits(out);
+      out = normalizePunct(out);
+    }
+    if (cacheSize > 6000) { cache = Object.create(null); cacheSize = 0; }
+    cache[s] = out; cacheSize++;
+    return out;
+  }
+
+  var ATTRS = ['title', 'placeholder', 'aria-label', 'alt'];
+  var SKIP_TAGS = { SCRIPT: 1, STYLE: 1, NOSCRIPT: 1 };
+
+  function mapHref(href) {
+    if (!href) return href;
+    var m = /^([^#?]*)(.*)$/.exec(href);
+    if (!m) return href;
+    var base = m[1], rest = m[2], out = base;
+    if (lang === 'en' || lang === 'ru') {
+      out = out.replace(/(^|\/)docs\/design_fa\.md$/, '$1docs/design_' + lang + '.md');
+      out = out.replace(/(^|\/)ring_vs_cmos_fa\.md$/, '$1ring_vs_cmos_' + lang + '.md');
+    }
+    if (lang === 'ru' || lang === 'fa') {
+      out = out.replace(/(^|\/)transistor-clock\/README\.md$/, '$1transistor-clock/README.' + lang + '.md');
+    }
+    if (lang === 'en' || lang === 'ru') {
+      out = out.replace(/(_fa)(\.pdf)$/, '_' + lang + '$2');
+      out = out.replace(/(^|\/)physical_wiring\.pdf$/, '$1physical_wiring_' + lang + '.pdf');
+    }
+    return out === base ? href : out + rest;
+  }
+
+  function translateTextNode(node) {
+    var s = node.nodeValue;
+    if (!s) return;
+    var t = translateString(s);
+    if (t !== s) node.nodeValue = t;
+  }
+
+  function translateAttrs(el) {
+    for (var i = 0; i < ATTRS.length; i++) {
+      var a = ATTRS[i];
+      if (el.hasAttribute && el.hasAttribute(a)) {
+        var v = el.getAttribute(a);
+        var nv = translateString(v);
+        if (nv !== v) el.setAttribute(a, nv);
+      }
+    }
+    if (el.tagName === 'A' && el.hasAttribute('href')) {
+      var h = el.getAttribute('href');
+      var nh = mapHref(h);
+      if (nh !== h) el.setAttribute('href', nh);
+    }
+  }
+
+  function walk(node) {
+    if (!node) return;
+    if (node.nodeType === 3) { translateTextNode(node); return; }
+    if (node.nodeType !== 1) return;
+    if (SKIP_TAGS[node.tagName]) return;
+    if (node.id === 'lc-lang-switch' || node.id === 'lc-i18n-data' || node.id === 'lc-i18n-runtime') return;
+    translateAttrs(node);
+    for (var c = node.firstChild; c; c = c.nextSibling) walk(c);
+  }
+
+  function translatePage() {
+    if (observer) observer.disconnect();
+    walk(document.documentElement);
+    observe();
+  }
+
+  var observer = null;
+  function observe() {
+    if (!observer || !document.documentElement) return;
+    observer.observe(document.documentElement, {
+      childList: true, subtree: true, characterData: true,
+      attributes: true, attributeFilter: ATTRS.concat(['href'])
+    });
+  }
+
+  function startObserver() {
+    if (!window.MutationObserver) return;
+    observer = new MutationObserver(function (muts) {
+      observer.disconnect();
+      try {
+        for (var i = 0; i < muts.length; i++) {
+          var m = muts[i];
+          if (m.type === 'childList') {
+            for (var j = 0; j < m.addedNodes.length; j++) walk(m.addedNodes[j]);
+          } else if (m.type === 'characterData') {
+            translateTextNode(m.target);
+          } else if (m.type === 'attributes') {
+            var el = m.target;
+            if (el.id === 'lc-lang-switch') continue;
+            if (m.attributeName === 'href') {
+              if (el.tagName === 'A') {
+                var h = el.getAttribute('href'), nh = mapHref(h);
+                if (nh !== h) el.setAttribute('href', nh);
+              }
+            } else {
+              var v = el.getAttribute(m.attributeName);
+              if (v != null) {
+                var nv = translateString(v);
+                if (nv !== v) el.setAttribute(m.attributeName, nv);
+              }
+            }
+          }
+        }
+      } finally { observe(); }
+    });
+    observe();
+  }
+
+  function installSwitch() {
+    if (document.getElementById('lc-lang-switch')) return;
+    var style = document.createElement('style');
+    style.textContent = '#lc-lang-switch{position:fixed;bottom:12px;inset-inline-start:12px;z-index:99999;display:flex;gap:2px;align-items:center;padding:4px;border-radius:999px;background:#161b22;border:1px solid #30363d;box-shadow:0 2px 10px rgba(0,0,0,.35);font:12px/1 system-ui,"Segoe UI",Tahoma,sans-serif;direction:ltr}' +
+      '#lc-lang-switch button{border:0;background:transparent;color:#9caabb;padding:4px 9px;border-radius:999px;cursor:pointer;font:inherit;line-height:1.2}' +
+      '#lc-lang-switch button:hover{color:#e6edf3}' +
+      '#lc-lang-switch button[aria-pressed="true"]{background:#238636;color:#fff}' +
+      '@media print{#lc-lang-switch{display:none!important}}';
+    (document.head || document.documentElement).appendChild(style);
+    var box = document.createElement('div');
+    box.id = 'lc-lang-switch';
+    box.setAttribute('role', 'group');
+    var names = { en: 'English', ru: 'Русский', fa: 'فارسی' };
+    var shortNames = { en: 'EN', ru: 'RU', fa: 'FA' };
+    LANGS.forEach(function (l) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = shortNames[l];
+      b.title = names[l];
+      b.setAttribute('aria-label', names[l]);
+      b.setAttribute('aria-pressed', l === lang ? 'true' : 'false');
+      b.addEventListener('click', function () {
+        try { localStorage.setItem(STORE_KEY, l); } catch (e) {}
+        var u;
+        try { u = new URL(location.href); u.searchParams.delete('lang'); } catch (e) { u = null; }
+        if (u) location.href = u.toString(); else location.reload();
+      });
+      box.appendChild(b);
+    });
+    document.body.appendChild(box);
+  }
+
+  function ready() {
+    translatePage();
+    startObserver();
+    installSwitch();
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', ready);
+  } else {
+    ready();
+  }
+
+  window.LC_I18N = {
+    get lang() { return lang; },
+    languages: LANGS.slice(),
+    translate: translateString,
+    setLang: function (l) {
+      if (LANGS.indexOf(l) < 0) return;
+      try { localStorage.setItem(STORE_KEY, l); } catch (e) {}
+      var u = new URL(location.href); u.searchParams.delete('lang');
+      location.href = u.toString();
+    }
+  };
+})();
+
+</script>
+<!--LC_I18N_END-->
 </head>
 <body>
 <div class="sheet">

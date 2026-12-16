@@ -1,5 +1,6 @@
 <div dir="rtl">
 
+> 🌐 **زبان:** [English](design_en.md) · [Русский](design_ru.md) · [فارسی](design_fa.md)
 # ساعت دیجیتال تمام‌سخت‌افزاری ۲۴ ساعته — سند طراحی کامل
 
 > ناوبری: [نقشه فیزیکی ساخت](../visuals/physical_wiring.html) · [آزمایشگاه ترکیبی](../visuals/circuit_lab.html) · [نت‌لیست](../netlist/netlist.csv) · [BOM](../netlist/bom.csv) · [شرح نت‌ها](../netlist/nets.csv)

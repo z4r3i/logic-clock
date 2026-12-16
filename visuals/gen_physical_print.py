@@ -13,6 +13,8 @@ import sys
 
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, '..', 'tools'))
+from i18n import inject_i18n
 MODEL = os.path.join(HERE, 'physical_wiring_model.json')
 OUT = os.path.join(HERE, 'physical_wiring_print.html')
 
@@ -100,10 +102,10 @@ def main():
 body{margin:0;background:#fff;color:#111;font:12px Tahoma,"Segoe UI",sans-serif}
 .pg{break-before:page;page-break-before:always;padding:0}
 .pg:first-child{break-before:auto;page-break-before:auto}
-.ph{display:flex;align-items:baseline;gap:10px;margin:0 0 3mm;direction:rtl}
+.ph{display:flex;align-items:baseline;gap:10px;margin:0 0 3mm;direction:inherit}
 .ph h2{font-size:15px;color:#0b5394;margin:0;font-weight:700}
 .ph .num{font:700 11px Consolas,monospace;color:#fff;background:#0b5394;border-radius:4px;padding:2px 7px;direction:ltr}
-.ph .meta{font-size:10.5px;color:#555;margin-right:auto}
+.ph .meta{font-size:10.5px;color:#555;margin-inline-start:auto}
 .crop{height:92mm;border:1px solid #bbb;border-radius:5px;background:#f6f1e4;overflow:hidden}
 .crop svg{width:100%;height:100%;display:block}
 .two{display:flex;gap:3mm;margin-top:2mm}
@@ -147,6 +149,7 @@ __SECTIONS__
             .replace('__DRAW__', draw)
             .replace('__PAGES__', json.dumps([{'phase': p['phase']} for p in pages], ensure_ascii=False)))
 
+    html = inject_i18n(html)
     with open(OUT, 'w', encoding='utf-8') as f:
         f.write(html)
     print('wrote', OUT, len(html), 'bytes;', len(pages), 'pages')

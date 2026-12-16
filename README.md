@@ -1,147 +1,149 @@
-<div dir="rtl">
+<div dir="ltr">
 
-# ساعت دیجیتال تمام‌سخت‌افزاری ۲۴ ساعته
+> 🌐 **Language:** [English](README.md) · [Русский](README.ru.md) · [فارسی](README.fa.md)
 
-ساعت دیجیتال **کاملاً سخت‌افزاری** — بدون هیچ میکروکنترلر، برنامه یا FPGA.
-پایهٔ زمان: کریستال ۳۲٫۷۶۸ kHz → CD4060B (تقسیم ۲¹⁴) → CD4013B (تقسیم بر ۲) → **۱ Hz دقیق**.
-شمارش و نمایش: شش عدد CD4026B به صورت MOD-60 / MOD-60 / MOD-24 روی شش نمایشگر ۷ سگمنت کاتد مشترک، با کولن چشمک‌زن ۱ Hz.
-تغذیه: ورودی ۹–۱۲ V DC → رگولاتور 7805 → ۵ V.
+# 24-hour full hardware digital clock
 
-**۱۳۷ نت (۱۳۶ قابل سیم‌کشی + NC) · ۴۸۴ پین · ۱۱۵ قطعه · ۱۶ IC** — همهٔ اتصالات با شمارهٔ پین دقیق در [نت‌لیست](netlist/netlist.csv) و [شرح نت‌ها](netlist/nets.csv).
+Digital clock **Fully hardware** — without any microcontroller, software or FPGA.
+Time base: crystal 32.768 kHz → CD4060B (divide by 2¹⁴) → CD4013B (divide by 2) → **1 Hz exact**.
+Count and Display: Six CD4026Bs as MOD-60 / MOD-60 / MOD-24 on six 7-segment common cathode displays, with 1 Hz Colon flashing.
+Power supply: 9-12 V DC input → 7805 regulator → 5 V.
+
+**137 nets (136 wireable + NC) · 484 pins · 115 components · 16 IC** — All connections with exact pin number in [netlist](netlist/netlist.csv) and [net descriptions](netlist/nets.csv).
 
 ---
 
-## مشاهدهٔ سریع
+## quick view
 
-| صفحه | توضیح |
+| Page | explanation |
 |---|---|
-| [نمایهٔ پروژه](https://z4r3i.github.io/logic-clock/index.html) | صفحهٔ اصلی برای GitHub Pages |
-| [آزمایشگاه ترکیبی نقشه و شبیه‌ساز](https://z4r3i.github.io/logic-clock/visuals/circuit_lab.html) | تمام قطعات و پایه‌های زنده، ورودی/خروجی، ریزگام انتشار، مرور رخداد، شکل‌موج و سناریوهای آموزشی؛ مدل منطقیِ **نت‌محور** (از netlist)، نه SPICE |
-| [راهنمای ساخت و سیم‌کشی مبتدی](https://z4r3i.github.io/logic-clock/visuals/build_guide_fa.html) | جای‌گذاری بلوکی + سیم‌کشی نت‌به‌نت + کد رنگ مقاومت و کد خازن؛ [PDF قابل‌پرینت](visuals/build_guide_fa.pdf) |
-| [نقشه فیزیکی ساخت (تخته + سیم لاکی)](https://z4r3i.github.io/logic-clock/visuals/physical_wiring.html) | چیدمان واقعی ۱۱۵ قطعه و ۲۵۳ سیم نقطه‌به‌نقطه **بدون هیچ هم‌پوشانی**؛ ۳۹۱ مرحله ساخت با طول برش و آزمایش هر بخش؛ نمای آینه‌ای سمتِ لحیم؛ [PDF دوازده‌صفحه‌ای فاز‌به‌فاز با جدول سیم‌ها](visuals/physical_wiring.pdf) |
+| [Project profile](https://z4r3i.github.io/logic-clock/index.html) | Home page for GitHub Pages |
+| [Combined schematic and simulator laboratory](https://z4r3i.github.io/logic-clock/visuals/circuit_lab.html) | All Live Parts and pins, I/O, Release Microstep, Event Review, Waveform and Training Scenarios; **net-oriented logic model** (from netlist), not SPICE |
+| [Beginner's construction and wiring guide](https://z4r3i.github.io/logic-clock/visuals/build_guide_fa.html) | block placement + net-to-net wiring + resistor color code and capacitor code; [Printable PDF](visuals/build_guide_en.pdf) |
+| [Physical construction plan (board + varnished wire)](https://z4r3i.github.io/logic-clock/visuals/physical_wiring.html) | Actual layout of 115 components and 253 point-to-point wires **without any overlap**; 391 stages of construction with cutting length and testing of each section; The mirror view of the soldering side; [12-page phase-by-phase PDF with wiring table](visuals/physical_wiring_en.pdf) |
 
-همهٔ HTMLها **مستقل و بدون وابستگی خارجی** هستند؛ کافی است فایل را در مرورگر باز کنید (یا از طریق GitHub Pages ببینید).
+All HTMLs are **independent and without external dependencies**; Just open the file in a browser (or view via GitHub Pages).
 
-## گزینهٔ جایگزین: نسخهٔ تمام‌ترانزیستوری (بدون هیچ IC)
+## Alternative: All-transistor version (without any IC)
 
-پوشهٔ [transistor-clock/](transistor-clock/) یک نسخهٔ **کاملاً گسسته** از همین ساعت است: فقط ترانزیستور 2N3904، دیود 1N4148، مقاومت/خازن — بدون هیچ IC، میکروکنترلر یا برنامه. همان معماری (کریستال ۳۲٫۷۶۸ kHz → تقسیم بر ۳۲۷۶۸ → ۱ Hz → شش رقم MOD-60/60/24) با سلول‌های TFF/DTL/دیکودر دیودی.
+The [transistor-clock/](transistor-clock/) folder is a **completely discrete** version of this clock: just a 2N3904 transistor, a 1N4148 diode, a resistor/capacitor — no IC, microcontroller or program. Same architecture (crystal 32.768 kHz → divide by 32768 → 1 Hz → six digits MOD-60/60/24) with TFF/DTL cells/diode decoder.
 
-| صفحه | توضیح |
+| Page | explanation |
 |---|---|
-| [بررسی سختی و ارزش (داشبورد تعاملی)](transistor-clock/visuals/assessment.html) | مقایسهٔ CMOS با گسسته، شمارش قطعات هر بلوک، مدار سلول‌ها، حکم ارزش |
-| [سند طراحی کامل](transistor-clock/docs/design_fa.md) | محاسبات بایاس/استیرینگ/سرعت، معادلات سگمنت، رد روش‌های نامطمئن |
-| [مقایسهٔ CMOS و ترانزیستوری](transistor-clock/docs/ring_vs_cmos_fa.md) | مقایسهٔ صادقانهٔ معماری حلقوی مرجع با CMOS و نسخهٔ گسستهٔ باینری |
-| [نت‌لیست ۳۰۷۹ پین](transistor-clock/netlist/netlist.csv) · [BOM](transistor-clock/netlist/bom.csv) | مرجع سیم‌کشی نسخهٔ گسسته |
-| [README نسخهٔ ترانزیستوری](transistor-clock/README.md) | اعداد کلیدی، اجرای تست‌ها، مسیر کم‌ریسک |
+| [Difficulty and value check (interactive dashboard)](transistor-clock/visuals/assessment.html) | Comparison of CMOS with discrete, count of parts of each block, circuit of cells, judgment of value |
+| [Complete design document](transistor-clock/docs/design_en.md) | Bias/steering/velocity calculations, segment equations, rejection of uncertain methods |
+| [Comparison of CMOS and transistor ](transistor-clock/docs/ring_vs_cmos_en.md) | An honest comparison of the reference ring architecture with CMOS and discrete binary versions |
+| [Netlist 3079 Pin](transistor-clock/netlist/netlist.csv) · [BOM](transistor-clock/netlist/bom.csv) | Discrete version wiring reference |
+| [README Transistor Version](transistor-clock/README.md) | Key numbers, test execution, low-risk path |
 
-**حکم (صادقانه):** ۱۴۳۰ قطعه / ۱۶۹ ترانزیستور / ۳۰۷۹ پین در برابر ۱۱۵ قطعه / ۴۸۴ پین CMOS — یعنی ≈۱۲٫۴× قطعه و ≈۶٫۴× پایه، ≈۱۰× زمان ساخت (۱۰۰–۲۰۰ ساعت)، ≈۴× هزینه و ≈۲× مصرف، با **همان دقت**. به‌عنوان ساعت عملی **ارزش ندارد**؛ به‌عنوان پروژهٔ آموزشی **ارزش دارد**. گزینهٔ پیشنهادی برای ساخت، همین نسخهٔ CMOS است.
+**verdict (honestly):** 1430 parts / 169 transistors / 3079 pins vs. 115 parts / 484 pins CMOS — that is ≈12.4x parts and ≈6.4x pins, ≈10x build time (100-200 hours), ≈4x cost and ≈2x consumption, with **same accuracy**. It is not worth ** as a practical watch**; It is worth ** as an educational project **. The recommended option for manufacturing is this CMOS version.
 
-> وضعیت تأیید نسخهٔ ترانزیستوری: منطق (۲۵ ساعت + مرزها + دیکودرها) با `transistor-clock/sim/verify.js` تأیید شده؛ رفتار آنالوگ (اسیلاتور پیرس، سلول TFF، درایورها) **نیازمند SPICE + بنچ‌تست** است و «تأییدشدهٔ سخت‌افزاری» اعلام نمی‌شود.
+> Transistor version verification status: logic (25 hours + boundaries + decoders) with `transistor-clock/sim/verify.js` verified; Analog behavior (pierce oscillator, TFF cell, drivers) **requires SPICE + benchtest** and is not declared "hardware verified".
 
-## داکیومنت‌ها
+## Documents
 
-- [راهنمای ساخت](docs/design_fa.md) — محاسبات، معماری و چک‌لیست راه‌اندازی
-- [چک‌لیست خرید قطعات](docs/shopping_checklist_fa.html) — [PDF](docs/shopping_checklist_fa.pdf)
-- [نت‌لیست کامل](netlist/netlist.csv) · [شرح نت‌ها](netlist/nets.csv) · [لیست قطعات (BOM)](netlist/bom.csv)
+- [Building Guide](docs/design_fa.md) — Calculations, Architecture and Setup Checklist
+- [Parts purchase checklist](docs/shopping_checklist_fa.html) — [PDF](docs/shopping_checklist_en.pdf)
+- [Complete net list](netlist/netlist.csv) · [Net descriptions](netlist/nets.csv) · [Parts list (BOM)](netlist/bom.csv)
 
-## ساختار مخزن
+## Repository structure
 
 ```
 digital-clock/
-├── index.html                  ← صفحهٔ اصلی GitHub Pages
+├── index.html → main page of GitHub Pages
 ├── docs/
-│   ├── design_fa.md            ← سند طراحی کامل (محاسبات + تأیید)
-│   └── shopping_checklist_fa.html/.pdf ← چک‌لیست خرید
+│ ├── design_fa.md ← Complete design document (calculations + verification)
+│ └── shopping_checklist_fa.html/.pdf ← Shopping checklist
 ├── netlist/
-│   ├── netlist.csv             ← مرجع یگانهٔ سیم‌کشی (۴۸۴ پین)
-│   ├── nets.csv                ← شرح ۱۳۷ نت
-│   ├── bom.csv                 ← لیست قطعات
-│   └── gen_netlist.py          ← مولد نت‌لیست/BOM
+│ ├── netlist.csv ← single wiring reference (484 pins)
+│ ├── nets.csv ← description of 137 nets
+│ ├── bom.csv → parts list
+│ └── gen_netlist.py → Netlist/BOM generator
 ├── sim/
-│   ├── clock_engine.js         ← موتور تابعی هم‌ارز نت‌لیست
-│   ├── circuit_engine.js       ← مدل منطقی نت‌محور (از COMP نت‌لیست)
-│   ├── verify.js               ← تأیید منطق ۲۵ ساعت + مرزها
-│   ├── divider_check.js        ← تأیید سیکل‌دقیق پایهٔ زمان
-│   ├── engine_test.js          ← تست POR/۲۵ ساعت/۶۰fps موتور تابعی
-│   └── circuit_engine_test.js  ← تست مدل نت‌محور + ۴۸۴ پین
+│ ├── clock_engine.js → netlist equivalent function engine
+│ ├── circuit_engine.js ← net-oriented logic model (from COMP netlist)
+│ ├── verify.js ← Verification logic 25 hours + boundaries
+│ ├── divider_check.js → Check the exact time base cycle
+│ ├── engine_test.js ← Test POR/25 hours/60fps function engine
+│ └── circuit_engine_test.js ← Net-oriented model test + 484 pins
 ├── visuals/
-│   ├── circuit_lab.html        ← آزمایشگاه: نقشهٔ کامل + مدل زنده + شکل‌موج
-│   ├── physical_wiring.html    ← نقشه فیزیکی ساخت (تخته + سیم لاکی) + PDF
-│   ├── build_guide_fa.html     ← راهنمای ساخت مبتدی + PDF
-│   ├── physical_wiring_ui.html ← قالب رابط + pw_draw.js/pw_app.js (رندر و مرحله‌به‌مرحله)
-│   ├── gen_full_schematic.py   ← مولد circuit_lab.html (و نقشهٔ کامل) از netlist.csv
-│   ├── gen_build_guide.py      ← مولد راهنمای ساخت
-│   ├── gen_physical_wiring.py  ← مولد نقشهٔ فیزیکی
-│   ├── gen_physical_print.py   ← مولد نسخهٔ چاپی فاز‌به‌فاز
-│   ├── board_layout.py         ← چیدمان برد
-│   ├── board_model.py          ← مدل سیم‌کشی/گام‌ها
-│   └── board_router.py         ← مسیریابی بدون هم‌پوشانی
-└── transistor-clock/           ← گزینهٔ جایگزین: نسخهٔ تمام‌ترانزیستوری
-    ├── docs/design_fa.md       ← سند طراحی گسسته + محاسبات + حکم ارزش
-    ├── docs/ring_vs_cmos_fa.md ← مقایسهٔ حلقوی/CMOS/باینری
-    ├── netlist/                ← netlist.csv / nets.csv / bom.csv + مولد
-    ├── sim/verify.js           ← تأیید منطق ۲۵ ساعت نسخهٔ گسسته
-    └── visuals/assessment.html ← داشبورد تعاملی سختی/ارزش
+│ ├── circuit_lab.html ← Lab: full schematic + live model + waveform
+│ ├── physical_wiring.html ← Construction physical wiring layout (board + varnished wire) + PDF
+│ ├── build_guide_fa.html ← Beginner build guide + PDF
+│ ├── physical_wiring_ui.html ← interface template + pw_draw.js/pw_app.js (rendering and step by step)
+│ ├── gen_full_schematic.py ← Generating circuit_lab.html (and full schematic) from netlist.csv
+│ ├── gen_build_guide.py → Build guide generator
+│ ├── gen_physical_wiring.py → physical wiring layout generator
+│ ├── gen_physical_print.py → phase-by-phase print version generator
+│ ├── board_layout.py → Board layout
+│ ├── board_model.py → wiring model/steps
+│ └── board_router.py → Routing without overlap
+└── transistor-clock/ → Alternative option: all-transistor version
+    ├── docs/design_fa.md ← Discrete design document + calculations + value judgment
+    ├── docs/ring_vs_cmos_fa.md → ring/CMOS/binary comparison
+    ├── netlist/ ← netlist.csv / nets.csv / bom.csv + generator
+    ├── sim/verify.js ← Verification logic 25 hours discrete version
+    └── visuals/assessment.html ← Difficulty/Value Interactive Dashboard
 ```
 
 
-## وضعیت تأیید — صادقانه
+## Verification Status — Honest
 
-| بخش | روش | وضعیت |
+| section | method | status |
 |---|---|---|
-| منطق شمارش، کری/ریست، مرزهای 60/60/24، تنظیم و ریست | شبیه‌سازی تابعی JS روی ۹۰۰۶۱ ثانیه (۲۵ ساعت) | ✅ تأیید شده (`sim/verify.js`) |
-| فاز و فرکانس پایهٔ زمان (اولین لبه ۱٫۰۰۰s پس از رهاسازی POR) | شبیه‌سازی سیکل‌دقیق ۱۶۳۸۴۰ سیکل اسیلاتور | ✅ تأیید شده (`sim/divider_check.js`) |
-| موتور تابعی با نام/پایه‌های نت‌لیست | POR، اولین تیک ۱٫۸۷s، ۲۵ ساعت، مرزها و ۶۰fps | ✅ تأیید شده (`sim/engine_test.js`) |
-| مدل منطقی نت‌محور (circuit_lab) | گیت‌ها/فلیپ‌فلاپ‌ها از COMP نت‌لیست + ۴۸۴ پین | ✅ ۱۹ تست (`sim/circuit_engine_test.js`) |
-| پین‌اوت‌ها و عرض پالس‌ها | دیتاشیت رسمی + محاسبهٔ typ/max | ✅ تأیید/محاسبه شده |
-| راه‌اندازی کریستال، دیبانس آنالوگ، جریان LED، رفتار تغذیه | محاسبهٔ مداری | ⚠️ نیازمند تأیید روی برد واقعی |
-| شبیه‌سازی آنالوگ / تست بنچ‌افزار سخت‌افزاری | — | ❌ انجام نشده — این مخزن ادعای «تأیید نهایی سخت‌افزاری» ندارد |
+| Count logic, carry/reset, 60/60/24 boundaries, set and reset | JS functional simulation on 9061 seconds (25 hours) | ✅ Confirmed (`sim/verify.js`) |
+| Time base phase and frequency (first edge 1.000s after POR release) | Accurate cycle simulation of 163840 oscillator cycles | ✅ Confirmed (`sim/divider_check.js`) |
+| Function engine with netlist names/pins | POR, first tick 1.87s, 25 hours, borders and 60fps | ✅ Confirmed (`sim/engine_test.js`) |
+| net-oriented logic model (circuit_lab) | Gates/Flip-Flops from COMP Netlist + 484 Pins | ✅ 19 tests (`sim/circuit_engine_test.js`) |
+| Pinouts and pulse widths | Official datasheet + typ/max calculation | ✅ Verified/calculated |
+| Crystal setup, analog bias, LED current, power supply behavior | Orbital calculation | ⚠️ Requires verification on the actual board |
+| Analog simulation / Hardware test benchware | — | ❌ Not Done — This repository does not claim to be "Hardware Finalized". |
 
-## اجرای تست‌ها
+## Running tests
 
-نیازمندی: فقط [Node.js](https://nodejs.org) (بدون هیچ پکیج خارجی).
+Requirement: [Node.js](https://nodejs.org) only (without any external packages).
 
 ```bash
-node sim/verify.js          # منطق کامل ۲۵ ساعت + مرزها + عرض پالس
-node sim/divider_check.js   # فاز/فرکانس پایهٔ زمان (سیکل‌دقیق)
-node sim/engine_test.js     # موتور تابعی هم‌ارز نت‌لیست
+node sim/verify.js # full logic 25 hours + bounds + pulse width
+node sim/divider_check.js # Time base phase/frequency (exact cycle)
+node sim/engine_test.js # netlist equivalent functional engine
 ```
 
-خروجی‌های مورد انتظار:
+Expected outputs:
 
 - `verify.js` → `ALL VERIFICATION PASSED`
 - `divider_check.js` → `DIVIDER PHASE OK`
 - `engine_test.js` → `ALL ENGINE TESTS PASSED`
 
-مدل آموزشی مستقلِ صفحهٔ ترکیبی، پالس‌های گذرای دیکود/ریست و گیت‌های واقعی نت‌لیست را نیز ثبت می‌کند:
+The combined page independent training model also captures decode/reset transient pulses and actual netlist gates:
 
 ```bash
 node sim/circuit_engine_test.js
 ```
 
-«ریزگام انتشار» ترتیب منطقی مدل است، نه تأخیر اندازه‌گیری‌شدهٔ قطعه. مقادیر آنالوگ با `A` و پایه‌های بدون اتصال با `NC` مشخص می‌شوند؛ رفع POR در ۰٫۸۷ ثانیه و کلیدهای بدون جهش از فرض‌های این مدل‌اند. تست این مدل با پیام `19 tests passed ... 484 physical pins checked` تمام می‌شود.
+"Propagation microstep" is the logical order of the model, not the measured delay of the part. Analog values ​​are denoted by `A` and unconnected pins by `NC`; Fixing POR in 0.87 seconds and keys without jumping are among the assumptions of this model. The test of this model ends with the message `19 tests passed ... 484 physical pins checked`.
 
-## بازتولید خروجی‌ها
+## Reproduce outputs
 
-نیازمندی: Python 3 (بدون پکیج خارجی).
+Requirement: Python 3 (no external packages).
 
 ```bash
 python netlist/gen_netlist.py              # netlist.csv / nets.csv / bom.csv
-python visuals/gen_full_schematic.py --lab # circuit_lab.html (نقشه + مدل نت‌محور)
+python visuals/gen_full_schematic.py --lab # circuit_lab.html (schematic + net-oriented model)
 python visuals/gen_build_guide.py          # build_guide_fa.html
-python visuals/gen_physical_wiring.py      # physical_wiring.html (+ مدل JSON)
-python visuals/gen_physical_print.py       # physical_wiring_print.html (از مدل JSON)
+python visuals/gen_physical_wiring.py # physical_wiring.html (+ JSON model)
+python visuals/gen_physical_print.py # physical_wiring_print.html (from JSON model)
 ```
 
-PDFهای موجود از همین HTMLها با **Print → Save as PDF** مرورگر ساخته می‌شوند (A4؛ نقشهٔ فیزیکی A4 landscape). بعد از هر تغییر، HTML مربوط را دوباره تولید و سپس PDF را از همان فایل چاپ کن.
+Existing PDFs are created from these HTMLs with **Print → Save as PDF** browser (A4; A4 landscape physical wiring layout). After each change, regenerate the corresponding HTML and then print the PDF from the same file.
 
-## مشخصات کلیدی
+## Key specifications
 
-- **دقت زمان:** کریستال ۳۲٫۷۶۸ kHz؛ خطای تقسیم صفر (تقسیم دیجیتال خالص). خطای نهایی = خطای کریستال (معمولاً ±۲۰ ppm ≈ ۱٫۷ ثانیه در روز).
-- **ریست خودکار روشن‌شدن (POR):** ≈۰٫۸۷ ثانیه → نمایش `00:00:00`؛ اولین تیک معتبر در ≈۱٫۸۷ ثانیه.
-- **۵ کلید دیبانس‌شده** (RC + اشمیت تریگر CD4093): SET، HOUR+، MIN+، SEC RESET، MASTER RESET.
-- **U1:** CD4060B در پکیج **DIP-16** (روی سوکت)؛ هم‌راستا با بقیهٔ ICهای دیپ.
-- **نمایش:** SC52-11EWA کاتد مشترک + ۴۲ مقاومت ۴۷۰ Ω (≈۱٫۵ mA per segment؛ typ ≈۴۵ mA، worst ≈۷۸ mA)؛ کولن با ترانزیستور 2N3904 و دو LED.
-- **مصرف تخمینی:** typ ≈۴۵ mA و worst ≈۷۸ mA در ۵ V (بسته به تعداد سگمنت‌های روشن).
+- ** time accuracy: ** crystal 32.768 kHz; Zero division error (pure digital division). Final error = crystal error (typically ±20 ppm ≈ 1.7 seconds per day).
+- **Auto Power On Reset (POR):** ≈0.87 seconds → display `00:00:00`; First valid tick in ≈1.87 seconds.
+- **5 debounced keys** (RC + Schmitt trigger CD4093): SET, HOUR+, MIN+, SEC RESET, MASTER RESET.
+- **U1:** CD4060B in package **DIP-16** (on socket); In line with the rest of the dip ICs.
+- **display:** SC52-11EWA common cathode + 42 resistors 470 Ω (≈1.5 mA per segment; typ ≈45 mA, worst ≈78 mA); Colon with 2N3904 transistor and two LEDs.
+- **Estimated consumption:** typ ≈45 mA and worst ≈78 mA at 5 V (depending on the number of lit segments).
 
 </div>

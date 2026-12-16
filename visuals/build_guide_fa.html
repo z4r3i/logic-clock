@@ -10,7 +10,7 @@ h1{font-size:20px;margin:0 0 4px}h2{font-size:16px;color:var(--acc);margin:26px 
 h3{font-size:13px;color:var(--acc);margin:16px 0 6px}.muted{color:var(--mut)}.mono{font-family:Consolas,monospace;direction:ltr;unicode-bidi:embed;display:inline-block}
 .sub{color:var(--mut);font-size:12px}
 table{border-collapse:collapse;width:100%;font-size:11.5px;margin:6px 0}
-th,td{border:1px solid var(--line);padding:5px 7px;text-align:right;vertical-align:top}
+th,td{border:1px solid var(--line);padding:5px 7px;text-align:start;vertical-align:top}
 th{background:var(--panel);color:var(--mut);font-weight:normal}
 .wchip{display:inline-block;padding:1px 8px;border-radius:10px;border:1px solid var(--wc);color:var(--wc);font:11px Consolas,monospace;direction:ltr}
 .pins,.desc{direction:ltr;text-align:left;font-family:Consolas,monospace;font-size:10.5px}
@@ -24,11 +24,288 @@ th{background:var(--panel);color:var(--mut);font-weight:normal}
 .chip{border:1px solid #3a4657;background:#1b2530;border-radius:5px;padding:2px 8px;font:10.5px Consolas,monospace;direction:ltr;unicode-bidi:embed;color:#dbe4ee}
 .box{border:1px solid #5a4a1a;background:#241f16;border-radius:8px;padding:10px 14px;margin:12px 0;font-size:12px;color:#e2c797}
 .box b{color:#ffe1a6}
-ol,ul{padding-right:20px}li{margin:4px 0}
+ol,ul{padding-inline-start:20px}li{margin:4px 0}
 .legend{display:flex;gap:10px;flex-wrap:wrap;font-size:11px;color:var(--mut);margin:8px 0}
 .legend span{display:inline-flex;align-items:center;gap:5px}.legend i{width:12px;height:12px;border-radius:3px;display:inline-block}
 @media print{body{background:#fff;color:#111}.wrap{max-width:none;padding:0}h2,h3{color:#0b5394}.muted{color:#555}th{background:#eee;color:#333}td,th{border-color:#bbb}.rcard,.place,.box{background:#fafafa;border-color:#ccc}.place{break-before:page}.zone{background:transparent;border:0;padding:0;margin:10px 0;break-inside:auto}.zone h4{color:#0b5394}.chips{display:block}.chip{display:inline-block;margin:0 4px 4px 0;background:#e8ecf0;border-color:#999;color:#111}.wchip{color:#000!important;border-color:#666!important}.box{color:#5a4a1a}.box b{color:#7a5a00}}
-</style></head><body><div class="wrap">
+</style><!--LC_I18N_START-->
+<script id="lc-i18n-data">window.__LC_I18N__={"k":["LED قرمز 5mm","POR: R_POR/C_POR/D2 + گیت U15C. هنگام روشن‌شدن RST_GLOBAL باید ~۰٫۸۷s یک باشد سپس صفر.","±۵٪ طلایی","آی‌سی","آی‌سیها و بقیه","اتصالات","از","اسیلاتور","اشمیت NAND (دیبانس/معکوس)","الف) شناسایی قطعات","الکترولیت","الکترولیت‌ها قطبی‌اند: نوار/علامت منفی روی بدنه = پایهٔ منفی (به GND). سرامیک/فیلم غیرقطبی‌اند. کدها: 104=100nF، 105=1µF، 334=0.33µF، 180=18pF.","این راهنما ترتیب و اتصالات را می‌دهد؛ ولتاژ/جریان آنالوگ و پایداری نهایی نیازمند تست روی برد است. ابتدا تغذیه را بساز و تست کن، بعد بلوک‌به‌بلوک جلو برو. همه پایه‌های VCC را به ریل +5V و همه GND را به ریل زمین وصل کن (در جدول‌های نت تکرار نشده‌اند).","ب) نقشه جای‌گذاری (بلوک‌به‌بلوک، به ترتیب مونتاژ)","بنفش","ت) سیم‌کشی کامل نت‌به‌نت","تست کامل: ۵۹→۶۰، ۵۹:۵۹→۱:۰۰، ۲۳:۵۹:۵۹→۰۰:۰۰:۰۰ و SET/ریست.","تعداد","تغذیه","تغذیه: J1→D1→U16 + خازن‌های ورودی/خروجی + C_BULK. بدون بقیه مدار، خروجی U16 را اندازه بگیر: باید ≈۵V باشد.","تقسیم‌کننده+اسیلاتور؛ فقط ۶ پایه وصل می‌شود","توضیح","تولید خودکار از netlist.csv —","ث) ترتیب مونتاژ و تست مرحله‌ای","جای‌گذاری بلوکی همهٔ","جک DC","حالت","حفاظت ورودی / تخلیه POR","خازن","خازن‌ها — کد روی بدنه و قطبیت","خروجی","درایور کولن","دقیقه","دهگان ثانیه","دهگان دقیقه","دهگان ساعت","دو فلیپ‌فلاپ D (÷۲ و SET)","راهنما","راهنمای ساخت و سیم‌کشی مبتدی — ساعت CMOS","راهنمای ساخت و سیم‌کشی — ساعت دیجیتال CMOS (برای مبتدی)","رقم","رقم‌ها U3..U8 + مقاومت‌های سگمنت + نمایشگرها؛ هر رقم ۰..۹ را دستی کلاک بده و الگوی سگمنت را چک کن.","روش","روشن","روشن‌شدن","رگولاتور ۵V","ریست/دیکود","ریل","ریل‌ها: +5V و GND را به همه پایه‌های VCC/VSS ببر (بای‌پس‌ها را کنار هر IC بگذار).","زرد","زمین","زمین (GND)","ساعت","سر","سرامیک NP0/C0G","سرامیک X7R","سرامیک X7R (فیلم هم مجاز)","سگمنت","سیم","شمارنده+درایور ۷سگمنت","غیرقطبی","فقط پایه‌های 16(+5V)، 8(GND)، 12(RST_GLOBAL=U13.3)، 3(Q14=U15.12&13)، 11(XTAL_A)، 10(R_S.2) را وصل کن؛ بقیه باز. پایهٔ ۹ عمداً باز. جهت پایهٔ ۱ و شکاف سوکت را چک کن؛ پل‌قلع به پایهٔ مجاور ممنوع.","فیلم پلی‌استر / سرامیک","قبل از شروع:","قرمز","قطبی (+/−)","قطبیت","قطعات","قطعه","قطعه + سیم‌کشی کامل نت‌به‌نت + کد رنگ مقاومت‌ها و کد خازن‌ها. منبع: netlist.csv همین پروژه.","قطعه،","قهوه‌ای","مرجع فرکانس","مشکی","مقاومت","مقاومت‌ها — کد رنگ ۴ نواری (±۵٪)","مقدار","منبع:","نام","نام/مدل","نت","نت / رنگ سیم","نت قابل سیم‌کشی (به‌جز NC). این راهنما نقشهٔ ساخت است؛ تأیید نهایی سخت‌افزاری نیازمند تست روی برد واقعی است.","نقش","نمایشگر کاتد-مشترک","نوع","هر ردیف = یک نت الکتریکی: همه پایه‌های listed را با سیمِ همان رنگ به هم وصل کن (یک گره). VCC/GND/NC اینجا نیستند؛ VCC و GND را به ریل‌ها ببر (","هر قطعه را در بلوک خودش بگذار. بای‌پس C_BYPn را چسبیده به پایه‌های VDD/VSS آی‌سی U n قرار بده. جهت پایهٔ ۱ هر IC را با نقطه/فرورفتگی بدنه و جدول نت تطبی بده.","همه","همه پایه‌هایی که باید به هم وصل شوند","ورودی","ورودی تغذیه","ورودی ۹–۱۲V","ولتاژ","پ) رنگ سیم پیشنهادی","پایه GND). NC = بدون اتصال.","پایه VCC و","پایه زمان","پایه زمان: 4060 (۶ سیم) + شبکه کریستال + U2 + U15D. با اسیلوسکوپ/مولتی‌متر فرکانس Q14=2Hz و CLK1HZ=1Hz را چک کن.","پایه،","پایهٔ","پایه‌های","پکیج","چهار AND","چهار OR","کاتد","کاتد-مشترک","کد روی بدنه","کری","کریستال","کریستال 32.768kHz","کلاک","کلید","کلید tact 6×6","کلید/حالت","کلیدها + دیبانس؛ هر کلید یک پالس تمیز بدهد.","کولن","کولن Q1 + LEDها؛ با 1Hz چشمک بزند.","کولن چشمک‌زن","گیت‌ها U9..U13 را سیم‌کشی کن؛ ورودی‌های استفاده‌نشده را شناور نگذار (به GND یا VCC طبق نت‌لیست).","یکان ثانیه","یکان دقیقه","یکان ساعت","۱) تغذیه و رگولاتور","۱۰) یکان دقیقه","۱۱) دهگان ثانیه","۱۲) یکان ثانیه","۱۳) کولن چشمک‌زن","۱۴) بای‌پس‌ها (چسبیده به هر IC)","۲) ریست روشن‌شدن","۳) پایه زمان (4060 DIP-16 + کریستال + 4013)","۴) اشمیت تریگرها","۵) گیت‌های دیکود و مسیریابی","۶) کلیدها + دیبانس","۷) دهگان ساعت","۸) یکان ساعت","۹) دهگان دقیقه"],"en":["5mm red LED","POR: R_POR/C_POR/D2 + gate U15C. RST_GLOBAL should be one for ~0.87s then zero when powering up.","±5% gold","IC","ICs and others","Connections","from","Oscillator","Schmitt NAND (debouncing/inverting)","A) identification of parts","Electrolytic","Electrolytes are polar: negative bar/mark on body = negative ground (to GND). Ceramics/films are non-polar. Codes: 104=100nF, 105=1µF, 334=0.33µF, 180=18pF.","This guide provides the arrangements and connections; Analog voltage/current and final stability require on-board testing. Build and test the feed first, then move forward block by block. Connect all VCC pins to the +5V rail and all GND pins to the ground rail (not repeated in the net tables).","b) Placement schematic (block by block, in assembly order)","purple","t) complete net-to-net wiring","Full test: 59→60, 59:59→1:00, 23:59:59→00:00:00 and SET/RESET.","quantity","power supply","Power supply: J1→D1→U16 + input/output capacitors + C_BULK. Without the rest of the circuit, measure the output of U16: it should be ≈5V.","divider+oscillator; Only 6 pins are connected","explanation","Automatic generation of netlist.csv —","(e) The order of assembly and step-by-step testing","Block placement of all","DC jack","mode","POR input/output protection","capacitor","Capacitors — code on body and polarity","output","colon driver","minute","seconds tens","minutes tens","hours tens","Two D flip-flops (÷2 and SET)","guide","A Beginner's Guide to Building and Wiring - CMOS Clock","Building and Wiring Guide - CMOS Digital Clock (For Beginners)","Digit","Digits U3..U8 + segment resistors + displays; Clock each digit 0..9 manually and check the segment pattern.","method","on","light up","5V regulator","reset/decode","rail","Rails: Take +5V and GND to all VCC/VSS pins (leave bypasses next to each IC).","yellow","ground","ground (GND)","hour","end","Ceramic NP0/C0G","Ceramic X7R","Ceramic X7R (film is also allowed)","Segment","wire","7-segment counter + driver","non-polarized","Just connect pins 16(+5V), 8(GND), 12(RST_GLOBAL=U13.3), 3(Q14=U15.12&13), 11(XTAL_A), 10(R_S.2); The rest are open. Pin 9 is intentionally open. Check the direction of pin 1 and the gap of the socket; It is forbidden to bridge the castle to the adjacent pin.","Polyester/ceramic film","Before you start:","red","polarized (+/−)","polarity","components","component","component + complete net-to-net wiring + color code of resistors and code of capacitors. Source: netlist.csv of the same project.","component,","brown","Frequency reference","black","resistor","Resistors — 4-bar color code (±5%)","value","Source:","name","Name/Model","net","net/string color","Net can be wired (except NC). This guide is the construction plan; Final hardware verification requires actual on-board testing.","role","Common cathode display","type","Each row = one electrical net: connect all the listed posts with the same colored wire (a knot). VCC/GND/NC are not here; Take VCC and GND to the rails (","Place each component in its own block. Place the C_BYPn bypass connected to the VDD/VSS pins of the U n IC. Match the pin 1 direction of each IC with body point/recess and net table.","All","All pins to be connected","input","Power input","9-12V input","Voltage","c) Suggested wire color","pin GND). NC = no connection.","VCC pin and","time base","Time base: 4060 (6 wires) + crystal network + U2 + U15D. Check the frequency of Q14=2Hz and CLK1HZ=1Hz with an oscilloscope/multimeter.","pin,","the pin","pins","package","Four ANDs","Four OR","Cathode","common cathode","Code on the body","carry","Crystal","Crystal 32.768kHz","clock","the key","6x6 tact key","key/mode","keys + debouncing; Each key gives a clean pulse.","colon","Colon Q1 + LEDs; flash at 1Hz.","blinking colon","Wire gates U9..U13; Do not leave unused inputs floating (to GND or VCC according to the netlist).","seconds units","minutes units","hours units","1) Nutrition and regulator","10) One minute","11) Tens of seconds","12) One second","13) Flashing colon","14) Bypasses (attached to each IC)","2) Reset power on","3) Time base (4060 DIP-16 + crystal + 4013)","4) Schmitt triggers","5) decoding and routing gates","6) keys + debouncing","7) Tens of hours","8) One hour","9) Tens of minutes"],"ru":["Красный светодиод 5 мм","ПОР: R_POR/C_POR/D2 + вентиль U15C. RST_GLOBAL должен быть равен единице в течение ~0,87 с, а затем нулю при включении питания.","±5% золота","IC","микросхемы и другие","Соединения","из","Осциллятор","Шмитт NAND (антидребезг/инверсия)","А) идентификация деталей","Электролит","Электролиты полярны: отрицательная полоска/метка на корпусе = отрицательное заземление (к GND). Керамика/пленки неполярны. Коды: 104=100нФ, 105=1мкФ, 334=0,33мкФ, 180=18пФ.","В этом руководстве описаны механизмы и соединения; Аналоговое напряжение/ток и конечная стабильность требуют встроенного тестирования. Сначала создайте и протестируйте канал, а затем продвигайтесь вперед блок за блоком. Подключите все контакты VCC к шине +5 В, а все контакты GND — к шине заземления (не повторяется в таблицах цепей).","б) Схема размещения (поблочно, в порядке сборки)","фиолетовый","t) полная проводка между сетями","Полный тест: 59→60, 59:59→1:00, 23:59:59→00:00:00 и УСТАНОВКА/СБРОС.","количество","питание","Источник питания: J1→D1→U16 + входные/выходные конденсаторы + C_BULK. Без остальной схемы измерьте выход U16: он должен быть ≈5В.","делитель+осциллятор; Подключено всего 6 контактов.","объяснение","Автоматическое создание netlist.csv —","(д) Порядок сборки и поэтапное тестирование","Блочное размещение всех","разъем постоянного тока","режим","Защита входа/выхода POR","конденсатор","Конденсаторы — код на корпусе и полярность","выход","драйвер двоеточия","минута","десятки секунд","десятки минут","десятки часов","Два D-триггера (÷2 и SET)","руководство","Руководство для начинающих по сборке и подключению — часы CMOS","Руководство по сборке и подключению — цифровые часы CMOS (для начинающих)","цифра","Цифры U3..U8 + сегментные резисторы + индикаторы; Тактируйте каждую цифру 0..9 вручную и проверьте структуру сегмента.","метод","вкл","зажечься","Стабилизатор 5 В","сброс/декодирование","рельс","Направляющие: подсоедините +5 В и GND ко всем контактам VCC/VSS (оставьте обходные пути рядом с каждой микросхемой).","желтый","земля","земля (ЗЕМЛЯ)","час","конец","Керамика NP0/C0G","Керамический X7R","Керамика X7R (допускается использование пленки)","Сегмент","проволока","7-сегментный счетчик + драйвер","неполярный","Просто подключите контакты 16(+5В), 8(GND), 12(RST_GLOBAL=U13.3), 3(Q14=U15.12&13), 11(XTAL_A), 10(R_S.2); Остальные открыты. Вывод 9 намеренно открыта. Проверьте направление контакта 1 и зазор гнезда; Запрещено мостить замок на соседнюю вывод.","Полиэстер/керамическая пленка","Прежде чем начать:","красный","полярный (+/−)","полярность","компоненты","компонент","Деталь + полная межсетевая проводка + цветовая маркировка резисторов и код конденсаторов. Источник: netlist.csv того же проекта.","компонент,","коричневый","Задание частоты","черный","сопротивление","Резисторы — 4-х штриховый цветовой код (±5%)","значение","Источник:","название","Имя/Модель","цепь","Цвет ноты/строки","Сеть может быть проводной (кроме NC). Это руководство представляет собой план строительства; Окончательная проверка оборудования требует фактического встроенного тестирования.","роль","Дисплей с общим катодом","тип","Каждый ряд = одна электрическая нота: соедините все перечисленные столбики проводом одного цвета (узлом). VCC/GND/NC здесь нет; Подведите VCC и GND к рельсам (","Поместите каждую часть в отдельный блок. Подключите байпас C_BYPn к контактам VDD/VSS микросхемы U n. Совместите направление выводы 1 каждой микросхемы с точкой/выемкой корпуса и таблицей цепи.","Все","Все выводы для подключения","вход","Вход питания","Вход 9-12 В","Напряжение","в) Рекомендуемый цвет провода","контакт GND). НЗ = нет соединения.","Вывод VCC и","временная база","Развертка: 4060 (6 проводов) + кристаллическая сеть + U2 + U15D. Проверьте частоту Q14=2Гц и CLK1HZ=1Гц с помощью осциллографа/мультиметра.","вывод,","вывод","выводы","упаковка","Четыре И","Четыре ИЛИ","Катод","общий катод","Код на корпусе","перенос","Кристалл","Кристалл 32,768 кГц","такт","ключ","тактовый ключ 6x6","клавиша/режим","ключи+антидребезг; Каждая клавиша дает чистый пульс.","двоеточие","Двоеточие Q1 + светодиоды; мигает с частотой 1 Гц.","мигающее двоеточие","Проволочные вентиль У9..У13; Не оставляйте неиспользуемые входы плавающими (к GND или VCC в соответствии со списком соединений).","единицы секунд","единицы минут","единицы часов","1) Питание и регулятор","10) Одна минута","11) Десятки секунд","12) Одна секунда","13) Мигающее двоеточие","14) Байпасы (подключаются к каждой микросхеме)","2) Сброс включения питания","3) Развертка времени (4060 ДИП-16 + кристалл + 4013)","4) Триггеры Шмитта","5) декодирование и маршрутизация вентилей","6) ключи+антидребезг","7) Десятки часов","8) Один час","9) Десятки минут"],"dk":["1 = set mode","1 = set mode (U2 Q2)","BTN_HOUR AND SET_MODE","BTN_MIN AND SET_MODE","CLK1HZ gated by nSET_MODE -> SU clock","D6_MT OR HOUR_GATE -> HU clock","D6_ST OR MIN_GATE -> MU clock","HT = 2 decode","HT a AND d","HT segment a (IC pin)","HT segment a (display side of 470R)","HT segment b (IC pin)","HT segment b (display side of 470R)","HT segment c (IC pin)","HT segment c (display side of 470R)","HT segment d (IC pin)","HT segment d (display side of 470R)","HT segment e (IC pin)","HT segment e (display side of 470R)","HT segment f (IC pin)","HT segment f (display side of 470R)","HT segment g (IC pin)","HT segment g (display side of 470R)","HU = 4 decode","HU c AND f","HU carry -> HT clock","HU segment a (IC pin)","HU segment a (display side of 470R)","HU segment b (IC pin)","HU segment b (display side of 470R)","HU segment c (IC pin)","HU segment c (display side of 470R)","HU segment d (IC pin)","HU segment d (display side of 470R)","HU segment e (IC pin)","HU segment e (display side of 470R)","HU segment f (IC pin)","HU segment f (display side of 470R)","HU segment g (IC pin)","HU segment g (display side of 470R)","LED1 anode via 1k","LED2 anode via 1k","MT e AND f","MT segment a (IC pin)","MT segment a (display side of 470R)","MT segment b (IC pin)","MT segment b (display side of 470R)","MT segment c (IC pin)","MT segment c (display side of 470R)","MT segment d (IC pin)","MT segment d (display side of 470R)","MT segment e (IC pin)","MT segment e (display side of 470R)","MT segment f (IC pin)","MT segment f (display side of 470R)","MT segment g (IC pin)","MT segment g (display side of 470R)","MU carry -> MT clock","MU segment a (IC pin)","MU segment a (display side of 470R)","MU segment b (IC pin)","MU segment b (display side of 470R)","MU segment c (IC pin)","MU segment c (display side of 470R)","MU segment d (IC pin)","MU segment d (display side of 470R)","MU segment e (IC pin)","MU segment e (display side of 470R)","MU segment f (IC pin)","MU segment f (display side of 470R)","MU segment g (IC pin)","MU segment g (display side of 470R)","POR OR master reset; resets divider, FFs, SU, MU","POR pulse active HIGH ~0.87s","Q1 base via 10k","RST_GLOBAL OR BTN_SECRST -> SU reset","RST_GLOBAL OR D24 -> HU+HT reset","RST_GLOBAL OR D6_MT -> MT reset","RST_SEC OR D6_ST -> ST reset","ST e AND f","ST segment a (IC pin)","ST segment a (display side of 470R)","ST segment b (IC pin)","ST segment b (display side of 470R)","ST segment c (IC pin)","ST segment c (display side of 470R)","ST segment d (IC pin)","ST segment d (display side of 470R)","ST segment e (IC pin)","ST segment e (display side of 470R)","ST segment f (IC pin)","ST segment f (display side of 470R)","ST segment g (IC pin)","ST segment g (display side of 470R)","SU carry (1/10 Hz) -> ST clock","SU segment a (IC pin)","SU segment a (display side of 470R)","SU segment b (IC pin)","SU segment b (display side of 470R)","SU segment c (IC pin)","SU segment c (display side of 470R)","SU segment d (IC pin)","SU segment d (display side of 470R)","SU segment e (IC pin)","SU segment e (display side of 470R)","SU segment f (IC pin)","SU segment f (display side of 470R)","SU segment g (IC pin)","SU segment g (display side of 470R)","U1 Q14 = 2Hz","U1 pin 10 to Rs (osc feedback)","U2 Q1/ tied to D1 (toggle)","U2 Q2/ tied to D2 (toggle)","active HIGH","after reverse-protection diode D1, regulator input","colon LED cathodes","colon LED cathodes = Q1 collector","crystal node A = U1 pin 11 (osc in)","crystal node B = C2/Rc/Rs junction","debounced HOUR+ pulse","debounced MIN+ pulse","debounced SET pulse (active HIGH)","debounced master-reset pulse","debounced seconds-zero pulse","exact 1Hz, first rising edge t=1.000s after reset release","hour = 24 decode (HT2 AND HU4); reset pulse","inverted Q14 (U15/4) = clock of divide-by-2 FF","inverted SET_MODE","minutes-tens = 6 decode (e.f.g); reset+carry pulse","power-on reset RC node (LOW at power-up)","raw 9-12V input at connector","raw HOUR+ node","raw MASTER RESET node","raw MIN+ node","raw SEC RESET node","raw SET node (pull-up + cap, LOW while pressed)","seconds-tens = 6 decode (e.f.g); reset+carry pulse"],"dfa":["1 = حالت تنظیم","1 = حالت تنظیم (U2 Q2)","ANDِ BTN_HOUR و SET_MODE","ANDِ BTN_MIN و SET_MODE","CLK1HZ با گیت nSET_MODE → کلاک SU","D6_MT OR HOUR_GATE → کلاک HU","D6_ST OR MIN_GATE → کلاک MU","دیکد HT = 2","HT: a AND d","سگمنت a در HT (پایهٔ آی‌سی)","سگمنت a در HT (سمت نمایشگر مقاومت 470R)","سگمنت b در HT (پایهٔ آی‌سی)","سگمنت b در HT (سمت نمایشگر مقاومت 470R)","سگمنت c در HT (پایهٔ آی‌سی)","سگمنت c در HT (سمت نمایشگر مقاومت 470R)","سگمنت d در HT (پایهٔ آی‌سی)","سگمنت d در HT (سمت نمایشگر مقاومت 470R)","سگمنت e در HT (پایهٔ آی‌سی)","سگمنت e در HT (سمت نمایشگر مقاومت 470R)","سگمنت f در HT (پایهٔ آی‌سی)","سگمنت f در HT (سمت نمایشگر مقاومت 470R)","سگمنت g در HT (پایهٔ آی‌سی)","سگمنت g در HT (سمت نمایشگر مقاومت 470R)","دیکد HU = 4","HU: c AND f","کری HU → کلاک HT","سگمنت a در HU (پایهٔ آی‌سی)","سگمنت a در HU (سمت نمایشگر مقاومت 470R)","سگمنت b در HU (پایهٔ آی‌سی)","سگمنت b در HU (سمت نمایشگر مقاومت 470R)","سگمنت c در HU (پایهٔ آی‌سی)","سگمنت c در HU (سمت نمایشگر مقاومت 470R)","سگمنت d در HU (پایهٔ آی‌سی)","سگمنت d در HU (سمت نمایشگر مقاومت 470R)","سگمنت e در HU (پایهٔ آی‌سی)","سگمنت e در HU (سمت نمایشگر مقاومت 470R)","سگمنت f در HU (پایهٔ آی‌سی)","سگمنت f در HU (سمت نمایشگر مقاومت 470R)","سگمنت g در HU (پایهٔ آی‌سی)","سگمنت g در HU (سمت نمایشگر مقاومت 470R)","آند LED1 (از طریق 1k)","آند LED2 (از طریق 1k)","MT: e AND f","سگمنت a در MT (پایهٔ آی‌سی)","سگمنت a در MT (سمت نمایشگر مقاومت 470R)","سگمنت b در MT (پایهٔ آی‌سی)","سگمنت b در MT (سمت نمایشگر مقاومت 470R)","سگمنت c در MT (پایهٔ آی‌سی)","سگمنت c در MT (سمت نمایشگر مقاومت 470R)","سگمنت d در MT (پایهٔ آی‌سی)","سگمنت d در MT (سمت نمایشگر مقاومت 470R)","سگمنت e در MT (پایهٔ آی‌سی)","سگمنت e در MT (سمت نمایشگر مقاومت 470R)","سگمنت f در MT (پایهٔ آی‌سی)","سگمنت f در MT (سمت نمایشگر مقاومت 470R)","سگمنت g در MT (پایهٔ آی‌سی)","سگمنت g در MT (سمت نمایشگر مقاومت 470R)","کری MU → کلاک MT","سگمنت a در MU (پایهٔ آی‌سی)","سگمنت a در MU (سمت نمایشگر مقاومت 470R)","سگمنت b در MU (پایهٔ آی‌سی)","سگمنت b در MU (سمت نمایشگر مقاومت 470R)","سگمنت c در MU (پایهٔ آی‌سی)","سگمنت c در MU (سمت نمایشگر مقاومت 470R)","سگمنت d در MU (پایهٔ آی‌سی)","سگمنت d در MU (سمت نمایشگر مقاومت 470R)","سگمنت e در MU (پایهٔ آی‌سی)","سگمنت e در MU (سمت نمایشگر مقاومت 470R)","سگمنت f در MU (پایهٔ آی‌سی)","سگمنت f در MU (سمت نمایشگر مقاومت 470R)","سگمنت g در MU (پایهٔ آی‌سی)","سگمنت g در MU (سمت نمایشگر مقاومت 470R)","ORِ POR و ریست اصلی؛ تقسیم‌کننده، فلیپ‌فلاپ‌ها، SU و MU را ریست می‌کند","پالس POR فعال HIGH، حدود 0.87 ثانیه","بیس Q1 از طریق 10k","RST_GLOBAL OR BTN_SECRST → ریست SU","RST_GLOBAL OR D24 → ریست HU+HT","RST_GLOBAL OR D6_MT → ریست MT","RST_SEC OR D6_ST → ریست ST","ST: e AND f","سگمنت a در ST (پایهٔ آی‌سی)","سگمنت a در ST (سمت نمایشگر مقاومت 470R)","سگمنت b در ST (پایهٔ آی‌سی)","سگمنت b در ST (سمت نمایشگر مقاومت 470R)","سگمنت c در ST (پایهٔ آی‌سی)","سگمنت c در ST (سمت نمایشگر مقاومت 470R)","سگمنت d در ST (پایهٔ آی‌سی)","سگمنت d در ST (سمت نمایشگر مقاومت 470R)","سگمنت e در ST (پایهٔ آی‌سی)","سگمنت e در ST (سمت نمایشگر مقاومت 470R)","سگمنت f در ST (پایهٔ آی‌سی)","سگمنت f در ST (سمت نمایشگر مقاومت 470R)","سگمنت g در ST (پایهٔ آی‌سی)","سگمنت g در ST (سمت نمایشگر مقاومت 470R)","کری SU (1/10 Hz) → کلاک ST","سگمنت a در SU (پایهٔ آی‌سی)","سگمنت a در SU (سمت نمایشگر مقاومت 470R)","سگمنت b در SU (پایهٔ آی‌سی)","سگمنت b در SU (سمت نمایشگر مقاومت 470R)","سگمنت c در SU (پایهٔ آی‌سی)","سگمنت c در SU (سمت نمایشگر مقاومت 470R)","سگمنت d در SU (پایهٔ آی‌سی)","سگمنت d در SU (سمت نمایشگر مقاومت 470R)","سگمنت e در SU (پایهٔ آی‌سی)","سگمنت e در SU (سمت نمایشگر مقاومت 470R)","سگمنت f در SU (پایهٔ آی‌سی)","سگمنت f در SU (سمت نمایشگر مقاومت 470R)","سگمنت g در SU (پایهٔ آی‌سی)","سگمنت g در SU (سمت نمایشگر مقاومت 470R)","U1 Q14 = 2Hz","پایهٔ 10 U1 به Rs (بازخورد اسیلاتور)","Q1/ در U2 به D1 وصل شده (تیگل)","Q2/ در U2 به D2 وصل شده (تیگل)","فعال HIGH","پس از دیود محافظت معکوس D1، ورودی رگولاتور","کاتدهای LED کولن","کاتدهای LED کولن = کلکتور Q1","گرهٔ کریستال A = پایهٔ 11 U1 (ورودی اسیلاتور)","گرهٔ کریستال B = اتصال C2/Rc/Rs","پالس دیبانس‌شدهٔ HOUR+","پالس دیبانس‌شدهٔ MIN+","پالس دیبانس‌شدهٔ SET (فعال HIGH)","پالس دیبانس‌شدهٔ ریست اصلی","پالس دیبانس‌شدهٔ صفرکردن ثانیه‌ها","1Hz دقیق، اولین لبهٔ بالارونده t=1.000s پس از آزادسازی ریست","ساعت = دیکد 24 (HT2 AND HU4)؛ پالس ریست","Q14 معکوس (U15/4) = کلاک فلیپ‌فلاپ تقسیم بر 2","SET_MODE معکوس","دهگان دقیقه = دیکد 6 (e.f.g)؛ پالس ریست+کری","گرهٔ RC ریست روشن‌شدن (در زمان روشن شدن LOW)","ورودی خام 9-12V در کانکتور","گرهٔ خام HOUR+","گرهٔ خام MASTER RESET","گرهٔ خام MIN+","گرهٔ خام SEC RESET","گرهٔ خام SET (پول‌آپ + خازن، هنگام فشار LOW)","دهگان ثانیه = دیکد 6 (e.f.g)؛ پالس ریست+کری"],"dru":["1 = режим настройки","1 = режим настройки (U2 Q2)","BTN_HOUR И SET_MODE","BTN_MIN И SET_MODE","CLK1HZ, управляемый nSET_MODE → такт SU","D6_MT ИЛИ HOUR_GATE → такт HU","D6_ST ИЛИ MIN_GATE → такт MU","декодер HT = 2","HT: a И d","сегмент a в HT (вывод ИС)","сегмент a в HT (сторона индикатора резистора 470R)","сегмент b в HT (вывод ИС)","сегмент b в HT (сторона индикатора резистора 470R)","сегмент c в HT (вывод ИС)","сегмент c в HT (сторона индикатора резистора 470R)","сегмент d в HT (вывод ИС)","сегмент d в HT (сторона индикатора резистора 470R)","сегмент e в HT (вывод ИС)","сегмент e в HT (сторона индикатора резистора 470R)","сегмент f в HT (вывод ИС)","сегмент f в HT (сторона индикатора резистора 470R)","сегмент g в HT (вывод ИС)","сегмент g в HT (сторона индикатора резистора 470R)","декодер HU = 4","HU: c И f","перенос HU → такт HT","сегмент a в HU (вывод ИС)","сегмент a в HU (сторона индикатора резистора 470R)","сегмент b в HU (вывод ИС)","сегмент b в HU (сторона индикатора резистора 470R)","сегмент c в HU (вывод ИС)","сегмент c в HU (сторона индикатора резистора 470R)","сегмент d в HU (вывод ИС)","сегмент d в HU (сторона индикатора резистора 470R)","сегмент e в HU (вывод ИС)","сегмент e в HU (сторона индикатора резистора 470R)","сегмент f в HU (вывод ИС)","сегмент f в HU (сторона индикатора резистора 470R)","сегмент g в HU (вывод ИС)","сегмент g в HU (сторона индикатора резистора 470R)","анод LED1 (через 1 кОм)","анод LED2 (через 1 кОм)","MT: e И f","сегмент a в MT (вывод ИС)","сегмент a в MT (сторона индикатора резистора 470R)","сегмент b в MT (вывод ИС)","сегмент b в MT (сторона индикатора резистора 470R)","сегмент c в MT (вывод ИС)","сегмент c в MT (сторона индикатора резистора 470R)","сегмент d в MT (вывод ИС)","сегмент d в MT (сторона индикатора резистора 470R)","сегмент e в MT (вывод ИС)","сегмент e в MT (сторона индикатора резистора 470R)","сегмент f в MT (вывод ИС)","сегмент f в MT (сторона индикатора резистора 470R)","сегмент g в MT (вывод ИС)","сегмент g в MT (сторона индикатора резистора 470R)","перенос MU → такт MT","сегмент a в MU (вывод ИС)","сегмент a в MU (сторона индикатора резистора 470R)","сегмент b в MU (вывод ИС)","сегмент b в MU (сторона индикатора резистора 470R)","сегмент c в MU (вывод ИС)","сегмент c в MU (сторона индикатора резистора 470R)","сегмент d в MU (вывод ИС)","сегмент d в MU (сторона индикатора резистора 470R)","сегмент e в MU (вывод ИС)","сегмент e в MU (сторона индикатора резистора 470R)","сегмент f в MU (вывод ИС)","сегмент f в MU (сторона индикатора резистора 470R)","сегмент g в MU (вывод ИС)","сегмент g в MU (сторона индикатора резистора 470R)","POR ИЛИ общий сброс; сбрасывает делитель, триггеры, SU, MU","импульс POR активный HIGH, около 0,87 с","база Q1 через 10 кОм","RST_GLOBAL ИЛИ BTN_SECRST → сброс SU","RST_GLOBAL ИЛИ D24 → сброс HU+HT","RST_GLOBAL ИЛИ D6_MT → сброс MT","RST_SEC ИЛИ D6_ST → сброс ST","ST: e И f","сегмент a в ST (вывод ИС)","сегмент a в ST (сторона индикатора резистора 470R)","сегмент b в ST (вывод ИС)","сегмент b в ST (сторона индикатора резистора 470R)","сегмент c в ST (вывод ИС)","сегмент c в ST (сторона индикатора резистора 470R)","сегмент d в ST (вывод ИС)","сегмент d в ST (сторона индикатора резистора 470R)","сегмент e в ST (вывод ИС)","сегмент e в ST (сторона индикатора резистора 470R)","сегмент f в ST (вывод ИС)","сегмент f в ST (сторона индикатора резистора 470R)","сегмент g в ST (вывод ИС)","сегмент g в ST (сторона индикатора резистора 470R)","перенос SU (1/10 Гц) → такт ST","сегмент a в SU (вывод ИС)","сегмент a в SU (сторона индикатора резистора 470R)","сегмент b в SU (вывод ИС)","сегмент b в SU (сторона индикатора резистора 470R)","сегмент c в SU (вывод ИС)","сегмент c в SU (сторона индикатора резистора 470R)","сегмент d в SU (вывод ИС)","сегмент d в SU (сторона индикатора резистора 470R)","сегмент e в SU (вывод ИС)","сегмент e в SU (сторона индикатора резистора 470R)","сегмент f в SU (вывод ИС)","сегмент f в SU (сторона индикатора резистора 470R)","сегмент g в SU (вывод ИС)","сегмент g в SU (сторона индикатора резистора 470R)","U1 Q14 = 2 Гц","вывод 10 U1 к Rs (обратная связь генератора)","Q1/ в U2 соединён с D1 (триггер)","Q2/ в U2 соединён с D2 (триггер)","активный HIGH","после диода защиты от обратной полярности D1, вход стабилизатора","катоды светодиодов двоеточия","катоды светодиодов двоеточия = коллектор Q1","узел кристалла A = вывод 11 U1 (вход генератора)","узел кристалла B = соединение C2/Rc/Rs","антидребезговый импульс HOUR+","антидребезговый импульс MIN+","антидребезговый импульс SET (активный HIGH)","антидребезговый импульс общего сброса","антидребезговый импульс сброса секунд","точный 1 Гц, первый фронт t=1,000 с после снятия сброса","час = декодер 24 (HT2 И HU4); импульс сброса","инверсный Q14 (U15/4) = такт триггера делителя на 2","инверсный SET_MODE","десятки минут = декодер 6 (e.f.g); импульс сброса+переноса","RC-узел сброса при включении (LOW при включении)","сырой вход 9–12 В на разъёме","сырой узел HOUR+","сырой узел MASTER RESET","сырой узел MIN+","сырой узел SEC RESET","сырой узел SET (подтяжка + конденсатор, LOW при нажатии)","десятки секунд = декодер 6 (e.f.g); импульс сброса+переноса"]};</script>
+<script id="lc-i18n-runtime">
+/* logic-clock trilingual runtime (English / Russian / Persian) — inlined into standalone pages. */
+(function () {
+  'use strict';
+  var DATA = window.__LC_I18N__ || {};
+  var STORE_KEY = 'logic-clock-lang';
+  var LANGS = ['en', 'ru', 'fa'];
+  var lang = 'en';
+
+  function readInitialLang() {
+    var q = null;
+    try { q = new URLSearchParams(location.search).get('lang'); } catch (e) {}
+    if (q && LANGS.indexOf(q) >= 0) {
+      try { localStorage.setItem(STORE_KEY, q); } catch (e) {}
+      return q;
+    }
+    try {
+      var saved = localStorage.getItem(STORE_KEY);
+      if (saved && LANGS.indexOf(saved) >= 0) return saved;
+    } catch (e) {}
+    return 'en';
+  }
+  lang = readInitialLang();
+  try { localStorage.setItem(STORE_KEY, lang); } catch (e) {}
+
+  var root = document.documentElement;
+  root.lang = lang;
+  root.dir = lang === 'fa' ? 'rtl' : 'ltr';
+  root.setAttribute('data-lang', lang);
+
+  function escRe(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+  function isFaChar(ch) { return !!ch && /[\u0600-\u06FF\u200c]/.test(ch); }
+  function isWordChar(ch) { return !!ch && /[A-Za-z0-9_]/.test(ch); }
+  function asciiDigits(s) {
+    return s.replace(/[\u06F0-\u06F9\u0660-\u0669]/g, function (c) {
+      var code = c.charCodeAt(0);
+      return String(code >= 0x06F0 ? code - 0x06F0 : code - 0x0660);
+    });
+  }
+  // Arabic punctuation / separators -> ASCII for EN/RU output.
+  function normalizePunct(s) {
+    return s
+      .replace(/\u060C/g, ',')    // Arabic comma
+      .replace(/\u061B/g, ';')    // Arabic semicolon
+      .replace(/\u066A/g, '%')    // Arabic percent
+      .replace(/\u066C/g, ',')    // Arabic thousands separator
+      .replace(/\u066B/g, '.')    // Arabic decimal separator
+      .replace(/\u061F/g, '?');   // Arabic question mark
+  }
+
+  function makeReplacer(keys, values) {
+    if (!keys || !keys.length) return null;
+    var map = Object.create(null);
+    var entries = [];
+    for (var i = 0; i < keys.length; i++) {
+      var raw = keys[i], val = values[i];
+      if (!raw || !val) continue;
+      var k = raw.replace(/\s+/g, ' ').trim();
+      if (!k) continue;
+      if (map[k] !== undefined) continue;
+      map[k] = val;
+      entries.push(k);
+    }
+    if (!entries.length) return null;
+    entries.sort(function (a, b) { return b.length - a.length; });
+    var tokens = entries.map(function (k) {
+      var body = k.split(' ').map(escRe).join('\\s+');
+      var first = k.charAt(0), last = k.charAt(k.length - 1);
+      var pre = '', post = '';
+      if (isFaChar(first)) pre = '(?<![\\u0600-\\u06FF\\u200c])';
+      else if (isWordChar(first)) pre = '(?<![A-Za-z0-9_])';
+      if (isFaChar(last)) post = '(?![\\u0600-\\u06FF\\u200c])';
+      else if (isWordChar(last)) post = '(?![A-Za-z0-9_])';
+      return pre + body + post;
+    });
+    var re = new RegExp(tokens.join('|'), 'g');
+    return function (str) {
+      return str.replace(re, function (m) {
+        var k = m.replace(/\s+/g, ' ').trim();
+        var v = map[k];
+        return v === undefined ? m : v;
+      });
+    };
+  }
+
+  var fa2en = makeReplacer(DATA.k, DATA.en);
+  var fa2ru = makeReplacer(DATA.k, DATA.ru);
+  var en2fa = makeReplacer(DATA.dk, DATA.dfa);
+  var en2ru = makeReplacer(DATA.dk, DATA.dru);
+
+  var cache = Object.create(null);
+  var cacheSize = 0;
+  function translateString(s) {
+    if (typeof s !== 'string' || !s) return s;
+    var hit = cache[s];
+    if (hit !== undefined) return hit;
+    var out = s;
+    if (lang === 'fa') {
+      if (en2fa && /[A-Za-z]/.test(out)) out = en2fa(out);
+    } else if (lang === 'ru') {
+      if (en2ru && /[A-Za-z]/.test(out)) out = en2ru(out);
+      if (fa2ru && /[\u0600-\u06FF]/.test(out)) out = fa2ru(out);
+      out = asciiDigits(out);
+      out = normalizePunct(out);
+    } else {
+      if (fa2en && /[\u0600-\u06FF]/.test(out)) out = fa2en(out);
+      out = asciiDigits(out);
+      out = normalizePunct(out);
+    }
+    if (cacheSize > 6000) { cache = Object.create(null); cacheSize = 0; }
+    cache[s] = out; cacheSize++;
+    return out;
+  }
+
+  var ATTRS = ['title', 'placeholder', 'aria-label', 'alt'];
+  var SKIP_TAGS = { SCRIPT: 1, STYLE: 1, NOSCRIPT: 1 };
+
+  function mapHref(href) {
+    if (!href) return href;
+    var m = /^([^#?]*)(.*)$/.exec(href);
+    if (!m) return href;
+    var base = m[1], rest = m[2], out = base;
+    if (lang === 'en' || lang === 'ru') {
+      out = out.replace(/(^|\/)docs\/design_fa\.md$/, '$1docs/design_' + lang + '.md');
+      out = out.replace(/(^|\/)ring_vs_cmos_fa\.md$/, '$1ring_vs_cmos_' + lang + '.md');
+    }
+    if (lang === 'ru' || lang === 'fa') {
+      out = out.replace(/(^|\/)transistor-clock\/README\.md$/, '$1transistor-clock/README.' + lang + '.md');
+    }
+    if (lang === 'en' || lang === 'ru') {
+      out = out.replace(/(_fa)(\.pdf)$/, '_' + lang + '$2');
+      out = out.replace(/(^|\/)physical_wiring\.pdf$/, '$1physical_wiring_' + lang + '.pdf');
+    }
+    return out === base ? href : out + rest;
+  }
+
+  function translateTextNode(node) {
+    var s = node.nodeValue;
+    if (!s) return;
+    var t = translateString(s);
+    if (t !== s) node.nodeValue = t;
+  }
+
+  function translateAttrs(el) {
+    for (var i = 0; i < ATTRS.length; i++) {
+      var a = ATTRS[i];
+      if (el.hasAttribute && el.hasAttribute(a)) {
+        var v = el.getAttribute(a);
+        var nv = translateString(v);
+        if (nv !== v) el.setAttribute(a, nv);
+      }
+    }
+    if (el.tagName === 'A' && el.hasAttribute('href')) {
+      var h = el.getAttribute('href');
+      var nh = mapHref(h);
+      if (nh !== h) el.setAttribute('href', nh);
+    }
+  }
+
+  function walk(node) {
+    if (!node) return;
+    if (node.nodeType === 3) { translateTextNode(node); return; }
+    if (node.nodeType !== 1) return;
+    if (SKIP_TAGS[node.tagName]) return;
+    if (node.id === 'lc-lang-switch' || node.id === 'lc-i18n-data' || node.id === 'lc-i18n-runtime') return;
+    translateAttrs(node);
+    for (var c = node.firstChild; c; c = c.nextSibling) walk(c);
+  }
+
+  function translatePage() {
+    if (observer) observer.disconnect();
+    walk(document.documentElement);
+    observe();
+  }
+
+  var observer = null;
+  function observe() {
+    if (!observer || !document.documentElement) return;
+    observer.observe(document.documentElement, {
+      childList: true, subtree: true, characterData: true,
+      attributes: true, attributeFilter: ATTRS.concat(['href'])
+    });
+  }
+
+  function startObserver() {
+    if (!window.MutationObserver) return;
+    observer = new MutationObserver(function (muts) {
+      observer.disconnect();
+      try {
+        for (var i = 0; i < muts.length; i++) {
+          var m = muts[i];
+          if (m.type === 'childList') {
+            for (var j = 0; j < m.addedNodes.length; j++) walk(m.addedNodes[j]);
+          } else if (m.type === 'characterData') {
+            translateTextNode(m.target);
+          } else if (m.type === 'attributes') {
+            var el = m.target;
+            if (el.id === 'lc-lang-switch') continue;
+            if (m.attributeName === 'href') {
+              if (el.tagName === 'A') {
+                var h = el.getAttribute('href'), nh = mapHref(h);
+                if (nh !== h) el.setAttribute('href', nh);
+              }
+            } else {
+              var v = el.getAttribute(m.attributeName);
+              if (v != null) {
+                var nv = translateString(v);
+                if (nv !== v) el.setAttribute(m.attributeName, nv);
+              }
+            }
+          }
+        }
+      } finally { observe(); }
+    });
+    observe();
+  }
+
+  function installSwitch() {
+    if (document.getElementById('lc-lang-switch')) return;
+    var style = document.createElement('style');
+    style.textContent = '#lc-lang-switch{position:fixed;bottom:12px;inset-inline-start:12px;z-index:99999;display:flex;gap:2px;align-items:center;padding:4px;border-radius:999px;background:#161b22;border:1px solid #30363d;box-shadow:0 2px 10px rgba(0,0,0,.35);font:12px/1 system-ui,"Segoe UI",Tahoma,sans-serif;direction:ltr}' +
+      '#lc-lang-switch button{border:0;background:transparent;color:#9caabb;padding:4px 9px;border-radius:999px;cursor:pointer;font:inherit;line-height:1.2}' +
+      '#lc-lang-switch button:hover{color:#e6edf3}' +
+      '#lc-lang-switch button[aria-pressed="true"]{background:#238636;color:#fff}' +
+      '@media print{#lc-lang-switch{display:none!important}}';
+    (document.head || document.documentElement).appendChild(style);
+    var box = document.createElement('div');
+    box.id = 'lc-lang-switch';
+    box.setAttribute('role', 'group');
+    var names = { en: 'English', ru: 'Русский', fa: 'فارسی' };
+    var shortNames = { en: 'EN', ru: 'RU', fa: 'FA' };
+    LANGS.forEach(function (l) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = shortNames[l];
+      b.title = names[l];
+      b.setAttribute('aria-label', names[l]);
+      b.setAttribute('aria-pressed', l === lang ? 'true' : 'false');
+      b.addEventListener('click', function () {
+        try { localStorage.setItem(STORE_KEY, l); } catch (e) {}
+        var u;
+        try { u = new URL(location.href); u.searchParams.delete('lang'); } catch (e) { u = null; }
+        if (u) location.href = u.toString(); else location.reload();
+      });
+      box.appendChild(b);
+    });
+    document.body.appendChild(box);
+  }
+
+  function ready() {
+    translatePage();
+    startObserver();
+    installSwitch();
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', ready);
+  } else {
+    ready();
+  }
+
+  window.LC_I18N = {
+    get lang() { return lang; },
+    languages: LANGS.slice(),
+    translate: translateString,
+    setLang: function (l) {
+      if (LANGS.indexOf(l) < 0) return;
+      try { localStorage.setItem(STORE_KEY, l); } catch (e) {}
+      var u = new URL(location.href); u.searchParams.delete('lang');
+      location.href = u.toString();
+    }
+  };
+})();
+
+</script>
+<!--LC_I18N_END-->
+</head><body><div class="wrap">
 <h1>راهنمای ساخت و سیم‌کشی — ساعت دیجیتال CMOS (برای مبتدی)</h1>
 <p class="sub">جای‌گذاری بلوکی همهٔ 115 قطعه + سیم‌کشی کامل نت‌به‌نت + کد رنگ مقاومت‌ها و کد خازن‌ها. منبع: netlist.csv همین پروژه.</p>
 <div class="box"><b>قبل از شروع:</b> این راهنما ترتیب و اتصالات را می‌دهد؛ ولتاژ/جریان آنالوگ و پایداری نهایی نیازمند تست روی برد است. ابتدا تغذیه را بساز و تست کن، بعد بلوک‌به‌بلوک جلو برو. همه پایه‌های VCC را به ریل +5V و همه GND را به ریل زمین وصل کن (در جدول‌های نت تکرار نشده‌اند).</div>

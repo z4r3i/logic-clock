@@ -18,10 +18,10 @@ main{flex:1;display:flex;min-height:0}
 #pw-stage{flex:1;min-width:0;position:relative}
 #pw-svg{width:100%;height:100%;display:block;background:#e9e3d3;touch-action:none;cursor:grab;user-select:none;direction:ltr;font-family:Tahoma,"Segoe UI",sans-serif}
 #pw-mini{position:absolute;left:10px;bottom:10px;width:240px;background:#fffdf7;border:1px solid #c9b98f;border-radius:6px;box-shadow:0 1px 4px rgba(0,0,0,.18);direction:ltr;cursor:pointer}
-#pw-panel{width:370px;overflow-y:auto;background:#fff;border-left:1px solid var(--line);padding:10px 12px;font-size:13px;line-height:1.85}
+#pw-panel{width:370px;overflow-y:auto;background:#fff;border-inline-start:1px solid var(--line);padding:10px 12px;font-size:13px;line-height:1.85}
 .card{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:8px 0;background:#fffdf7}
 .card h2{font-size:17px;margin:2px 0 6px}
-.card ul{margin:4px 0;padding-right:18px}
+.card ul{margin:4px 0;padding-inline-start:18px}
 .sn{font-size:11px;color:var(--dim)}
 .warn{color:#c92a2a}
 .dim{color:var(--dim);font-size:12px}
@@ -44,8 +44,285 @@ table{border-collapse:collapse;width:100%;direction:ltr;font-size:11px;font-fami
 td{border-bottom:1px solid #eee;padding:1px 4px}
 select{font:inherit}
 .help{font-size:11.5px;color:var(--dim);padding:4px 10px;background:#fff;border-top:1px solid var(--line)}
-@media (max-width:820px){main{flex-direction:column}#pw-panel{width:auto;height:46vh;border-left:0;border-top:1px solid var(--line);order:2}}
+@media (max-width:820px){main{flex-direction:column}#pw-panel{width:auto;height:46vh;border-inline-start:0;border-top:1px solid var(--line);order:2}}
 </style>
+<!--LC_I18N_START-->
+<script id="lc-i18n-data">window.__LC_I18N__={"k":["(بدون لاک) به طول حدود","(روی بدنه:","(پل کوتاه)","). جهت ندارد.","+5V ردیف پایهٔ زمان","+5V ردیف کلیدها","+5V ردیف گیت‌ها","+5V زیر آی‌سی‌های ارقام",". دو پایه‌اش مستقیم روی ریل +5V و ریل GND لحیم می‌شوند. جهت ندارد.",". نوار روی بدنه = کاتد (K) = پایهٔ ۲؛ نوار را مثل نقشه سمت پایهٔ ۲ بگذار.",". پایهٔ بلند (+) = پایهٔ ۱، سمت علامت + روی نقشه. نوار روشن روی بدنه = منفی. برعکس نصب نشود.","GND بالای نمایشگرها","GND ردیف پایهٔ زمان","GND ردیف کلیدها و تغذیه","GND ردیف گیت‌ها","GND زیر آی‌سی‌های ارقام","LED قرمز کولن. پایهٔ بلند = آند (+) = پایهٔ ۱؛ لبهٔ صاف بدنه = کاتد = پایهٔ ۲.","LED کولن","PDF چاپی","· بخش","· طول تقریبی برش:","، طلایی. جهت ندارد.","، پایهٔ","، ۱/۴ وات. نوارهای رنگی:","آبی","آداپتور ۹ تا ۱۲ ولت را وصل کن. با مولتی‌متر بین ریل VCC و GND باید حدود ۵ ولت (۴٫۷۵ تا ۵٫۲۵) ببینی. اگر نبود فوراً قطع کن و جهت D1 و پایه‌های 7805 را چک کن.","آزمایش","آزمایش پایان «","آزمون این مرحله در مرحلهٔ بعد (کولن) دیده می‌شود. اگر اسیلوسکوپ داری: پایهٔ ۳ آی‌سی U1 باید ۲ هرتز و پایهٔ ۱ آی‌سی U2 باید ۱ هرتز باشد.","آی‌سی","از","از:","است و","الکترولیت","انجام‌شده:","این گیت‌ها آزمون جداگانه ندارند؛ در مراحل ارقام آزمایش می‌شوند.","با سوکت","با فشردن هر کلید، پایهٔ خروجی متناظر U14 (۳ برای SET، ۴ برای HOUR+، ۱۰ برای MIN+، ۱۱ برای SEC RESET) از حدود ۰ به حدود ۵ ولت می‌رود و با رهاکردن برمی‌گردد.","بخش","بعد از 59:59 یکان ساعت زیاد می‌شود. تنظیم: SET، سپس HOUR+، دوباره SET.","بعد از روشن‌کردن، پایهٔ ۳ آی‌سی U13 حدود یک ثانیه نزدیک ۵ ولت و بعد نزدیک ۰ ولت می‌شود؛ با فشار کلید MASTER RESET دوباره ۵ ولت می‌شود. در این مرحله فقط همین پایه را بسنج (ورودی‌های هنوز وصل‌نشده ممکن است بقیهٔ گیت‌ها را بی‌قرار کنند).","بعد از هر 59 ثانیه، یکان دقیقه یکی زیاد می‌شود. تنظیم: SET را بزن، با MIN+ دقیقه را زیاد کن، دوباره SET.","بعدی ‹","بنفش","به:","ترانزیستور","ترانزیستور 2N3904","ترانزیستور 2N3904. سطح صاف رو به پایین نقشه؛ در نمای رو از چپ: E (۱)، B (۲)، C (۳).","تست کامل: SET را بزن، با HOUR+ ساعت را 23 و با MIN+ دقیقه را 59 کن، دوباره SET. حداکثر یک دقیقه بعد باید 00:00:00 نمایش داده شود. MASTER RESET همه را 00:00:00 می‌کند.","تغذیه","تغذیه و ریل‌ها","تنظیم","توان","ثانیه‌ها باید از 00 تا 59 بشمارند و بعد از 59 به 00 برگردند. کلید SEC RESET ثانیه‌ها را صفر می‌کند.","حالت","حتماً نوع NP0/C0G.","خازن","خازن الکترولیتی","خازن بای‌پس 100nF (کد 104) کنار آی‌سی U","خاموش","خروجی","داخل قطعه به هم وصل‌اند؛ سیم نمی‌خواهند.","دقیقه","دقیقه‌ها باید از 00 تا 59 بشمارند و بعد از 59 به 00 برگردند.","دو سر سیم لاکی را با هویه/سنباده لاک‌برداری کن، فقط سرها را لحیم کن؛ بدنهٔ سیم عایق است و می‌تواند از روی سیم‌های دیگر رد شود.","دیود","دیود 1N4148","را مستقیم روی","رفتن به این مرحله در حالت ساخت","رقم","رقم یکان ثانیه باید هر ثانیه یکی زیاد شود: ۰ تا ۹ و دوباره ۰.","رهاکردن","روش","روشن","روشن‌شدن","روشن‌کردن","روی نقشه","روی نقشه بکش و محکم کن.","رگولاتور 7805. نوشته‌ها رو به پایین نقشه؛ در نمای رو از چپ: ۱ ورودی، ۲ زمین، ۳ خروجی ۵ ولت. بدون هیت‌سینک مشکلی ندارد.","ریست روشن‌شدن و کلید ریست کل","ریست کل","ریل","ریل لخت. هیچ دو سیمی روی هم نیستند؛ فقط به‌صورت عمود از روی هم رد می‌شوند.","ریل‌های +5V و GND هرگز نباید به هم برسند. سیم‌های لاکی بعداً می‌توانند از رویشان رد شوند.","زرد","زمین","ساخت مرحله‌به‌مرحله","ساعت","ستون عمودی +5V (سمت چپ؛ همهٔ ریل‌های +5V را به هم وصل می‌کند)","ستون عمودی GND (سمت راست؛ همهٔ ریل‌های GND را به هم وصل می‌کند)","سر","سگمنت","سیاه","سیم","سیم #","سیم لاکی،","طول","فشردن","قرمز","قطعه","قطعه،","قهوه‌ای","لحیم کن (بدون سیم).","لخت","مثل خط","مرحلهٔ","مقاومت","میلی‌متر","نارنجی","نت","نت:","نصب","نقش","نقشهٔ فیزیکی سیم‌کشی — تخته + سیم لاکی","نقشهٔ فیزیکی سیم‌کشی — ساخت روی تخته با سیم لاکی","نمای رو (سمت قطعه‌ها)","نمای پشت (سمت لحیم) — آینه‌ای","نمای پشت (سمت لحیم، آینه‌ای)","نمای کامل","نمایش بخش:","نمایشگر ۷ سگمنت کاتد مشترک SC52-11EWA. نقطهٔ اعشار پایین-راست باشد. پایه‌های ۳ و ۸ داخل به هم وصل‌اند؛ فقط پایهٔ ۸ سیم می‌خورد.","نوع","هر دو LED کولن باید هر ثانیه یک بار چشمک بزنند (نیم ثانیه روشن، نیم ثانیه خاموش). اگر نزدند، اول پایهٔ ۱ آی‌سی U2 و بعد جهت LEDها و پایه‌های Q1 را چک کن.","همه","همهٔ تیک‌های «انجام شد» پاک شود؟","ورودی","ورودی تغذیه","ورودی تغذیه ۹ تا ۱۲ ولت DC (جک یا ترمینال پیچی). پایهٔ ۱ = مثبت، پایهٔ ۲ = منفی.","پاک‌کردن تیک‌ها","پایه. شکاف (نیم‌دایره) و نقطهٔ پایهٔ ۱ را دقیقاً مثل نقشه بگذار؛ در نمای رو شکاف سمت چپ است. اول سوکت را محکم کن و سیم‌ها را به پایه‌های سوکت لحیم کن؛ آی‌سی را آخر کار جا بزن.","پایهٔ","پایهٔ زمان (کریستال و تقسیم)","پایه‌های","کاتد","کاتد مشترک","کری","کریستال","کریستال ۳۲٫۷۶۸ کیلوهرتز. جهت ندارد. پایه‌هایش نازک‌اند؛ گرمای هویه را کوتاه نگه دار.","کل برد","کل نقشه","کل نقشه:","کلید","کلید فشاری ۴پایه. فقط دو پایهٔ ضربدری ۱ و ۳ سیم می‌خورند (این روش همیشه درست است). پایهٔ ۱↔۲ و ۳↔۴ داخل کلید به هم وصل‌اند.","کلیدها و دیبانس","کلیدها: ← مرحلهٔ بعد · → مرحلهٔ قبل · فاصله = «انجام شد» · چرخ موس = زوم · کشیدن = جابه‌جایی. اگر از پشت تخته لحیم می‌کنی یا آی‌سی را وارونه چسبانده‌ای، «نمای پشت» را بزن تا جای پایه‌ها دقیقاً همان چیزی باشد که می‌بینی. سیم لاکی عایق است؛ رنگ سیم‌ها فقط برای تشخیص روی نقشه است.","کولن","کولن چشمک‌زن","گیت‌های منطقی","یک سیم مسی","یکان ثانیه","یکان دقیقه","یکان ساعت","› قبلی","✓ انجام شد، بعدی","✓ انجام شده"],"en":["(without varnish) approx","(on the body:","(short bridge)","). It has no direction.","+5V time base row","+5V row of keys","+5V row of gates","+5V under the ICs of the figures",". Its two pins are directly soldered on the +5V rail and the GND rail. It has no direction.",". Strip on the body = Cathode (K) = Pin 2; Put the tape on the side of pin 2 as shown in the schematic.",". Long leg (+) = leg 1, side of the + sign on the schematic. Light strip on the body = negative. Do not install the opposite.","GND above displays","GND Time base row","GND rows of keys and power supply","GND row of gates","GND below the ICs of the figures","Red colon LED. Long leg = anode (+) = pin 1; flat edge of the body = cathode = pin 2.","colon LED","Printed PDF","· Department","Approximate cutting length:","golden It has no direction.",", pin","1/4 watt. Colored bands:","blue","Connect the 9 to 12 V adapter. With a multimeter, you should see about 5 volts (4.75 to 5.25) between the VCC and GND rails. If not, immediately disconnect and check the direction of D1 and the pins of 7805.","test","end-of-test \"","The test of this stage can be seen in the next stage (colon). If you have an oscilloscope: pin 3 of IC U1 should be 2 Hz and pin 1 of IC U2 should be 1 Hz.","IC","from","from:","is and","Electrolytic","Done:","These gates do not have a separate test; They are tested in stages.","with socket","As each key is pressed, the corresponding output pin of U14 (3 for SET, 4 for HOUR+, 10 for MIN+, 11 for SEC RESET) goes from about 0 to about 5V and back when released.","section","After 59:59, one hour increases. Setting: SET, then HOUR+, SET again.","After turning on, pin 3 of IC U13 becomes close to 5V for about one second and then close to 0V; By pressing the MASTER RESET key, it becomes 5 volts again. Measure only this pin at this point (not-yet-connected inputs may unsettle the rest of the gates).","After every 59 seconds, one minute is added. Setting: Press SET, increase minute with MIN+, SET again.","next ‹","purple","to:","Transistor","2N3904 transistor","2N3904 transistor. smooth surface downwards schematic; In front view from left: E (1), B (2), C (3).","Complete test: press SET, set hour to 23 with HOUR+ and minute to 59 with MIN+, SET again. 00:00:00 should be displayed at most one minute later. MASTER RESET resets all to 00:00:00.","power supply","Power supply and rails","setting","power","Seconds should count from 00 to 59 and return to 00 after 59. The SEC RESET key resets the seconds to zero.","mode","Definitely NP0/C0G type.","capacitor","Electrolytic capacitor","100nF bypass capacitor (code 104) next to IC U","off","output","They are connected inside the component; They don't want wires.","minute","Minutes should count from 00 to 59 and return to 00 after 59.","Remove the lacquer from the two ends of the lacquered wire with a pick/sandpaper, just solder the ends; The body of the wire is insulated and can pass over other wires.","Diode","1N4148 diode","Go straight on","Go to this step in build mode","Digit","The number of one second should increase by one every second: 0 to 9 and 0 again.","let go","method","on","light up","turn on","on the schematic","Draw on the schematic and fix it.","7805 regulator. Writes face the bottom of the schematic; in the front view from the left: 1 input, 2 ground, 3 5V output","Power on reset and reset key","master reset","rail","bare rail No two wires are on top of each other; They only cross each other vertically.","The +5V and GND rails should never touch. Lacquered wires can be slipped over them later.","yellow","ground","Step by step construction","hour","+5V vertical column (left side; connects all +5V rails)","GND vertical column (right side; connects all GND rails)","end","Segment","black","wire","wire #","enamel wire,","length","squeeze","red","component","component,","brown","Solder (without wire).","naked","like a line","stage","resistor","mm","orange","net","net:","Installation","role","Physical schematic of wiring - board + varnished wire","Physical drawing of wiring - board construction with lacquered wire","Front view (parts side)","Back view (solder side) — mirror","Back view (solder side, mirror)","full view","Display section:","7 segment common cathode display SC52-11EWA. The decimal point should be lower-right. Pins 3 and 8 are connected inside; Only the pin of 8 wires is eaten.","type","Both colon LEDs should blink once every second (half a second on, half a second off). If they don't, first check pin 1 of IC U2 and then check the direction of LEDs and pins Q1.","All","Clear all \"Done\" ticks?","input","Power input","Power input 9 to 12 V DC (jack or screw terminal). Pin 1 = positive, pin 2 = negative.","Clear checkmarks","pin Place the gap (semicircle) and pin point 1 exactly like the schematic; In the front view, there is a gap on the left. First, secure the socket and solder the wires to the socket pins; Insert the IC at last.","the pin","time base","pins","Cathode","common cathode","carry","Crystal","Crystal 32.768 kHz. It has no direction. Its pins are thin; Keep the heat short.","whole board","The whole schematic","The whole schematic:","the key","4 foot push button. Only the two cross pins 1 and 3 feed (this method is always correct). Pins 1↔2 and 3↔4 are connected inside the key.","Keys and debouncing","Keys: ← next step · → previous step · space = \"done\" · mouse wheel = zoom · drag = move. If you're soldering from the back of the board, or if you've glued the IC upside down, hit \"rear view\" so that the pins are exactly what you see. Lacquered wire is insulated; The color of the wires is only for identification on the schematic.","colon","blinking colon","Logic gates","A copper wire","seconds units","minutes units","hours units","› Previous","✓ Done, next","✓ Done"],"ru":["(без лака) ок.","(на теле:","(короткий мост)","). У него нет направления.","Строка временной развертки +5 В","+5В ряд клавиш","+5В ряд вентилей","+5В под микросхемами цифр",". Два его контакта припаяны непосредственно к шине +5 В и шине GND. У него нет направления.",". Полоса на корпусе = Катод (К) = Вывод 2; Поместите ленту на сторону выводы 2, как показано на схеме.",". Длинный участок (+) = участок 1, сторона знака + на схеме. Светлая полоска на корпусе = негатив. Не устанавливайте наоборот.","GND над дисплеями","GND Строка развертки времени","GND рядов клавиш и источника питания","GND ряд вентилей","GND под микросхемами на рисунках","Красный светодиод двоеточия. Длинный вывод = анод (+) = вывод 1; плоский край корпуса = катод = вывод 2.","светодиод двоеточия","Печатный PDF-файл","· Отделение","Приблизительная длина стрижки:","золотой. У него нет направления.",", вывод","1/4 Вт. Цветные полосы:","синий","Подключите адаптер 9–12 В. С помощью мультиметра вы должны увидеть около 5 В (от 4,75 до 5,25) между шинами VCC и GND. Если нет, немедленно отсоедините и проверьте направление D1 и контактов 7805.","тест","конец теста «","Испытание этого этапа можно увидеть на следующем этапе (Двоеточие). Если у вас есть осциллограф: частота вывода 3 микросхемы U1 должна составлять 2 Гц, а частота вывода 1 микросхемы U2 — 1 Гц.","IC","из","от:","есть и","Электролит","Сделанный:","Эти вентиль не проходят отдельного теста; Они проходят поэтапное тестирование.","с розеткой","При нажатии каждой клавиши соответствующий выходной контакт U14 (3 для SET, 4 для HOUR+, 10 для MIN+, 11 для SEC RESET) переходит от примерно 0 до примерно 5 В и обратно при отпускании.","раздел","После 59:59 один час увеличивается. Настройка: SET, затем HOUR+, снова SET.","После включения напряжение на выводе 3 микросхемы U13 примерно на одну секунду становится близким к 5 В, а затем к 0 В; При нажатии клавиши MASTER RESET оно снова становится 5 Вольт. В этой точке измерьте только этот контакт (еще не подключенные входы могут вывести из строя остальные элементы).","Через каждые 59 секунд добавляется одна минута. Настройка: нажмите SET, увеличьте минуты с помощью MIN+, снова установите SET.","следующий <","фиолетовый","к:","Транзистор","Транзистор 2N3904","Транзистор 2N3904. схема гладкой поверхности вниз; Вид спереди слева: E (1), B (2), C (3).","Завершите тест: нажмите SET, установите час на 23 с помощью HOUR+ и минуты на 59 с помощью MIN+, снова установите SET. 00:00:00 должно отображаться максимум через одну минуту. MASTER RESET сбрасывает все на 00:00:00.","питание","Питание и шины","параметр","мощность","Секунды должны отсчитываться от 00 до 59 и возвращаться к 00 после 59. Клавиша SEC RESET сбрасывает секунды на ноль.","режим","Определенно тип NP0/C0G.","конденсатор","Электролитический конденсатор","Конденсатор 100 нФ (код 104) рядом с IC U","выкл","выход","Они соединены внутри детали; Им не нужны провода.","минута","Минуты должны отсчитываться от 00 до 59 и возвращаться к 00 после 59.","Удалите лак с двух концов лакированной проволоки с помощью кирки/наждачной бумаги, просто припаяйте концы; Тело провода изолировано и может проходить над другими проводами.","Диод","Диод 1N4148","Иди прямо","Перейдите к этому шагу в режиме сборки","цифра","Число одной секунды должно увеличиваться на единицу каждую секунду: от 0 до 9 и снова 0.","отпустить","метод","вкл","зажечься","включать","на схеме","Нарисуйте схему и исправьте ее.","Стабилизатор 7805. Надписи обращены вниз схемы; на виде спереди слева: 1 вход, 2 земля, 3 выход 5 В","Включение питания и кнопка сброса","общий сброс","рельс","голый рельс. Никакие два провода не лежат друг на друге; Они пересекают друг друга только вертикально.","Линии +5 В и GND никогда не должны соприкасаться. Позже на них можно будет надеть лакированные провода.","желтый","земля","Пошаговое строительство","час","Вертикальная колонна +5 В (левая сторона; соединяет все шины +5 В)","Вертикальная колонна GND (правая сторона; соединяет все шины GND)","конец","Сегмент","черный","проволока","проволока #","эмалированный провод,","длина","сжимать","красный","компонент","компонент,","коричневый","Паяйте (без провода).","голый","как линия","этап","сопротивление","мм","оранжевый","цепь","цепь:","Установка","роль","Физическая схема разводки - плата + лакированный провод","Физический чертеж электропроводки – конструкция платы с лакированным проводом","Вид спереди (сторона деталей)","Вид сзади (со стороны пайки) — зеркало","Вид сзади (сторона пайки, зеркало)","полный просмотр","Раздел дисплея:","7-сегментный дисплей с общим катодом SC52-11EWA. Десятичная точка должна быть справа внизу. Контакты 3 и 8 соединены внутри; Съедается только вывод из 8 проводов.","тип","Оба двоеточиеовских светодиода должны мигать раз в секунду (полсекунды светиться, полсекунды гаснуть). Если это не так, сначала проверьте контакт 1 микросхемы U2, а затем проверьте направление светодиодов и контактов Q1.","Все","Убрать все галочки «Готово»?","вход","Вход питания","Входное напряжение от 9 до 12 В постоянного тока (гнездо или винтовая клемма). Вывод 1 = положительная, вывод 2 = отрицательная.","Снять отметки","base Разместите зазор (полукруг) и базовую точку 1 точно так же, как на схеме; На виде спереди слева виден пробел. Сначала закрепите розетку и припаяйте провода к основаниям розетки; Наконец вставьте микросхему.","вывод","временная база","выводы","Катод","общий катод","перенос","Кристалл","Кристалл 32,768 кГц. У него нет направления. Его выводы тонкие; Держите тепло коротким.","вся плата","Вся схема","Вся схема:","ключ","4-футовая кнопка. Подаются только два поперечных штифта 1 и 3 (этот метод всегда верен). Контакты 1↔2 и 3↔4 соединены внутри ключа.","Клавиши и антидребезг","Клавиши: ← следующий шаг · → предыдущий шаг · пробел = «готово» · колесо мыши = масштабирование · перетаскивание = перемещение. Если вы паяете с обратной стороны платы или приклеиваете микросхему вверх ногами, нажмите «Вид сзади», чтобы контакты были именно такими, как вы видите. Лакированный провод изолирован; Цвет проводов предназначен только для идентификации на схеме.","двоеточие","мигающее двоеточие","Логические вентили","Медный провод","единицы секунд","единицы минут","единицы часов","> Предыдущий","✓ Готово, дальше","✓ Готово"],"dk":[],"dfa":[],"dru":[]};</script>
+<script id="lc-i18n-runtime">
+/* logic-clock trilingual runtime (English / Russian / Persian) — inlined into standalone pages. */
+(function () {
+  'use strict';
+  var DATA = window.__LC_I18N__ || {};
+  var STORE_KEY = 'logic-clock-lang';
+  var LANGS = ['en', 'ru', 'fa'];
+  var lang = 'en';
+
+  function readInitialLang() {
+    var q = null;
+    try { q = new URLSearchParams(location.search).get('lang'); } catch (e) {}
+    if (q && LANGS.indexOf(q) >= 0) {
+      try { localStorage.setItem(STORE_KEY, q); } catch (e) {}
+      return q;
+    }
+    try {
+      var saved = localStorage.getItem(STORE_KEY);
+      if (saved && LANGS.indexOf(saved) >= 0) return saved;
+    } catch (e) {}
+    return 'en';
+  }
+  lang = readInitialLang();
+  try { localStorage.setItem(STORE_KEY, lang); } catch (e) {}
+
+  var root = document.documentElement;
+  root.lang = lang;
+  root.dir = lang === 'fa' ? 'rtl' : 'ltr';
+  root.setAttribute('data-lang', lang);
+
+  function escRe(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+  function isFaChar(ch) { return !!ch && /[\u0600-\u06FF\u200c]/.test(ch); }
+  function isWordChar(ch) { return !!ch && /[A-Za-z0-9_]/.test(ch); }
+  function asciiDigits(s) {
+    return s.replace(/[\u06F0-\u06F9\u0660-\u0669]/g, function (c) {
+      var code = c.charCodeAt(0);
+      return String(code >= 0x06F0 ? code - 0x06F0 : code - 0x0660);
+    });
+  }
+  // Arabic punctuation / separators -> ASCII for EN/RU output.
+  function normalizePunct(s) {
+    return s
+      .replace(/\u060C/g, ',')    // Arabic comma
+      .replace(/\u061B/g, ';')    // Arabic semicolon
+      .replace(/\u066A/g, '%')    // Arabic percent
+      .replace(/\u066C/g, ',')    // Arabic thousands separator
+      .replace(/\u066B/g, '.')    // Arabic decimal separator
+      .replace(/\u061F/g, '?');   // Arabic question mark
+  }
+
+  function makeReplacer(keys, values) {
+    if (!keys || !keys.length) return null;
+    var map = Object.create(null);
+    var entries = [];
+    for (var i = 0; i < keys.length; i++) {
+      var raw = keys[i], val = values[i];
+      if (!raw || !val) continue;
+      var k = raw.replace(/\s+/g, ' ').trim();
+      if (!k) continue;
+      if (map[k] !== undefined) continue;
+      map[k] = val;
+      entries.push(k);
+    }
+    if (!entries.length) return null;
+    entries.sort(function (a, b) { return b.length - a.length; });
+    var tokens = entries.map(function (k) {
+      var body = k.split(' ').map(escRe).join('\\s+');
+      var first = k.charAt(0), last = k.charAt(k.length - 1);
+      var pre = '', post = '';
+      if (isFaChar(first)) pre = '(?<![\\u0600-\\u06FF\\u200c])';
+      else if (isWordChar(first)) pre = '(?<![A-Za-z0-9_])';
+      if (isFaChar(last)) post = '(?![\\u0600-\\u06FF\\u200c])';
+      else if (isWordChar(last)) post = '(?![A-Za-z0-9_])';
+      return pre + body + post;
+    });
+    var re = new RegExp(tokens.join('|'), 'g');
+    return function (str) {
+      return str.replace(re, function (m) {
+        var k = m.replace(/\s+/g, ' ').trim();
+        var v = map[k];
+        return v === undefined ? m : v;
+      });
+    };
+  }
+
+  var fa2en = makeReplacer(DATA.k, DATA.en);
+  var fa2ru = makeReplacer(DATA.k, DATA.ru);
+  var en2fa = makeReplacer(DATA.dk, DATA.dfa);
+  var en2ru = makeReplacer(DATA.dk, DATA.dru);
+
+  var cache = Object.create(null);
+  var cacheSize = 0;
+  function translateString(s) {
+    if (typeof s !== 'string' || !s) return s;
+    var hit = cache[s];
+    if (hit !== undefined) return hit;
+    var out = s;
+    if (lang === 'fa') {
+      if (en2fa && /[A-Za-z]/.test(out)) out = en2fa(out);
+    } else if (lang === 'ru') {
+      if (en2ru && /[A-Za-z]/.test(out)) out = en2ru(out);
+      if (fa2ru && /[\u0600-\u06FF]/.test(out)) out = fa2ru(out);
+      out = asciiDigits(out);
+      out = normalizePunct(out);
+    } else {
+      if (fa2en && /[\u0600-\u06FF]/.test(out)) out = fa2en(out);
+      out = asciiDigits(out);
+      out = normalizePunct(out);
+    }
+    if (cacheSize > 6000) { cache = Object.create(null); cacheSize = 0; }
+    cache[s] = out; cacheSize++;
+    return out;
+  }
+
+  var ATTRS = ['title', 'placeholder', 'aria-label', 'alt'];
+  var SKIP_TAGS = { SCRIPT: 1, STYLE: 1, NOSCRIPT: 1 };
+
+  function mapHref(href) {
+    if (!href) return href;
+    var m = /^([^#?]*)(.*)$/.exec(href);
+    if (!m) return href;
+    var base = m[1], rest = m[2], out = base;
+    if (lang === 'en' || lang === 'ru') {
+      out = out.replace(/(^|\/)docs\/design_fa\.md$/, '$1docs/design_' + lang + '.md');
+      out = out.replace(/(^|\/)ring_vs_cmos_fa\.md$/, '$1ring_vs_cmos_' + lang + '.md');
+    }
+    if (lang === 'ru' || lang === 'fa') {
+      out = out.replace(/(^|\/)transistor-clock\/README\.md$/, '$1transistor-clock/README.' + lang + '.md');
+    }
+    if (lang === 'en' || lang === 'ru') {
+      out = out.replace(/(_fa)(\.pdf)$/, '_' + lang + '$2');
+      out = out.replace(/(^|\/)physical_wiring\.pdf$/, '$1physical_wiring_' + lang + '.pdf');
+    }
+    return out === base ? href : out + rest;
+  }
+
+  function translateTextNode(node) {
+    var s = node.nodeValue;
+    if (!s) return;
+    var t = translateString(s);
+    if (t !== s) node.nodeValue = t;
+  }
+
+  function translateAttrs(el) {
+    for (var i = 0; i < ATTRS.length; i++) {
+      var a = ATTRS[i];
+      if (el.hasAttribute && el.hasAttribute(a)) {
+        var v = el.getAttribute(a);
+        var nv = translateString(v);
+        if (nv !== v) el.setAttribute(a, nv);
+      }
+    }
+    if (el.tagName === 'A' && el.hasAttribute('href')) {
+      var h = el.getAttribute('href');
+      var nh = mapHref(h);
+      if (nh !== h) el.setAttribute('href', nh);
+    }
+  }
+
+  function walk(node) {
+    if (!node) return;
+    if (node.nodeType === 3) { translateTextNode(node); return; }
+    if (node.nodeType !== 1) return;
+    if (SKIP_TAGS[node.tagName]) return;
+    if (node.id === 'lc-lang-switch' || node.id === 'lc-i18n-data' || node.id === 'lc-i18n-runtime') return;
+    translateAttrs(node);
+    for (var c = node.firstChild; c; c = c.nextSibling) walk(c);
+  }
+
+  function translatePage() {
+    if (observer) observer.disconnect();
+    walk(document.documentElement);
+    observe();
+  }
+
+  var observer = null;
+  function observe() {
+    if (!observer || !document.documentElement) return;
+    observer.observe(document.documentElement, {
+      childList: true, subtree: true, characterData: true,
+      attributes: true, attributeFilter: ATTRS.concat(['href'])
+    });
+  }
+
+  function startObserver() {
+    if (!window.MutationObserver) return;
+    observer = new MutationObserver(function (muts) {
+      observer.disconnect();
+      try {
+        for (var i = 0; i < muts.length; i++) {
+          var m = muts[i];
+          if (m.type === 'childList') {
+            for (var j = 0; j < m.addedNodes.length; j++) walk(m.addedNodes[j]);
+          } else if (m.type === 'characterData') {
+            translateTextNode(m.target);
+          } else if (m.type === 'attributes') {
+            var el = m.target;
+            if (el.id === 'lc-lang-switch') continue;
+            if (m.attributeName === 'href') {
+              if (el.tagName === 'A') {
+                var h = el.getAttribute('href'), nh = mapHref(h);
+                if (nh !== h) el.setAttribute('href', nh);
+              }
+            } else {
+              var v = el.getAttribute(m.attributeName);
+              if (v != null) {
+                var nv = translateString(v);
+                if (nv !== v) el.setAttribute(m.attributeName, nv);
+              }
+            }
+          }
+        }
+      } finally { observe(); }
+    });
+    observe();
+  }
+
+  function installSwitch() {
+    if (document.getElementById('lc-lang-switch')) return;
+    var style = document.createElement('style');
+    style.textContent = '#lc-lang-switch{position:fixed;bottom:12px;inset-inline-start:12px;z-index:99999;display:flex;gap:2px;align-items:center;padding:4px;border-radius:999px;background:#161b22;border:1px solid #30363d;box-shadow:0 2px 10px rgba(0,0,0,.35);font:12px/1 system-ui,"Segoe UI",Tahoma,sans-serif;direction:ltr}' +
+      '#lc-lang-switch button{border:0;background:transparent;color:#9caabb;padding:4px 9px;border-radius:999px;cursor:pointer;font:inherit;line-height:1.2}' +
+      '#lc-lang-switch button:hover{color:#e6edf3}' +
+      '#lc-lang-switch button[aria-pressed="true"]{background:#238636;color:#fff}' +
+      '@media print{#lc-lang-switch{display:none!important}}';
+    (document.head || document.documentElement).appendChild(style);
+    var box = document.createElement('div');
+    box.id = 'lc-lang-switch';
+    box.setAttribute('role', 'group');
+    var names = { en: 'English', ru: 'Русский', fa: 'فارسی' };
+    var shortNames = { en: 'EN', ru: 'RU', fa: 'FA' };
+    LANGS.forEach(function (l) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = shortNames[l];
+      b.title = names[l];
+      b.setAttribute('aria-label', names[l]);
+      b.setAttribute('aria-pressed', l === lang ? 'true' : 'false');
+      b.addEventListener('click', function () {
+        try { localStorage.setItem(STORE_KEY, l); } catch (e) {}
+        var u;
+        try { u = new URL(location.href); u.searchParams.delete('lang'); } catch (e) { u = null; }
+        if (u) location.href = u.toString(); else location.reload();
+      });
+      box.appendChild(b);
+    });
+    document.body.appendChild(box);
+  }
+
+  function ready() {
+    translatePage();
+    startObserver();
+    installSwitch();
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', ready);
+  } else {
+    ready();
+  }
+
+  window.LC_I18N = {
+    get lang() { return lang; },
+    languages: LANGS.slice(),
+    translate: translateString,
+    setLang: function (l) {
+      if (LANGS.indexOf(l) < 0) return;
+      try { localStorage.setItem(STORE_KEY, l); } catch (e) {}
+      var u = new URL(location.href); u.searchParams.delete('lang');
+      location.href = u.toString();
+    }
+  };
+})();
+
+</script>
+<!--LC_I18N_END-->
 </head>
 <body>
 <header>
